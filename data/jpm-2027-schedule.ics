@@ -1,0 +1,1450 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NewScience//Conference schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JPM 2027 (NewScience)
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-caredx@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T153000Z
+DTEND:20270111T161000Z
+SUMMARY:CareDx (CDNA) at JPM 2027
+DESCRIPTION:Starts at 7:30 AM PT\, 10:30 AM ET. The end is our estimate.\nL
+ isten on investors.caredx.com\nIn the company's words: CareDx's management
+  is scheduled to present on Monday\, January 11\, 2027\, at 7:30 a.m. Paci
+ fic Time (10:30 a.m Eastern Time).\nhttps://newscience.ac/jpm-healthcare-c
+ onference-2027/caredx
+URL:https://newscience.ac/jpm-healthcare-conference-2027/caredx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-revvity@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T153000Z
+DTEND:20270111T161000Z
+SUMMARY:Revvity (RVTY) at JPM 2027
+DESCRIPTION:Starts at 7:30 AM PT\, 10:30 AM ET. The end is our estimate.\nS
+ peaker: Prahlad Singh\, President and CEO\nIn the company's words: Revvity
+ \, Inc. (NYSE: RVTY) will present at the 45th annual J.P. Morgan Healthcar
+ e Conference on Monday\, January 11\, 2027 at 7:30 a.m. PT.\nhttps://newsc
+ ience.ac/jpm-healthcare-conference-2027/revvity
+URL:https://newscience.ac/jpm-healthcare-conference-2027/revvity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-sanofi@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T153000Z
+DTEND:20270111T161000Z
+SUMMARY:Sanofi (Nasdaq: SNY) at JPM 2027
+DESCRIPTION:Starts at 7:30 AM PT\, 10:30 AM ET. The end is our estimate.\nS
+ peaker: Belén Garijo\, CEO\nListen on sanofi.com\nIn the company's words:
+  Belén Garijo\, Chief Executive Officer will present at the 45th Annual J
+ .P. Morgan Healthcare Conference in San Francisco\, on Monday\, January 11
+ th\, 2027 at 7:30am PST.\nhttps://newscience.ac/jpm-healthcare-conference-
+ 2027/sanofi
+URL:https://newscience.ac/jpm-healthcare-conference-2027/sanofi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-advancell@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T160000Z
+DTEND:20270111T162500Z
+SUMMARY:AdvanCell at JPM 2027
+DESCRIPTION:Starts at 8:00 AM PT\, 11:00 AM ET. The end is our estimate.\nS
+ peaker: Philina Lee\, CEO\nListen on advancell.com.au\nIn the company's wo
+ rds: today announced that Philina Lee\, Ph.D.\, Chief Executive Officer\, 
+ will present at the 45th Annual J.P. Morgan Healthcare Conference on Monda
+ y\, January 11\, 2027\, at 8:00 a.m. PT\, at the Westin St. Francis in San
+  Francisco.\nhttps://newscience.ac/jpm-healthcare-conference-2027/advancel
+ l
+URL:https://newscience.ac/jpm-healthcare-conference-2027/advancell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-sarepta-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T161500Z
+DTEND:20270111T165500Z
+SUMMARY:Sarepta Therapeutics (SRPT) at JPM 2027
+DESCRIPTION:Starts at 8:15 AM PT\, 11:15 AM ET. The end is our estimate.\nL
+ isten on investorrelations.sarepta.com\nIn the company's words: will prese
+ nt at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco\,
+  Calif. on Monday\, Jan. 11\, 2027\, at 11:15 a.m. ET / 8:15 a.m. PT\nhttp
+ s://newscience.ac/jpm-healthcare-conference-2027/sarepta-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/sarepta-therapeuti
+ cs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-telix-pharmaceuticals@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T161500Z
+DTEND:20270111T165500Z
+SUMMARY:Telix Pharmaceuticals (TLX) at JPM 2027
+DESCRIPTION:Starts at 8:15 AM PT\, 11:15 AM ET. The end is our estimate.\nS
+ peaker: Christian Behrenbruch\, Group CEO\nListen on ir.telixpharma.com\nI
+ n the company's words: Telix's presentation will take place on Monday\, Ja
+ nuary 11 at 8:15 a.m. PST / 11:15 a.m. EST (3:15 a.m. AEDT on January 12).
+ \nhttps://newscience.ac/jpm-healthcare-conference-2027/telix-pharmaceutica
+ ls
+URL:https://newscience.ac/jpm-healthcare-conference-2027/telix-pharmaceutic
+ als
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-vertex-pharmaceuticals@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T161500Z
+DTEND:20270111T165500Z
+SUMMARY:Vertex Pharmaceuticals (VRTX) at JPM 2027
+DESCRIPTION:Starts at 8:15 AM PT\, 11:15 AM ET. The end is our estimate.\nS
+ peaker: Reshma Kewalramani\, CEO and President\nListen on vrtx.com\nIn the
+  company's words: today announced that Dr. Reshma Kewalramani\, Chief Exec
+ utive Officer and President\, will present at the J.P. Morgan 2027 Healthc
+ are Conference on Monday\, January 11\, 2027\, at 11:15 a.m. ET/8:15 a.m. 
+ PT.\nhttps://newscience.ac/jpm-healthcare-conference-2027/vertex-pharmaceu
+ ticals
+URL:https://newscience.ac/jpm-healthcare-conference-2027/vertex-pharmaceuti
+ cals
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-johnson-johnson@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T170000Z
+DTEND:20270111T174000Z
+SUMMARY:Johnson & Johnson (JNJ) at JPM 2027
+DESCRIPTION:Starts at 9:00 AM PT\, 12:00 PM ET. The end is our estimate.\nL
+ isten on investor.jnj.com\nIn the company's words: Johnson & Johnson (NYSE
+ : JNJ) will present at the 45th Annual J.P. Morgan Healthcare Conference o
+ n Monday\, January 11th\, 2027. Management will participate in a Fireside 
+ Chat at 12:00 p.m. Eastern Time.\nhttps://newscience.ac/jpm-healthcare-con
+ ference-2027/johnson-johnson
+URL:https://newscience.ac/jpm-healthcare-conference-2027/johnson-johnson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-ptc-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T170000Z
+DTEND:20270111T174000Z
+SUMMARY:PTC Therapeutics (PTCT) at JPM 2027
+DESCRIPTION:Starts at 9:00 AM PT\, 12:00 PM ET. The end is our estimate.\nS
+ peaker: Matthew B. Klein\, CEO\nListen on ir.ptcbio.com\nIn the company's 
+ words: PTC Therapeutics\, Inc. (NASDAQ: PTCT ) today announced that CEO Ma
+ tthew B. Klein\, M.D.\, will present at the 45 th Annual J.P. Morgan Healt
+ hcare Conference on Monday\, Jan. 11\, 2027\, at 9 a.m. PST / 12 p.m. EST.
+ \nhttps://newscience.ac/jpm-healthcare-conference-2027/ptc-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/ptc-therapeutics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-catalym@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T173000Z
+DTEND:20270111T175500Z
+SUMMARY:CatalYm at JPM 2027
+DESCRIPTION:Starts at 9:30 AM PT\, 12:30 PM ET. The end is our estimate.\nS
+ peaker: Scott Clarke\, CEO\nIn the company's words: The presentation will 
+ take place on Monday\, January 11\, 2027\, at 9:30 am PT in the Mission Ba
+ y room on the 32 nd floor of The Westin St. Francis.\nhttps://newscience.a
+ c/jpm-healthcare-conference-2027/catalym
+URL:https://newscience.ac/jpm-healthcare-conference-2027/catalym
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-resmed@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T174500Z
+DTEND:20270111T182500Z
+SUMMARY:Resmed (RMD) at JPM 2027
+DESCRIPTION:Starts at 9:45 AM PT\, 12:45 PM ET. The end is our estimate.\nS
+ peaker: Mick Farrell\, Chairman and CEO and Aaron Bloomer\, CFO\nListen on
+  investor.resmed.com\nIn the company's words: will present at the 45th Ann
+ ual J.P. Morgan Healthcare Conference on Monday\, January 11\, 2027\, begi
+ nning at approximately 9:45 a.m. (Pacific Standard Time) in San Francisco\
+ , CA.\nhttps://newscience.ac/jpm-healthcare-conference-2027/resmed
+URL:https://newscience.ac/jpm-healthcare-conference-2027/resmed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-west-pharmaceutical-services@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T174500Z
+DTEND:20270111T182500Z
+SUMMARY:West Pharmaceutical Services (WST) at JPM 2027
+DESCRIPTION:Starts at 9:45 AM PT\, 12:45 PM ET. The end is our estimate.\nL
+ isten on westpharma.com\nIn the company's words: today announced that it w
+ ill present at the JP Morgan Global Healthcare Conference on Monday\, Janu
+ ary 11\, 2027\, at 9:45 a.m. PST in San Francisco\, California.\nhttps://n
+ ewscience.ac/jpm-healthcare-conference-2027/west-pharmaceutical-services
+URL:https://newscience.ac/jpm-healthcare-conference-2027/west-pharmaceutica
+ l-services
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-strand-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T180000Z
+DTEND:20270111T182500Z
+SUMMARY:Strand Therapeutics at JPM 2027
+DESCRIPTION:Starts at 10:00 AM PT\, 1:00 PM ET. The end is our estimate.\nS
+ peaker: Jake Becraft\, Co-founder and CEO\nIn the company's words: today a
+ nnounced that Jake Becraft\, PhD\, Co-founder and Chief Executive Officer\
+ , will present at the 45th Annual J.P. Morgan Healthcare Conference on Mon
+ day\, January 11\, 2027\, at 10:00 am PT in San Francisco.\nhttps://newsci
+ ence.ac/jpm-healthcare-conference-2027/strand-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/strand-therapeutic
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-illumina@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T183000Z
+DTEND:20270111T191000Z
+SUMMARY:Illumina (ILMN) at JPM 2027
+DESCRIPTION:Starts at 10:30 AM PT\, 1:30 PM ET. The end is our estimate.\nL
+ isten on investor.illumina.com\nIn the company's words: 45 th Annual J.P. 
+ Morgan Healthcare Conference on January 11\, 2027 The presentation is sche
+ duled for 10:30 am PT (01:30 pm ET)\, with a Q&A session to follow at appr
+ oximately 10:50 am PT (01:50 pm ET).\nhttps://newscience.ac/jpm-healthcare
+ -conference-2027/illumina
+URL:https://newscience.ac/jpm-healthcare-conference-2027/illumina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-insulet@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T183000Z
+DTEND:20270111T191000Z
+SUMMARY:Insulet (PODD) at JPM 2027
+DESCRIPTION:Starts at 10:30 AM PT\, 1:30 PM ET. The end is our estimate.\nL
+ isten on investors.insulet.com\nIn the company's words: today announced th
+ at management will present at the J.P. Morgan 2027 Healthcare Conference i
+ n San Francisco on Monday\, January 11\, 2027\, at 10:30 a.m. (Pacific Tim
+ e).\nhttps://newscience.ac/jpm-healthcare-conference-2027/insulet
+URL:https://newscience.ac/jpm-healthcare-conference-2027/insulet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-gilead-sciences@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T191500Z
+DTEND:20270111T195500Z
+SUMMARY:Gilead Sciences (GILD) at JPM 2027
+DESCRIPTION:Starts at 11:15 AM PT\, 2:15 PM ET. The end is our estimate.\nL
+ isten on investors.gilead.com\nIn the company's words: J.P. Morgan 2027 He
+ althcare Conference on Monday\, January 11\, 2027 beginning at 11:15 AM Pa
+ cific Time\nhttps://newscience.ac/jpm-healthcare-conference-2027/gilead-sc
+ iences
+URL:https://newscience.ac/jpm-healthcare-conference-2027/gilead-sciences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-design-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T213000Z
+DTEND:20270111T221000Z
+SUMMARY:Design Therapeutics (DSGN) at JPM 2027
+DESCRIPTION:Starts at 1:30 PM PT\, 4:30 PM ET. The end is our estimate.\nSp
+ eaker: Pratik Shah\, Chairperson and CEO\nListen on designtx.com\nIn the c
+ ompany's words: today announced that Pratik Shah\, Ph.D.\, chairperson and
+  chief executive officer\, will present at the 45 th Annual J.P. Morgan He
+ althcare Conference on Monday\, January 11\, 2027\, at 1:30 p.m. PT in San
+  Francisco.\nhttps://newscience.ac/jpm-healthcare-conference-2027/design-t
+ herapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/design-therapeutic
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-edwards-lifesciences@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T213000Z
+DTEND:20270111T221000Z
+SUMMARY:Edwards Lifesciences (EW) at JPM 2027
+DESCRIPTION:Starts at 1:30 PM PT\, 4:30 PM ET. The end is our estimate.\nSp
+ eaker: Bernard Zovighian\, CEO\nListen on ir.edwards.com\nIn the company's
+  words: Bernard Zovighian\, chief executive officer\, is scheduled to pres
+ ent at 1:30 p.m. PT on Monday\, Jan 11.\nhttps://newscience.ac/jpm-healthc
+ are-conference-2027/edwards-lifesciences
+URL:https://newscience.ac/jpm-healthcare-conference-2027/edwards-lifescienc
+ es
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-incyte@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T213000Z
+DTEND:20270111T221000Z
+SUMMARY:Incyte (INCY) at JPM 2027
+DESCRIPTION:Starts at 1:30 PM PT\, 4:30 PM ET. The end is our estimate.\nLi
+ sten on incyte.com\nIn the company's words: announced today that it will p
+ resent at the 45 th Annual J.P. Morgan Healthcare Conference on Monday\, J
+ anuary 11\, 2027 at 1:30 p.m. PT (4:30 p.m. ET).\nhttps://newscience.ac/jp
+ m-healthcare-conference-2027/incyte
+URL:https://newscience.ac/jpm-healthcare-conference-2027/incyte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-sab-bio@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T213000Z
+DTEND:20270111T221000Z
+SUMMARY:SAB BIO (SABS) at JPM 2027
+DESCRIPTION:Starts at 1:30 PM PT\, 4:30 PM ET. The end is our estimate.\nSp
+ eaker: Samuel Reich\, CEO\nListen on sab.bio\nIn the company's words: 45th
+  Annual J.P. Morgan Healthcare Conference: Date: January 11\, 2027 Time: 1
+ :30 p.m. PST\nhttps://newscience.ac/jpm-healthcare-conference-2027/sab-bio
+URL:https://newscience.ac/jpm-healthcare-conference-2027/sab-bio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-definium-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T221500Z
+DTEND:20270111T225500Z
+SUMMARY:Definium Therapeutics (DFTX) at JPM 2027
+DESCRIPTION:Starts at 2:15 PM PT\, 5:15 PM ET. The end is our estimate.\nSp
+ eaker: Rob Barrow\, CEO\nIn the company's words: will present at the 45 th
+  Annual J.P. Morgan Healthcare Conference in San Francisco on Monday\, Jan
+ uary 11\, 2027\, at 2:15 p.m. PT.\nhttps://newscience.ac/jpm-healthcare-co
+ nference-2027/definium-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/definium-therapeut
+ ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-madrigal-pharmaceuticals@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T221500Z
+DTEND:20270111T225500Z
+SUMMARY:Madrigal Pharmaceuticals (MDGL) at JPM 2027
+DESCRIPTION:Starts at 2:15 PM PT\, 5:15 PM ET. The end is our estimate.\nIn
+  the company's words: today announced that the company will participate in
+  the J.P. Morgan 2027 Healthcare Conference on Monday\, January 11\, 2027\
+ , at 2:15 P.M. PST (5:15 P.M. ET).\nhttps://newscience.ac/jpm-healthcare-c
+ onference-2027/madrigal-pharmaceuticals
+URL:https://newscience.ac/jpm-healthcare-conference-2027/madrigal-pharmaceu
+ ticals
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-moderna@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T221500Z
+DTEND:20270111T225500Z
+SUMMARY:Moderna (MRNA) at JPM 2027
+DESCRIPTION:Starts at 2:15 PM PT\, 5:15 PM ET. The end is our estimate.\nLi
+ sten on investors.modernatx.com\nIn the company's words: Moderna\, Inc. (N
+ asdaq:MRNA)\, today announced it will present at the 45 th annual J.P. Mor
+ gan Healthcare Conference on Monday\, January 11th at 5:15 p.m. ET / 2:15 
+ p.m. PT.\nhttps://newscience.ac/jpm-healthcare-conference-2027/moderna
+URL:https://newscience.ac/jpm-healthcare-conference-2027/moderna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-regeneron@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T221500Z
+DTEND:20270111T225500Z
+SUMMARY:Regeneron (REGN) at JPM 2027
+DESCRIPTION:Starts at 2:15 PM PT\, 5:15 PM ET. The end is our estimate.\nLi
+ sten on investor.regeneron.com\nIn the company's words: will webcast its p
+ resentation at the 45th Annual J.P. Morgan Healthcare Conference on Monday
+ \, January 11\, 2027. The presentation is scheduled for 2:15 p.m. Pacific 
+ Time (5:15 p.m. Eastern Time)\nhttps://newscience.ac/jpm-healthcare-confer
+ ence-2027/regeneron
+URL:https://newscience.ac/jpm-healthcare-conference-2027/regeneron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-baxter@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T230000Z
+DTEND:20270111T234000Z
+SUMMARY:Baxter International (BAX) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET. The end is our estimate.\nLi
+ sten on investor.baxter.com\nIn the company's words: J.P. Morgan Healthcar
+ e Conference January 11\, 2027 3:00 PM PST\nhttps://newscience.ac/jpm-heal
+ thcare-conference-2027/baxter
+URL:https://newscience.ac/jpm-healthcare-conference-2027/baxter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-tango-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270111T234500Z
+DTEND:20270112T002500Z
+SUMMARY:Tango Therapeutics (TNGX) at JPM 2027
+DESCRIPTION:Starts at 3:45 PM PT\, 6:45 PM ET. The end is our estimate.\nSp
+ eaker: Malte Peters\, President and CEO\nListen on tangotx.com\nIn the com
+ pany's words: today announced that Malte Peters\, M.D.\, President and Chi
+ ef Executive Officer of Tango Therapeutics\, is scheduled to deliver a cor
+ porate presentation at the 45 th Annual J.P. Morgan Healthcare Conference 
+ on Monday\, January 11\, 2027 at 3:45pm PST/6:45pm EST.\nhttps://newscienc
+ e.ac/jpm-healthcare-conference-2027/tango-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/tango-therapeutics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-marengo-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T000000Z
+DTEND:20270112T002500Z
+SUMMARY:Marengo Therapeutics at JPM 2027
+DESCRIPTION:Starts at 4:00 PM PT\, 7:00 PM ET. The end is our estimate.\nSp
+ eaker: Zhen Su\, President and CEO\nIn the company's words: is scheduled t
+ o deliver a corporate presentation at the 45th Annual J.P. Morgan Healthca
+ re Conference on Monday\, January 11\, 2027 at 4:00 pm PST/7:00 pm EST.\nh
+ ttps://newscience.ac/jpm-healthcare-conference-2027/marengo-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/marengo-therapeuti
+ cs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-jazz-pharmaceuticals@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T003000Z
+DTEND:20270112T011000Z
+SUMMARY:Jazz Pharmaceuticals (JAZZ) at JPM 2027
+DESCRIPTION:Starts at 4:30 PM PT\, 7:30 PM ET. The end is our estimate.\nSp
+ eaker: Renee Gala\, President and CEO\nListen on investor.jazzpharma.com\n
+ In the company's words: Renee Gala\, president and chief executive officer
+  of Jazz Pharmaceuticals\, will provide an overview of the company's strat
+ egy and a business update on Monday\, January 11\, 2027\, at 7:30 p.m. ET.
+ \nhttps://newscience.ac/jpm-healthcare-conference-2027/jazz-pharmaceutical
+ s
+URL:https://newscience.ac/jpm-healthcare-conference-2027/jazz-pharmaceutica
+ ls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-omada-health@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T003000Z
+DTEND:20270112T011000Z
+SUMMARY:Omada Health (OMDA) at JPM 2027
+DESCRIPTION:Starts at 4:30 PM PT\, 7:30 PM ET. The end is our estimate.\nLi
+ sten on investors.omadahealth.com\nIn the company's words: today announced
+  that members of senior management will participate in the 45th Annual J.P
+ . Morgan Healthcare Conference\, taking place in San Francisco\, including
+  a presentation on Monday\, Jan. 11\, 2027 at 4:30 p.m. PST.\nhttps://news
+ cience.ac/jpm-healthcare-conference-2027/omada-health
+URL:https://newscience.ac/jpm-healthcare-conference-2027/omada-health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-avenzo-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T011500Z
+DTEND:20270112T015500Z
+SUMMARY:Avenzo Therapeutics (AVZO) at JPM 2027
+DESCRIPTION:Starts at 5:15 PM PT\, 8:15 PM ET. The end is our estimate.\nSp
+ eaker: Athena Countouriotis\, Chair\, President and CEO\nListen on avenzot
+ x.com\nIn the company's words: 45 th Annual J.P. Morgan Healthcare Confere
+ nce Event: Corporate Presentation Date: Monday\, January 11\, 2027 Present
+ ation Time: 5:15 p.m. PST\nhttps://newscience.ac/jpm-healthcare-conference
+ -2027/avenzo-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/avenzo-therapeutic
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-sitryx@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T013000Z
+DTEND:20270112T015500Z
+SUMMARY:Sitryx at JPM 2027
+DESCRIPTION:Starts at 5:30 PM PT\, 8:30 PM ET. The end is our estimate.\nSp
+ eaker: Iain Kilty\, CEO\nListen on sitryx.com\nIn the company's words: tod
+ ay announced that Iain Kilty\, Sitryx’s Chief Executive Officer\, will d
+ eliver a corporate presentation at the upcoming 45th Annual J.P. Morgan He
+ althcare Conference\, on Monday\, January 11\, 2027\, at 5:30 p.m. PT.\nht
+ tps://newscience.ac/jpm-healthcare-conference-2027/sitryx
+URL:https://newscience.ac/jpm-healthcare-conference-2027/sitryx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-ascentage-pharma@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T153000Z
+DTEND:20270112T161000Z
+SUMMARY:Ascentage Pharma (AAPG) at JPM 2027
+DESCRIPTION:Starts at 7:30 AM PT\, 10:30 AM ET. The end is our estimate.\nI
+ n the company's words: Date: Tuesday\, January 12\, 2027 Time: 7:30 a.m. P
+ T / 10:30 a.m. ET\nhttps://newscience.ac/jpm-healthcare-conference-2027/as
+ centage-pharma
+URL:https://newscience.ac/jpm-healthcare-conference-2027/ascentage-pharma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-beone-medicines@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T153000Z
+DTEND:20270112T161000Z
+SUMMARY:BeOne Medicines (ONC) at JPM 2027
+DESCRIPTION:Starts at 7:30 AM PT\, 10:30 AM ET. The end is our estimate.\nL
+ isten on ir.beonemedicines.com\nIn the company's words: today announced it
+  will participate in the 45th Annual J.P. Morgan Healthcare Conference on 
+ Tuesday\, January 12\, 2027 with a presentation at 7:30 am PST.\nhttps://n
+ ewscience.ac/jpm-healthcare-conference-2027/beone-medicines
+URL:https://newscience.ac/jpm-healthcare-conference-2027/beone-medicines
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-gsk@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T153000Z
+DTEND:20270112T161000Z
+SUMMARY:GSK at JPM 2027
+DESCRIPTION:Starts at 7:30 AM PT\, 10:30 AM ET. The end is our estimate.\nS
+ peaker: Luke Miels\, CEO\nIn the company's words: Luke Miels\, Chief Execu
+ tive Officer\, will attend the J.P. Morgan 2027 Healthcare Conference in S
+ an Francisco and participate in a fireside chat on Tuesday\, 12 January 20
+ 27 at 7:30 AM PST (3:30 PM GMT).\nhttps://newscience.ac/jpm-healthcare-con
+ ference-2027/gsk
+URL:https://newscience.ac/jpm-healthcare-conference-2027/gsk
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-angelini-pharma@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T160000Z
+DTEND:20270112T162500Z
+SUMMARY:Angelini Pharma at JPM 2027
+DESCRIPTION:Starts at 8:00 AM PT\, 11:00 AM ET. The end is our estimate.\nS
+ peaker: Sergio Marullo di Condojanni\, CEO and Preethi Sundaram\, Chief Bu
+ siness Officer and Interim CSO\nIn the company's words: will attend and pr
+ esent at the 45th Annual J.P. Morgan Healthcare Conference in San Francisc
+ o\, California\, on Tuesday\, January 12\, 2027\, at 8:00 a.m. PST.\nhttps
+ ://newscience.ac/jpm-healthcare-conference-2027/angelini-pharma
+URL:https://newscience.ac/jpm-healthcare-conference-2027/angelini-pharma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-agilent-technologies@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T161500Z
+DTEND:20270112T165500Z
+SUMMARY:Agilent Technologies (A) at JPM 2027
+DESCRIPTION:Starts at 8:15 AM PT\, 11:15 AM ET.\nSpeaker: Padraig McDonnell
+ \, CEO and Adam Elinoff\, CFO\nIn the company's words: will present at the
+  45th Annual J.P. Morgan Healthcare Conference at 8:15 a.m. to 8:55 a.m. P
+ ST on Tuesday\, Jan. 12\, 2027.\nhttps://newscience.ac/jpm-healthcare-conf
+ erence-2027/agilent-technologies
+URL:https://newscience.ac/jpm-healthcare-conference-2027/agilent-technologi
+ es
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-chugai@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T170000Z
+DTEND:20270112T174000Z
+SUMMARY:Chugai Pharmaceutical (Tokyo: 4519) at JPM 2027
+DESCRIPTION:Starts at 9:00 AM PT\, 12:00 PM ET. The end is our estimate.\nI
+ n the company's words: 45th Annual J.P. Morgan Healthcare Conference Jan 1
+ 3\, 2027 02:00 (JST)\nhttps://newscience.ac/jpm-healthcare-conference-2027
+ /chugai
+URL:https://newscience.ac/jpm-healthcare-conference-2027/chugai
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-vera-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T170000Z
+DTEND:20270112T174000Z
+SUMMARY:Vera Therapeutics (VERA) at JPM 2027
+DESCRIPTION:Starts at 9:00 AM PT\, 12:00 PM ET. The end is our estimate.\nS
+ peaker: Marshall Fordyce\, Founder and CEO\nListen on ir.veratx.com\nIn th
+ e company's words: Date: Tuesday\, January 12\, 2027 Time: 9:00 AM PT\nhtt
+ ps://newscience.ac/jpm-healthcare-conference-2027/vera-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/vera-therapeutics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-acadia-pharmaceuticals@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T174500Z
+DTEND:20270112T182500Z
+SUMMARY:Acadia Pharmaceuticals (ACAD) at JPM 2027
+DESCRIPTION:Starts at 9:45 AM PT\, 12:45 PM ET. The end is our estimate.\nS
+ peaker: Catherine Owen Adams\, CEO\nListen on acadia.com\nIn the company's
+  words: Catherine Owen Adams\, Chief Executive Officer\, will represent th
+ e company during a session scheduled on Tuesday\, January 12\, 2027\, at 9
+ :45 a.m. Pacific Time / 12:45 p.m. Eastern Time.\nhttps://newscience.ac/jp
+ m-healthcare-conference-2027/acadia-pharmaceuticals
+URL:https://newscience.ac/jpm-healthcare-conference-2027/acadia-pharmaceuti
+ cals
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-medline@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T174500Z
+DTEND:20270112T182500Z
+SUMMARY:Medline (MDLN) at JPM 2027
+DESCRIPTION:Starts at 9:45 AM PT\, 12:45 PM ET. The end is our estimate.\nS
+ peaker: Jim Boyle\, CEO and Mike Drazin\, CFO\nListen on ir.medline.com\nI
+ n the company's words: today announced that Jim Boyle\, chief executive of
+ ficer\, and Mike Drazin\, chief financial officer\, are scheduled to prese
+ nt at the J.P. Morgan 2027 Healthcare Conference in San Francisco on Tuesd
+ ay\, January 12\, 2027\, at 9:45am Pacific Standard Time (PST).\nhttps://n
+ ewscience.ac/jpm-healthcare-conference-2027/medline
+URL:https://newscience.ac/jpm-healthcare-conference-2027/medline
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-secretome-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T180000Z
+DTEND:20270112T182500Z
+SUMMARY:Secretome Therapeutics at JPM 2027
+DESCRIPTION:Starts at 10:00 AM PT\, 1:00 PM ET.\nSpeaker: Vinny Jindal\, Pr
+ esident and CEO\nIn the company's words: Secretome Therapeutics' presentat
+ ion is scheduled for Tuesday\, January 12\, 2027\, from 10:00 AM to 10:25 
+ AM Pacific Time\, at The Westin St. Francis in San Francisco.\nhttps://new
+ science.ac/jpm-healthcare-conference-2027/secretome-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/secretome-therapeu
+ tics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-danaher@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T183000Z
+DTEND:20270112T191000Z
+SUMMARY:Danaher (DHR) at JPM 2027
+DESCRIPTION:Starts at 10:30 AM PT\, 1:30 PM ET. The end is our estimate.\nS
+ peaker: Julie Sawyer Montgomery\, President and CEO\nListen on danaher.com
+ \nIn the company's words: Danaher Corporation (NYSE: DHR ) announced that 
+ its President and Chief Executive Officer\, Julie Sawyer Montgomery\, will
+  be presenting at the J.P. Morgan Healthcare Conference in San Francisco\,
+  California on Tuesday\, January 12\, 2027 at 10:30 a.m. PT.\nhttps://news
+ cience.ac/jpm-healthcare-conference-2027/danaher
+URL:https://newscience.ac/jpm-healthcare-conference-2027/danaher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-henry-schein@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T191500Z
+DTEND:20270112T195500Z
+SUMMARY:Henry Schein (HSIC) at JPM 2027
+DESCRIPTION:Starts at 11:15 AM PT\, 2:15 PM ET. The end is our estimate.\nS
+ peaker: Fred Lowery\, CEO and Emmanuel Caprais\, CFO\nListen on henryschei
+ n.com\nIn the company's words: Fred Lowery\, Chief Executive Officer\, and
+  Emmanuel Caprais\, Chief Financial Officer\, will present at J.P. Morgan'
+ s Healthcare Investor Conference on Tuesday\, January 12\, 2027\, at 11:15
+  a.m. PST / 2:15 p.m. EST\, at The Westin St. Francis hotel in San Francis
+ co.\nhttps://newscience.ac/jpm-healthcare-conference-2027/henry-schein
+URL:https://newscience.ac/jpm-healthcare-conference-2027/henry-schein
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-absci@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T213000Z
+DTEND:20270112T221000Z
+SUMMARY:Absci (ABSI) at JPM 2027
+DESCRIPTION:Starts at 1:30 PM PT\, 4:30 PM ET. The end is our estimate.\nLi
+ sten on investors.absci.com\nIn the company's words: Absci management is s
+ cheduled to present on Tuesday\, January 12th at 1:30 p.m. Pacific Time (4
+ :30 p.m. Eastern Time).\nhttps://newscience.ac/jpm-healthcare-conference-2
+ 027/absci
+URL:https://newscience.ac/jpm-healthcare-conference-2027/absci
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-adarx-pharmaceuticals@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T213000Z
+DTEND:20270112T221000Z
+SUMMARY:ADARx Pharmaceuticals (ADRX) at JPM 2027
+DESCRIPTION:Starts at 1:30 PM PT\, 4:30 PM ET. The end is our estimate.\nSp
+ eaker: Zhen Li\, President and CEO\nIn the company's words: today announce
+ d that Zhen Li\, Ph.D.\, President and Chief Executive Officer\, will pres
+ ent at the J.P. Morgan 2027 Healthcare Conference in San Francisco\, CA on
+  Tuesday\, January 12\, at 1:30 p.m. PT.\nhttps://newscience.ac/jpm-health
+ care-conference-2027/adarx-pharmaceuticals
+URL:https://newscience.ac/jpm-healthcare-conference-2027/adarx-pharmaceutic
+ als
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-goodrx@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T213000Z
+DTEND:20270112T221000Z
+SUMMARY:GoodRx (GDRX) at JPM 2027
+DESCRIPTION:Starts at 1:30 PM PT\, 4:30 PM ET. The end is our estimate.\nLi
+ sten on investors.goodrx.com\nIn the company's words: will participate in 
+ a fireside chat at the 45th Annual J.P. Morgan Healthcare Conference in Sa
+ n Francisco\, CA on Tuesday\, January 12\, 2027 at 1:30 p.m. Pacific Time 
+ (4:30 p.m. Eastern Time).\nhttps://newscience.ac/jpm-healthcare-conference
+ -2027/goodrx
+URL:https://newscience.ac/jpm-healthcare-conference-2027/goodrx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-ingersoll-rand@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T213000Z
+DTEND:20270112T221000Z
+SUMMARY:Ingersoll Rand (IR) at JPM 2027
+DESCRIPTION:Starts at 1:30 PM PT\, 4:30 PM ET. The end is our estimate.\nSp
+ eaker: Vicente Reynal\, Chairman and CEO and Shaun Carlson\, Senior Vice P
+ resident\nIn the company's words: will present at the J.P. Morgan 2027 Hea
+ lthcare Conference on Tuesday\, January 12\, 2027\, at 1:30 p.m. Pacific T
+ ime.\nhttps://newscience.ac/jpm-healthcare-conference-2027/ingersoll-rand
+URL:https://newscience.ac/jpm-healthcare-conference-2027/ingersoll-rand
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-haemonetics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T221500Z
+DTEND:20270112T225500Z
+SUMMARY:Haemonetics (HAE) at JPM 2027
+DESCRIPTION:Starts at 2:15 PM PT\, 5:15 PM ET. The end is our estimate.\nSp
+ eaker: Chris Simon\, President and CEO\nIn the company's words: Haemonetic
+ s Corporation (NYSE: HAE ) announced that Chris Simon\, President and CEO\
+ , will present at the 45th Annual J.P. Morgan Healthcare Conference in San
+  Francisco on Tuesday\, January 12\, 2027 at 2:15 pm Pacific Time.\nhttps:
+ //newscience.ac/jpm-healthcare-conference-2027/haemonetics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/haemonetics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-mbx-biosciences@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T221500Z
+DTEND:20270112T225500Z
+SUMMARY:MBX Biosciences (MBX) at JPM 2027
+DESCRIPTION:Starts at 2:15 PM PT\, 5:15 PM ET. The end is our estimate.\nSp
+ eaker: Steve Hoerter\, Chairman and CEO and Sam Azoulay\, CMO\nListen on i
+ nvestors.mbxbio.com\nIn the company's words: Date: Tuesday\, January 12\, 
+ 2027 Format: Company presentation and 1x1 meetings Time: 2:15 p.m. PT / 5:
+ 15 p.m. ET\nhttps://newscience.ac/jpm-healthcare-conference-2027/mbx-biosc
+ iences
+URL:https://newscience.ac/jpm-healthcare-conference-2027/mbx-biosciences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-septerna@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T221500Z
+DTEND:20270112T225500Z
+SUMMARY:Septerna (SEPN) at JPM 2027
+DESCRIPTION:Starts at 2:15 PM PT\, 5:15 PM ET. The end is our estimate.\nSp
+ eaker: Jeffrey Finer\, CEO and co-founder\nListen on septerna.com\nIn the 
+ company's words: today announced that Jeffrey Finer\, M.D.\, Ph.D.\, chief
+  executive officer and co-founder of Septerna\, will present at the 45th A
+ nnual J.P. Morgan Healthcare Conference on Tuesday\, January 12\, 2027\, a
+ t 2:15 p.m. PT in San Francisco.\nhttps://newscience.ac/jpm-healthcare-con
+ ference-2027/septerna
+URL:https://newscience.ac/jpm-healthcare-conference-2027/septerna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-glaukos@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T230000Z
+DTEND:20270112T234000Z
+SUMMARY:Glaukos (GKOS) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET. The end is our estimate.\nLi
+ sten on investors.glaukos.com\nIn the company's words: today announced tha
+ t its management is scheduled to participate in the 45th Annual J.P. Morga
+ n Healthcare Conference on Tuesday\, January 12\, 2027\, at 3:00 p.m. PT i
+ n San Francisco\, CA.\nhttps://newscience.ac/jpm-healthcare-conference-202
+ 7/glaukos
+URL:https://newscience.ac/jpm-healthcare-conference-2027/glaukos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-icu-medical@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T230000Z
+DTEND:20270112T234000Z
+SUMMARY:ICU Medical (ICUI) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET. The end is our estimate.\nLi
+ sten on icumed.com\nIn the company's words: today announced that managemen
+ t will participate in the J.P. Morgan 2027 Healthcare Conference in San Fr
+ ancisco on Tuesday\, January 12\, 2027. The presentation will begin at 3:0
+ 0 p.m. PT (6:00 p.m. ET)\nhttps://newscience.ac/jpm-healthcare-conference-
+ 2027/icu-medical
+URL:https://newscience.ac/jpm-healthcare-conference-2027/icu-medical
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-labcorp@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T230000Z
+DTEND:20270112T234000Z
+SUMMARY:Labcorp (LH) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET. The end is our estimate.\nLi
+ sten on ir.labcorp.com\nIn the company's words: announced today that the c
+ ompany will participate in a fireside chat at the 45th Annual J.P. Morgan 
+ Healthcare Conference on Tuesday\, Jan. 12 at 3 p.m. PST.\nhttps://newscie
+ nce.ac/jpm-healthcare-conference-2027/labcorp
+URL:https://newscience.ac/jpm-healthcare-conference-2027/labcorp
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-viatris@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270112T230000Z
+DTEND:20270112T234000Z
+SUMMARY:Viatris (VTRS) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET. The end is our estimate.\nLi
+ sten on investor.viatris.com\nIn the company's words: the Company will pre
+ sent at the 45 th Annual J.P. Morgan Healthcare Conference on Tuesday\, Ja
+ n. 12\, 2027. The Company's presentation and fireside chat will begin at 3
+  p.m. PT / 6 p.m. ET.\nhttps://newscience.ac/jpm-healthcare-conference-202
+ 7/viatris
+URL:https://newscience.ac/jpm-healthcare-conference-2027/viatris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-first-tracks-biotherapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T003000Z
+DTEND:20270113T011000Z
+SUMMARY:First Tracks Biotherapeutics (TRAX) at JPM 2027
+DESCRIPTION:Starts at 4:30 PM PT\, 7:30 PM ET. The end is our estimate.\nSp
+ eaker: Daniel Faga\, President and CEO\nListen on ir.firsttracksbio.com\nI
+ n the company's words: today announced that Daniel Faga\, president and ch
+ ief executive officer\, will present at the 45th Annual J.P. Morgan Health
+ care Conference on Tuesday\, Jan. 12\, 2027 at 4:30pm PT / 7:30pm ET.\nhtt
+ ps://newscience.ac/jpm-healthcare-conference-2027/first-tracks-biotherapeu
+ tics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/first-tracks-bioth
+ erapeutics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-nanoscope-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T003000Z
+DTEND:20270113T005500Z
+SUMMARY:Nanoscope Therapeutics at JPM 2027
+DESCRIPTION:Starts at 4:30 PM PT\, 7:30 PM ET. The end is our estimate.\nSp
+ eaker: Sulagna Bhattacharya\, CEO\nIn the company's words: Date & Time: Tu
+ esday\, January 12\, 2027\, 4:30 PM PT\nhttps://newscience.ac/jpm-healthca
+ re-conference-2027/nanoscope-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/nanoscope-therapeu
+ tics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-alignment-healthcare@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T011500Z
+DTEND:20270113T015500Z
+SUMMARY:Alignment Healthcare (ALHC) at JPM 2027
+DESCRIPTION:Starts at 5:15 PM PT\, 8:15 PM ET. The end is our estimate.\nLi
+ sten on ir.alignmenthealth.com\nIn the company's words: today announced th
+ at it will present at the 2027 J.P. Morgan Healthcare Conference in San Fr
+ ancisco\, California on Tuesday\, Jan. 12\, at 5:15 p.m. PST.\nhttps://new
+ science.ac/jpm-healthcare-conference-2027/alignment-healthcare
+URL:https://newscience.ac/jpm-healthcare-conference-2027/alignment-healthca
+ re
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-gmr-solutions@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T153000Z
+DTEND:20270113T161000Z
+SUMMARY:GMR Solutions (GMRS) at JPM 2027
+DESCRIPTION:Starts at 7:30 AM PT\, 10:30 AM ET. The end is our estimate.\nL
+ isten on investors.globalmedicalresponse.com\nIn the company's words: toda
+ y announced that Company management will present at the 45th Annual J.P. M
+ organ Healthcare Conference on Wednesday\, January 13\, 2027 at 7:30 a.m. 
+ Pacific Time.\nhttps://newscience.ac/jpm-healthcare-conference-2027/gmr-so
+ lutions
+URL:https://newscience.ac/jpm-healthcare-conference-2027/gmr-solutions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-atricure@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T161500Z
+DTEND:20270113T165500Z
+SUMMARY:AtriCure (ATRC) at JPM 2027
+DESCRIPTION:Starts at 8:15 AM PT\, 11:15 AM ET. The end is our estimate.\nL
+ isten on ir.atricure.com\nIn the company's words: AtriCure's management is
+  scheduled to present on Wednesday\, January 13\, 2027\, at 8:15 a.m. Paci
+ fic Standard Time.\nhttps://newscience.ac/jpm-healthcare-conference-2027/a
+ tricure
+URL:https://newscience.ac/jpm-healthcare-conference-2027/atricure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-regenxbio@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T161500Z
+DTEND:20270113T165500Z
+SUMMARY:REGENXBIO (RGNX) at JPM 2027
+DESCRIPTION:Starts at 8:15 AM PT\, 11:15 AM ET. The end is our estimate.\nL
+ isten on regenxbio.com\nIn the company's words: Date and Time: Wednesday\,
+  January 13\, 2027 at 8:15 a.m. PT\nhttps://newscience.ac/jpm-healthcare-c
+ onference-2027/regenxbio
+URL:https://newscience.ac/jpm-healthcare-conference-2027/regenxbio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-generate-biomedicines@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T170000Z
+DTEND:20270113T174000Z
+SUMMARY:Generate Biomedicines (GENB) at JPM 2027
+DESCRIPTION:Starts at 9:00 AM PT\, 12:00 PM ET. The end is our estimate.\nS
+ peaker: Mike Nally\, CEO\nIn the company's words: will present at the 45th
+  Annual J.P. Morgan Healthcare Conference in San Francisco on Wednesday\, 
+ Jan. 13\, 2027\, at 9 a.m.\, PT.\nhttps://newscience.ac/jpm-healthcare-con
+ ference-2027/generate-biomedicines
+URL:https://newscience.ac/jpm-healthcare-conference-2027/generate-biomedici
+ nes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-legend-biotech@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T170000Z
+DTEND:20270113T174000Z
+SUMMARY:Legend Biotech (LEGN) at JPM 2027
+DESCRIPTION:Starts at 9:00 AM PT\, 12:00 PM ET. The end is our estimate.\nS
+ peaker: Ingrid Zhang\, CEO\nIn the company's words: will provide the lates
+ t company updates at the 45th annual J.P. Morgan Healthcare Conference in 
+ San Francisco\, CA\, on Wednesday\, January 13\, 2027\, at 9:00 a.m. PT.\n
+ https://newscience.ac/jpm-healthcare-conference-2027/legend-biotech
+URL:https://newscience.ac/jpm-healthcare-conference-2027/legend-biotech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-freenome@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T174500Z
+DTEND:20270113T182500Z
+SUMMARY:Freenome (FRNM) at JPM 2027
+DESCRIPTION:Starts at 9:45 AM PT\, 12:45 PM ET.\nListen on investors.freeno
+ me.com\nIn the company's words: Management will host a presentation from 9
+ :45 to 10:25 am Pacific Time on Wednesday\, Jan. 13\, 2027.\nhttps://newsc
+ ience.ac/jpm-healthcare-conference-2027/freenome
+URL:https://newscience.ac/jpm-healthcare-conference-2027/freenome
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-sellas-life-sciences@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T174500Z
+DTEND:20270113T182500Z
+SUMMARY:SELLAS Life Sciences (SLS) at JPM 2027
+DESCRIPTION:Starts at 9:45 AM PT\, 12:45 PM ET. The end is our estimate.\nS
+ peaker: Angelos Stergiou\, President and CEO\nIn the company's words: Date
+ : Wednesday\, January 13\, 2027 Time: 9:45 a.m. PT / 12:45 p.m. ET\nhttps:
+ //newscience.ac/jpm-healthcare-conference-2027/sellas-life-sciences
+URL:https://newscience.ac/jpm-healthcare-conference-2027/sellas-life-scienc
+ es
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-element-biosciences@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T190000Z
+DTEND:20270113T192500Z
+SUMMARY:Element Biosciences at JPM 2027
+DESCRIPTION:Starts at 11:00 AM PT\, 2:00 PM ET. The end is our estimate.\nS
+ peaker: Molly He\, CEO\nIn the company's words: The presentation will take
+  place at The Westin St. Francis Hotel at 11:00am Pacific Time on Wednesda
+ y\, January 13\, 2027.\nhttps://newscience.ac/jpm-healthcare-conference-20
+ 27/element-biosciences
+URL:https://newscience.ac/jpm-healthcare-conference-2027/element-bioscience
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-beam-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T191500Z
+DTEND:20270113T195500Z
+SUMMARY:Beam Therapeutics (BEAM) at JPM 2027
+DESCRIPTION:Starts at 11:15 AM PT\, 2:15 PM ET. The end is our estimate.\nS
+ peaker: John Evans\, CEO\nListen on beamtx.com\nIn the company's words: to
+ day announced that John Evans\, chief executive officer of Beam\, will pre
+ sent at the 45th Annual J.P. Morgan Healthcare Conference on Wednesday\, J
+ anuary 13\, 2027\, at 11:15 a.m. PT in San Francisco.\nhttps://newscience.
+ ac/jpm-healthcare-conference-2027/beam-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/beam-therapeutics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-eyepoint@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T191500Z
+DTEND:20270113T195500Z
+SUMMARY:EyePoint (EYPT) at JPM 2027
+DESCRIPTION:Starts at 11:15 AM PT\, 2:15 PM ET. The end is our estimate.\nS
+ peaker: Jay S. Duker\, President and CEO\nListen on eyepoint.bio\nIn the c
+ ompany's words: today announced that Jay S. Duker\, M.D.\, President and C
+ hief Executive Officer of EyePoint will present at the 45th Annual J.P. Mo
+ rgan Healthcare Conference in San Francisco on Wednesday\, January 13\, 20
+ 27 at 11:15 a.m. PT / 2:15 p.m. ET.\nhttps://newscience.ac/jpm-healthcare-
+ conference-2027/eyepoint
+URL:https://newscience.ac/jpm-healthcare-conference-2027/eyepoint
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-grail@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T191500Z
+DTEND:20270113T195500Z
+SUMMARY:GRAIL (GRAL) at JPM 2027
+DESCRIPTION:Starts at 11:15 AM PT\, 2:15 PM ET. The end is our estimate.\nL
+ isten on investors.grail.com\nIn the company's words: GRAIL\, Inc. (Nasdaq
+ : GRAL )\, a healthcare company whose mission is to detect cancer early wh
+ en it can be cured\, today announced that company management will present 
+ at the J.P. Morgan 2027 Healthcare Conference in San Francisco on Wednesda
+ y\, Jan. 13 at 11:15 a.m. PT.\nhttps://newscience.ac/jpm-healthcare-confer
+ ence-2027/grail
+URL:https://newscience.ac/jpm-healthcare-conference-2027/grail
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-butterfly-network@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T213000Z
+DTEND:20270113T221000Z
+SUMMARY:Butterfly Network (BFLY) at JPM 2027
+DESCRIPTION:Starts at 1:30 PM PT\, 4:30 PM ET. The end is our estimate.\nIn
+  the company's words: Joseph DeVivo\, President\, Chief Executive Officer 
+ & Chairman\; John Doherty\, Executive Vice President & Chief Financial Off
+ icer\; and Megan Carlson\, Senior Vice President – Accounting & Finance\
+ , Chief Accounting Officer will host investor meetings and the Company wil
+ l present on Wednesday\, January 13\, 2027 at 1:30 PM PST.\nhttps://newsci
+ ence.ac/jpm-healthcare-conference-2027/butterfly-network
+URL:https://newscience.ac/jpm-healthcare-conference-2027/butterfly-network
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-4d-molecular-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T221500Z
+DTEND:20270113T225500Z
+SUMMARY:4D Molecular Therapeutics (FDMT) at JPM 2027
+DESCRIPTION:Starts at 2:15 PM PT\, 5:15 PM ET. The end is our estimate.\nLi
+ sten on ir.4dmoleculartherapeutics.com\nIn the company's words: 45 th Annu
+ al J.P. Morgan Healthcare Conference : Wednesday\, January 13\, 2027\; pre
+ sentation at 2:15 p.m. PT\nhttps://newscience.ac/jpm-healthcare-conference
+ -2027/4d-molecular-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/4d-molecular-thera
+ peutics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-billiontoone@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T221500Z
+DTEND:20270113T225500Z
+SUMMARY:BillionToOne (BLLN) at JPM 2027
+DESCRIPTION:Starts at 2:15 PM PT\, 5:15 PM ET.\nListen on investors.billion
+ toone.com\nIn the company's words: Management will present from 2:15pm to 
+ 2:55pm Pacific Time on Wednesday\, January 13\, 2027.\nhttps://newscience.
+ ac/jpm-healthcare-conference-2027/billiontoone
+URL:https://newscience.ac/jpm-healthcare-conference-2027/billiontoone
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-alphatec@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T230000Z
+DTEND:20270113T234000Z
+SUMMARY:Alphatec (ATEC) (ATEC) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET. The end is our estimate.\nIn
+  the company's words: Management is scheduled to present on Wednesday Janu
+ ary 13\, 2027 at 3:00pm PT.\nhttps://newscience.ac/jpm-healthcare-conferen
+ ce-2027/alphatec
+URL:https://newscience.ac/jpm-healthcare-conference-2027/alphatec
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-beta-bionics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T230000Z
+DTEND:20270113T234000Z
+SUMMARY:Beta Bionics (BBNX) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET. The end is our estimate.\nLi
+ sten on investors.betabionics.com\nIn the company's words: today announced
+  that management will present at the 45th Annual J.P. Morgan Healthcare Co
+ nference on Wednesday\, January 13\, 2027\, at 3:00 p.m. (Pacific Time).\n
+ https://newscience.ac/jpm-healthcare-conference-2027/beta-bionics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/beta-bionics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-claris-biotherapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T230000Z
+DTEND:20270113T232500Z
+SUMMARY:Claris Biotherapeutics at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET.\nSpeaker: Stephen Brady\, Pr
+ esident and CEO\nIn the company's words: Date: Wednesday\, January 13\, 20
+ 27 Time: 3:00-3:25 p.m. PT\nhttps://newscience.ac/jpm-healthcare-conferenc
+ e-2027/claris-biotherapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/claris-biotherapeu
+ tics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-minimed@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T230000Z
+DTEND:20270113T234000Z
+SUMMARY:MiniMed (MMED) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET. The end is our estimate.\nSp
+ eaker: Que Dallara\, CEO and Chad Spooner\, CFO\nListen on investors.minim
+ ed.com\nIn the company's words: Que Dallara\, Chief Executive Officer\, wi
+ ll make a formal presentation on the company on Wednesday\, January 13\, 2
+ 027\, at 3:00 p.m. PST.\nhttps://newscience.ac/jpm-healthcare-conference-2
+ 027/minimed
+URL:https://newscience.ac/jpm-healthcare-conference-2027/minimed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-opus-genetics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T230000Z
+DTEND:20270113T234000Z
+SUMMARY:Opus Genetics (IRD) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET. The end is our estimate.\nSp
+ eaker: George Magrath\, CEO\nIn the company's words: George Magrath\, M.D.
+ \, Chief Executive Officer\, will present at the J.P. Morgan 2027 Healthca
+ re Conference on Wednesday\, January 13\, 2027 at 3:00 p.m. PT.\nhttps://n
+ ewscience.ac/jpm-healthcare-conference-2027/opus-genetics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/opus-genetics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-twist-bioscience@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T234500Z
+DTEND:20270114T002500Z
+SUMMARY:Twist Bioscience (TWST) at JPM 2027
+DESCRIPTION:Starts at 3:45 PM PT\, 6:45 PM ET. The end is our estimate.\nSp
+ eaker: Emily M. Leproust\, CEO and co-founder\nIn the company's words: tod
+ ay announced that Emily M. Leproust\, Ph.D.\, CEO and co-founder of Twist 
+ Bioscience\, will present at the J.P. Morgan 2027 Healthcare Conference on
+  Wednesday\, January 13\, 2027 at 3:45 pm Pacific Time in San Francisco.\n
+ https://newscience.ac/jpm-healthcare-conference-2027/twist-bioscience
+URL:https://newscience.ac/jpm-healthcare-conference-2027/twist-bioscience
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-arnatar-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T003000Z
+DTEND:20270114T005500Z
+SUMMARY:Arnatar Therapeutics at JPM 2027
+DESCRIPTION:Starts at 4:30 PM PT\, 7:30 PM ET. The end is our estimate.\nIn
+  the company's words: The company presentation is scheduled for Wednesday\
+ , January 13\, 2027\, at 4:30 p.m. Pacific Time.\nhttps://newscience.ac/jp
+ m-healthcare-conference-2027/arnatar-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/arnatar-therapeuti
+ cs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-embecta@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T003000Z
+DTEND:20270114T011000Z
+SUMMARY:Embecta (EMBC) at JPM 2027
+DESCRIPTION:Starts at 4:30 PM PT\, 7:30 PM ET. The end is our estimate.\nLi
+ sten on investors.embecta.com\nIn the company's words: today announced tha
+ t management will present at the J.P. Morgan Healthcare Conference in San 
+ Francisco on Wednesday\, January 13\, 2027\, at 4:30 p.m. PT / 7:30 p.m. E
+ T.\nhttps://newscience.ac/jpm-healthcare-conference-2027/embecta
+URL:https://newscience.ac/jpm-healthcare-conference-2027/embecta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-neogen@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T003000Z
+DTEND:20270114T011000Z
+SUMMARY:Neogen (NEOG) at JPM 2027
+DESCRIPTION:Starts at 4:30 PM PT\, 7:30 PM ET. The end is our estimate.\nSp
+ eaker: Mike Nassif\, President and CEO\nListen on investors.neogen.com\nIn
+  the company's words: Mike Nassif\, Neogen’s President and CEO\, will pr
+ esent on Wednesday\, January 13\, 2027\, at 4:30 p.m. Pacific time (7:30 p
+ .m. Eastern time).\nhttps://newscience.ac/jpm-healthcare-conference-2027/n
+ eogen
+URL:https://newscience.ac/jpm-healthcare-conference-2027/neogen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-alpha-tau-medical@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T011500Z
+DTEND:20270114T015500Z
+SUMMARY:Alpha Tau Medical (DRTS) at JPM 2027
+DESCRIPTION:Starts at 5:15 PM PT\, 8:15 PM ET.\nSpeaker: Uzi Sofer\, CEO an
+ d Raphi Levy\, CFO and Robert Den\, CMO\nListen on alphatau.com\nIn the co
+ mpany's words: Date: January 13\, 2027 Time: 5:15PM PT – 5:55PM PT\nhttp
+ s://newscience.ac/jpm-healthcare-conference-2027/alpha-tau-medical
+URL:https://newscience.ac/jpm-healthcare-conference-2027/alpha-tau-medical
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-precigen@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T011500Z
+DTEND:20270114T015500Z
+SUMMARY:Precigen (PGEN) at JPM 2027
+DESCRIPTION:Starts at 5:15 PM PT\, 8:15 PM ET. The end is our estimate.\nSp
+ eaker: Helen Sabzevari\, President and CEO\nListen on investors.precigen.c
+ om\nIn the company's words: Dr. Sabzevari's company presentation is schedu
+ led for Wednesday\, January 13\, 2027 at 5:15 PM PT.\nhttps://newscience.a
+ c/jpm-healthcare-conference-2027/precigen
+URL:https://newscience.ac/jpm-healthcare-conference-2027/precigen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-kura-oncology@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T161500Z
+DTEND:20270114T165500Z
+SUMMARY:Kura Oncology (KURA) at JPM 2027
+DESCRIPTION:Starts at 8:15 AM PT\, 11:15 AM ET. The end is our estimate.\nL
+ isten on kuraoncology.com\nIn the company's words: will present at the 45t
+ h Annual J.P. Morgan Healthcare Conference in San Francisco on Thursday\, 
+ January 14\, 2027\, at 8:15 am PT.\nhttps://newscience.ac/jpm-healthcare-c
+ onference-2027/kura-oncology
+URL:https://newscience.ac/jpm-healthcare-conference-2027/kura-oncology
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-cytek-biosciences@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T170000Z
+DTEND:20270114T174000Z
+SUMMARY:Cytek Biosciences (CTKB) at JPM 2027
+DESCRIPTION:Starts at 9:00 AM PT\, 12:00 PM ET. The end is our estimate.\nS
+ peaker: Wenbin Jiang\, CEO and William McCombe\, CFO\nListen on investors.
+ cytekbio.com\nIn the company's words: CEO Wenbin Jiang and CFO William McC
+ ombe are scheduled to present on Thursday\, January 14th\, 2027\, at 9:00 
+ a.m. Pacific Time / 12:00 p.m. Eastern Time.\nhttps://newscience.ac/jpm-he
+ althcare-conference-2027/cytek-biosciences
+URL:https://newscience.ac/jpm-healthcare-conference-2027/cytek-biosciences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-verastem-oncology@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T170000Z
+DTEND:20270114T174000Z
+SUMMARY:Verastem Oncology (VSTM) at JPM 2027
+DESCRIPTION:Starts at 9:00 AM PT\, 12:00 PM ET. The end is our estimate.\nS
+ peaker: Michael P. Bailey\, incoming CEO\nListen on verastem.com\nIn the c
+ ompany's words: will present at the 45th Annual J.P. Morgan Healthcare Con
+ ference on Thursday\, January 14\, 2027\, at 9:00 am PT in San Francisco\,
+  CA.\nhttps://newscience.ac/jpm-healthcare-conference-2027/verastem-oncolo
+ gy
+URL:https://newscience.ac/jpm-healthcare-conference-2027/verastem-oncology
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-hemab-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T174500Z
+DTEND:20270114T182500Z
+SUMMARY:Hemab Therapeutics (COAG) at JPM 2027
+DESCRIPTION:Starts at 9:45 AM PT\, 12:45 PM ET. The end is our estimate.\nL
+ isten on ir.hemab.com\nIn the company's words: today announced that member
+ s of the Hemab Therapeutics management team will present at the 45 th Annu
+ al J.P. Morgan Healthcare Conference on Thursday\, January 14\, 2027\, at 
+ 9:45 AM PT.\nhttps://newscience.ac/jpm-healthcare-conference-2027/hemab-th
+ erapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/hemab-therapeutics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-palisade-bio@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T174500Z
+DTEND:20270114T182500Z
+SUMMARY:Palisade Bio (PALI) at JPM 2027
+DESCRIPTION:Starts at 9:45 AM PT\, 12:45 PM ET.\nListen on palisadebio.com\
+ nIn the company's words: Date: Thursday\, January 14\, 2027 Time: 9:45–1
+ 0:25 a.m. PT / 12:45–1:25 p.m. ET\nhttps://newscience.ac/jpm-healthcare-
+ conference-2027/palisade-bio
+URL:https://newscience.ac/jpm-healthcare-conference-2027/palisade-bio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-avita-medical@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T183000Z
+DTEND:20270114T191000Z
+SUMMARY:AVITA Medical (RCEL) at JPM 2027
+DESCRIPTION:Starts at 10:30 AM PT\, 1:30 PM ET. The end is our estimate.\nS
+ peaker: Cary Vance\, President and CEO\nListen on ir.avitamedical.com\nIn 
+ the company's words: today announced that Cary Vance\, President and Chief
+  Executive Officer\, will present at the 45th Annual J.P. Morgan Healthcar
+ e Conference on Thursday\, January 14\, 2027\, at 10.30 a.m. U.S. Pacific 
+ Time (Friday\, January 15\, 2027\, at 5:30 a.m. Australian Eastern Dayligh
+ t Time).\nhttps://newscience.ac/jpm-healthcare-conference-2027/avita-medic
+ al
+URL:https://newscience.ac/jpm-healthcare-conference-2027/avita-medical
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-senseonics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T183000Z
+DTEND:20270114T191000Z
+SUMMARY:Senseonics (SENS) at JPM 2027
+DESCRIPTION:Starts at 10:30 AM PT\, 1:30 PM ET. The end is our estimate.\nL
+ isten on senseonics.com\nIn the company's words: today announced that mana
+ gement will present at the J.P. Morgan 2027 Healthcare Conference in San F
+ rancisco on Thursday\, January 14\, 2027\, at 10:30 a.m. (Pacific Time).\n
+ https://newscience.ac/jpm-healthcare-conference-2027/senseonics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/senseonics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-ardelyx@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T191500Z
+DTEND:20270114T195500Z
+SUMMARY:Ardelyx (ARDX) at JPM 2027
+DESCRIPTION:Starts at 11:15 AM PT\, 2:15 PM ET. The end is our estimate.\nS
+ peaker: Mike Raab\, President and CEO\nListen on ir.ardelyx.com\nIn the co
+ mpany's words: will present at the 45th Annual J.P. Morgan Healthcare Conf
+ erence on Thursday\, January 14\, 2027 at 11:15am PT in San Francisco.\nht
+ tps://newscience.ac/jpm-healthcare-conference-2027/ardelyx
+URL:https://newscience.ac/jpm-healthcare-conference-2027/ardelyx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-pharmaessentia@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T193000Z
+DTEND:20270114T201000Z
+SUMMARY:PharmaEssentia (Taipei: 6446) at JPM 2027
+DESCRIPTION:Starts at 11:30 AM PT\, 2:30 PM ET. The end is our estimate.\nI
+ n the company's words: 45th Annual J.P. Morgan Healthcare Conference Prese
+ ntation Date: Thursday\, January 14\, 2027 Presentation Time: 11:30am PT (
+ 2:30pm ET)\nhttps://newscience.ac/jpm-healthcare-conference-2027/pharmaess
+ entia
+URL:https://newscience.ac/jpm-healthcare-conference-2027/pharmaessentia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-azenta@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T200000Z
+DTEND:20270114T204000Z
+SUMMARY:Azenta (AZTA) at JPM 2027
+DESCRIPTION:Starts at 12:00 PM PT\, 3:00 PM ET. The end is our estimate.\nS
+ peaker: Martin Madaus\, Interim President and CEO\nListen on investors.aze
+ nta.com\nIn the company's words: Azenta\, Inc. (Nasdaq: AZTA ) today annou
+ nced Dr. Martin Madaus\, Interim President and Chief Executive Officer\, w
+ ill present at the J.P. Morgan 2027 Healthcare Conference on Thursday\, Ja
+ nuary 14\, 2027\, beginning at 12:00 pm Pacific Time.\nhttps://newscience.
+ ac/jpm-healthcare-conference-2027/azenta
+URL:https://newscience.ac/jpm-healthcare-conference-2027/azenta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-candel-therapeutics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T200000Z
+DTEND:20270114T204000Z
+SUMMARY:Candel Therapeutics (CADL) at JPM 2027
+DESCRIPTION:Starts at 12:00 PM PT\, 3:00 PM ET. The end is our estimate.\nS
+ peaker: Paul Peter Tak\, President and CEO\nListen on candeltx.com\nIn the
+  company's words: Date / Time: Thursday\, January 14\, 2027\, at 12:00 PM 
+ PST\nhttps://newscience.ac/jpm-healthcare-conference-2027/candel-therapeut
+ ics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/candel-therapeutic
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-clover-health@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T200000Z
+DTEND:20270114T204000Z
+SUMMARY:Clover Health (CLOV) at JPM 2027
+DESCRIPTION:Starts at 12:00 PM PT\, 3:00 PM ET. The end is our estimate.\nS
+ peaker: Andrew Toy\, CEO\nListen on investors.cloverhealth.com\nIn the com
+ pany's words: Chief Executive Officer\, Andrew Toy\, will present at the J
+ .P. Morgan 2027 Healthcare Conference on Thursday\, January 14\, 2027\, at
+  3:00 p.m. Eastern Time.\nhttps://newscience.ac/jpm-healthcare-conference-
+ 2027/clover-health
+URL:https://newscience.ac/jpm-healthcare-conference-2027/clover-health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-immunitybio@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T200000Z
+DTEND:20270114T204000Z
+SUMMARY:ImmunityBio (IBRX) at JPM 2027
+DESCRIPTION:Starts at 12:00 PM PT\, 3:00 PM ET.\nSpeaker: Patrick Soon-Shio
+ ng\, Founder and Executive Chairman\nListen on ir.immunitybio.com\nIn the 
+ company's words: Date and Time: Thursday\, January 14\, 2027\, 12:00-12:40
+  p.m. (PST)\nhttps://newscience.ac/jpm-healthcare-conference-2027/immunity
+ bio
+URL:https://newscience.ac/jpm-healthcare-conference-2027/immunitybio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-everest-medicines@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T201500Z
+DTEND:20270114T205500Z
+SUMMARY:Everest Medicines (Hong Kong: 1952) at JPM 2027
+DESCRIPTION:Starts at 12:15 PM PT\, 3:15 PM ET. The end is our estimate.\nS
+ peaker: Ian Woo\, President and CFO\nIn the company's words: Date: Thursda
+ y\, January 14\, 2027 Time: 12:15 p.m. PT\nhttps://newscience.ac/jpm-healt
+ hcare-conference-2027/everest-medicines
+URL:https://newscience.ac/jpm-healthcare-conference-2027/everest-medicines
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-jcr-pharmaceuticals@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T201500Z
+DTEND:20270114T205500Z
+SUMMARY:JCR Pharmaceuticals (Tokyo: 4552) at JPM 2027
+DESCRIPTION:Starts at 12:15 PM PT\, 3:15 PM ET. The end is our estimate.\nS
+ peaker: Hiroyuki Sonoda\, President and CSO\nListen on jcrpharm.com\nIn th
+ e company's words: Date: Thursday\, January 14\, 2027 Time: 12:15 p.m. PST
+ \nhttps://newscience.ac/jpm-healthcare-conference-2027/jcr-pharmaceuticals
+URL:https://newscience.ac/jpm-healthcare-conference-2027/jcr-pharmaceutical
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-lotte-biologics@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART:20270114T221500Z
+DTEND:20270114T224000Z
+SUMMARY:LOTTE Biologics at JPM 2027
+DESCRIPTION:Starts at 2:15 PM PT\, 5:15 PM ET. The end is our estimate.\nIn
+  the company's words: LOTTE Biologics has been selected as an official pre
+ senting company at this year's conference and will deliver a presentation 
+ in the Asia-Pacific (APAC) Track at 2:15 p.m. on January 14 (local time).\
+ nhttps://newscience.ac/jpm-healthcare-conference-2027/lotte-biologics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/lotte-biologics
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
