@@ -9,8 +9,11 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - run: python3 update.py
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: |
+          python3 -m venv "$RUNNER_TEMP/planner"
+          "$RUNNER_TEMP/planner/bin/python" -m pip install --only-binary=:all: --require-hashes -r requirements.txt
+          "$RUNNER_TEMP/planner/bin/python" update.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

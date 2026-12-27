@@ -2,10 +2,10 @@
 
 Reads the open feed of NewScience (or a saved copy of it), then writes data/jpm-2027-schedule.csv,
 data/jpm-2027-schedule.json, data/jpm-2027-schedule.ics and the tables in README.md.
-Python 3.9 or newer, no packages.
+Install requirements.txt in a virtual environment before the first run.
 
     python update.py                      read the live feed
-    python update.py feed.json file.ics   read saved copies
+    python update.py feed.json file.ics catalysts.json fda-decisions.json   read saved copies
 """
 import csv
 import datetime as dt
@@ -14,6 +14,9 @@ import json
 import pathlib
 import sys
 import urllib.request
+from urllib.parse import urljoin
+
+from planner import publish
 
 FEED = "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027"
 HERE = pathlib.Path(__file__).resolve().parent
@@ -77,6 +80,13 @@ def main():
     readme = HERE / "README.md"
     text = readme.read_text(encoding="utf-8")
     head, rest = text.split(START)[0], text.split(END)[1]
+    # Once the conference starts the public calendar drops past talks. Keep the final
+    # pre-conference join intact while continuing to update the standalone schedule.
+    if dt.datetime.now(dt.timezone.utc).date().isoformat() <= min(feed["conference"]["days"]):
+        events = json.loads(read(urljoin(FEED,"/api/v1/catalysts"), 3))
+        filings = json.loads(read(urljoin(FEED,"/api/v1/fda-decisions"), 4))
+        planner = publish(feed, events, filings)
+        head = head.split("<!-- planner:start -->")[0] + "<!-- planner:start -->\n" + planner + "\n<!-- planner:end -->\n\n"
     readme.write_text(head + START + "\n" + "\n\n".join(parts) + "\n" + END + rest, encoding="utf-8")
     print(len(rows), "slots written")
 

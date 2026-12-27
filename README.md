@@ -6,7 +6,25 @@ The 45th J.P. Morgan Healthcare Conference is in San Francisco from January 11 t
 - [CSV](data/jpm-2027-schedule.csv), [JSON](data/jpm-2027-schedule.json), [calendar file (.ics)](data/jpm-2027-schedule.ics)
 - Live feed: `https://newscience.ac/api/v1/conferences/jpm-healthcare-2027` (add `?format=csv` or `?format=ics`)
 
-It is refreshed every day until the conference.
+The schedule refreshes daily. The meeting planner updates daily through January 11, 2027, then stays available as an opening-day snapshot.
+
+<!-- planner:start -->
+### Plan coverage by company
+
+[Download the Excel planner](https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/jpm-2027-planner.xlsx) · [Filter the linked events in your browser](https://lite.datasette.io/?ref=stable&url=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/jpm2027.db&metadata=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/metadata.json#/jpm2027/briefing?_col=company&_col=ticker&_col=timing&_col=event&_col=evidence) · [Get the SQLite file](https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/jpm2027.db)
+
+Of 98 presenters, **22** have a pending FDA target or an expected trial result in the index. They account for 14 filings and 38 expected readouts. Use the listed events to prepare questions. The companies have not necessarily said they will discuss them at JPM.
+
+- **Divide the talks.** There are [multiple talks at 28 different start times](https://lite.datasette.io/?ref=stable&url=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/jpm2027.db&metadata=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/metadata.json#/jpm2027/same_start). In Excel, choose Attend and enter an owner on Agenda. The sheet flags identical starts for the same person. It cannot catch overlaps with different starts.
+- **Look up a company.** [Filter presenters with upcoming events](https://lite.datasette.io/?ref=stable&url=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/jpm2027.db&metadata=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/metadata.json#/jpm2027/presenter_watchlist) or open Briefing in Excel. The evidence link on each row leads to the announcement and its context.
+- **Check the first quarter.** The [Q1 FDA list](https://lite.datasette.io/?ref=stable&url=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/jpm2027.db&metadata=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/metadata.json#/jpm2027/q1_fda) covers 39 pending filings across all companies in the index. Of those, 31 have a specific target day. [See only those with a JPM talk](https://lite.datasette.io/?ref=stable&url=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/jpm2027.db&metadata=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/metadata.json#/jpm2027/q1_at_jpm?_col=target&_col=company&_col=ticker&_col=day&_col=pt&_col=drug&_col=evidence). Targets can move. Separate applications for the same drug appear separately.
+
+Browser tables run locally with Datasette Lite. The first load downloads its software and the database. No account is required. Times are local to San Francisco (PT) and New York (ET).
+
+Schedule checked 2026-12-26. FDA list checked 2026-12-26. Company calendar last updated 2026-12-26. Downloaded files are snapshots. [Open the current evidence index](https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=dataset&utm_campaign=jpm-2027-planner) or [compare Pro alerts and team access](https://newscience.ac/pricing?utm_source=github&utm_medium=dataset&utm_campaign=jpm-2027-planner).
+
+The planner joins the public schedule and company calendar by talk URL, then links filings by evidence URL. Only announced talks and events already covered by the index appear. A zero means no match here. The timing shown is the announced window, never a forecast of the result.
+<!-- planner:end -->
 
 <!-- schedule:start -->
 **98 companies have announced when they speak.** Announcements last read on December 26, 2026.
@@ -129,6 +147,10 @@ It is refreshed every day until the conference.
 | 12:15 PM PT / 3:15 PM ET | [JCR Pharmaceuticals](https://newscience.ac/jpm-healthcare-conference-2027/jcr-pharmaceuticals) (Tokyo: 4552) | sells medicines in Japan and develops treatments for rare diseases | Hiroyuki Sonoda, President and CSO | [announcement](https://finance.yahoo.com/healthcare/articles/jcr-pharmaceuticals-present-45th-annual-143000451.html) |
 | 2:15 PM PT / 5:15 PM ET | [LOTTE Biologics](https://newscience.ac/jpm-healthcare-conference-2027/lotte-biologics) | manufactures biologic drugs under contract for other companies |  | [announcement](https://www.prnewswire.com/news-releases/lotte-biologics-to-participate-in-the-2027-jp-morgan-healthcare-conference-302970147.html) |
 <!-- schedule:end -->
+
+## Rebuild the planner
+
+Use Python with the dependencies in `requirements.txt`. Run `python update.py` from the repository directory. The script reads only the public schedule, calendar and filing feeds. It never opens your saved workbook. Save your own team's copy outside this directory.
 
 ## How it is made
 

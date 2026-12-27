@@ -1,0 +1,1 @@
+XlsxWriter==3.3.7 --hash=sha256:84de3a3305e003b4d5a8dfaa48af9b62dc0f3c8a216bda967d032e9e6ec738ae
