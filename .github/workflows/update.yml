@@ -14,11 +14,16 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/planner"
           "$RUNNER_TEMP/planner/bin/python" -m pip install --only-binary=:all: --require-hashes -r requirements.txt
           "$RUNNER_TEMP/planner/bin/python" update.py
+      - name: The events around the conference (what is here stays when the feed does not answer)
+        run: python3 events.py || echo "events not refreshed"
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md data
           git diff --cached --quiet || { git commit -m "JPM 2027 schedule of $(date -u +%F)"; git push; }
       - run: '"$RUNNER_TEMP/planner/bin/python" days.py'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: python3 events.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
