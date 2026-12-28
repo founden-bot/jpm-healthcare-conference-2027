@@ -194,3 +194,13 @@ Evaluating specific JPM 2027 presenting companies or AI-developed drugs ahead of
 
 - Interactive builder: [newscience.ac/diligence-brief](https://newscience.ac/diligence-brief?utm_source=github&utm_medium=readme&utm_campaign=jpm-2027-diligence-brief)
 - CLI script in this repo: `python3 scripts/diligence_brief.py --companies vertex,sarepta-therapeutics --format preview`
+
+## 12 JPM 2027 Peer Comparison Slates & Clinical Trial Completion Shifts (CC BY 4.0)
+
+Side-by-side comparison matrices of 3 to 15 competing sponsors and AI-designed clinical drugs checked against live ClinicalTrials.gov API v2 primary completion dates (358 unique Phase 2/3 trials tracked from Nov 2022 / Jun 2025 baselines, 82 specialist biotech 13F fund crosswalks):
+
+- **Interactive peer builder (Excel/CSV/PDF export & daily shift alerts):** [https://newscience.ac/diligence-brief](https://newscience.ac/diligence-brief)
+- **All 12 sector peer comparison matrices (individual releases):** [GitHub Releases](https://github.com/founden-bot/jpm-healthcare-conference-2027/releases) (Big Pharma, FDA Catalysts, AI Drug Discovery, Obesity/GLP-1, Gene Editing, Oncology/ADCs, Immunology, Rare Disease, Neurology/CNS, Radiopharma, Mid-Cap Biotech, RNA/siRNA)
+- **Open dataset archive with DataCite DOI (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25732663](https://doi.org/10.5281/zenodo.25732663)
+- **Technical walkthrough (Python, JSON & MCP):** [Dev.to Guide](https://dev.to/newscience_ac/comparing-12-biotech-big-pharma-peer-slates-ahead-of-jpm-2027-on-live-clinicaltrialsgov-4jlk)
+- **Institutional Biotech Event Data Feed ($299/month) & AWS Marketplace:** [https://newscience.ac/biotech-event-data](https://newscience.ac/biotech-event-data) | [AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-rtsgilmsydihm)
