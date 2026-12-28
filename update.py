@@ -14,9 +14,9 @@ import json
 import pathlib
 import sys
 import urllib.request
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
-from planner import publish
+from planner import link, publish
 
 FEED = "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027"
 HERE = pathlib.Path(__file__).resolve().parent
@@ -45,12 +45,28 @@ def clock(row):
     return " / ".join(f"{t:%I:%M %p}".lstrip("0") + zone for t, zone in ((at, " PT"), (at + dt.timedelta(hours=3), " ET")))
 
 
-def table(rows):
+def table(rows, groups=()):
+    """Linked times open only the talks that start together, using the feed's own selection."""
+    choices = {}
+    for group in groups:
+        agenda = group.get("jpm_agenda")
+        if not agenda:
+            continue
+        target = urlsplit(agenda["url"])
+        if (target.scheme, target.netloc) != ("https", urlsplit(FEED).netloc):
+            raise ValueError("Unexpected agenda origin")
+        choices[group["starts_at"]] = link(agenda["url"], "github")
+    linked = any(r.get("starts_at") in choices for r in rows)
     out = ["| Time | Company | What it does | Speaker | Source |", "|---|---|---|---|---|"]
     for row in rows:
         ticker = row.get("ticker") or row.get("listing")
         name = f"[{cell(row['company'])}]({row['url']})" + (f" ({ticker})" if ticker and ticker != row["company"] else "")
-        out.append(f"| {clock(row)} | {name} | {cell(row['does'])} | {cell(row.get('speaker'))} | [announcement]({row['source_url']}) |")
+        at = clock(row)
+        if row.get("starts_at") in choices:
+            at = f"[{at}]({choices[row['starts_at']]})"
+        out.append(f"| {at} | {name} | {cell(row['does'])} | {cell(row.get('speaker'))} | [announcement]({row['source_url']}) |")
+    if linked:
+        out[:0] = ["A linked time means two or more talks start together. Open it to choose which to attend, share your plan or save it to your calendar. No account needed.", ""]
     return "\n".join(out)
 
 
@@ -77,7 +93,7 @@ def main():
         of_day = [row for row in rows if row["day"] == day]
         if of_day:
             d = dt.date.fromisoformat(day)
-            parts.append(f"### {d:%A}, {d:%B} {d.day}\n\n{table(of_day)}")
+            parts.append(f"### {d:%A}, {d:%B} {d.day}\n\n{table(of_day, feed.get('same_start', []))}")
     readme = HERE / "README.md"
     text = readme.read_text(encoding="utf-8")
     head, rest = text.split(START)[0], text.split(END)[1]
