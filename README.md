@@ -18,7 +18,7 @@ The schedule refreshes daily. The meeting planner updates daily through January 
 
 [Download the Excel planner](https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/jpm-2027-planner.xlsx) · [Filter the linked events in your browser](https://lite.datasette.io/?ref=stable&url=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/jpm2027.db&metadata=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/metadata.json#/jpm2027/briefing?_col=company&_col=ticker&_col=timing&_col=event&_col=evidence) · [Get the SQLite file](https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/jpm2027.db)
 
-Of 108 presenters, **24** have a pending FDA target or an expected trial result in the index. They account for 18 filings and 38 expected readouts. Use the listed events to prepare questions. The companies have not necessarily said they will discuss them at JPM.
+Of 109 presenters, **24** have a pending FDA target or an expected trial result in the index. They account for 17 filings and 39 expected readouts. Use the listed events to prepare questions. The companies have not necessarily said they will discuss them at JPM.
 
 - **Divide the talks.** There are [multiple talks at 29 different start times](https://lite.datasette.io/?ref=stable&url=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/jpm2027.db&metadata=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/metadata.json#/jpm2027/same_start). In Excel, choose Attend and enter an owner on Agenda. The sheet flags identical starts for the same person. It cannot catch overlaps with different starts.
 - **Look up a company.** [Filter presenters with upcoming events](https://lite.datasette.io/?ref=stable&url=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/jpm2027.db&metadata=https://raw.githubusercontent.com/founden-bot/jpm-healthcare-conference-2027/main/data/metadata.json#/jpm2027/presenter_watchlist) or open Briefing in Excel. The evidence link on each row leads to the announcement and its context.
@@ -26,13 +26,13 @@ Of 108 presenters, **24** have a pending FDA target or an expected trial result 
 
 Browser tables run locally with Datasette Lite. The first load downloads its software and the database. No account is required. Times are local to San Francisco (PT) and New York (ET).
 
-Schedule checked 2026-12-27. FDA list checked 2026-12-27. Company calendar last updated 2026-12-27. Downloaded files are snapshots. [Open the current evidence index](https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=dataset&utm_campaign=jpm-2027-planner) or [compare Pro alerts and team access](https://newscience.ac/pricing?utm_source=github&utm_medium=dataset&utm_campaign=jpm-2027-planner).
+Schedule checked 2026-12-28. FDA list checked 2026-12-27. Company calendar last updated 2026-12-28. Downloaded files are snapshots. [Open the current evidence index](https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=dataset&utm_campaign=jpm-2027-planner) or [compare Pro alerts and team access](https://newscience.ac/pricing?utm_source=github&utm_medium=dataset&utm_campaign=jpm-2027-planner).
 
 The planner joins the public schedule and company calendar by talk URL, then links filings by evidence URL. Only announced talks and events already covered by the index appear. A zero means no match here. The timing shown is the announced window, never a forecast of the result.
 <!-- planner:end -->
 
 <!-- schedule:start -->
-**108 companies have announced when they speak.** Announcements last read on December 27, 2026.
+**109 companies have confirmed a presentation date. 106 have also announced a start time.** Last checked on December 28, 2026.
 
 ### Monday, January 11
 
@@ -56,6 +56,7 @@ The planner joins the public schedule and company calendar by talk URL, then lin
 | 10:30 AM PT / 1:30 PM ET | [Illumina](https://newscience.ac/jpm-healthcare-conference-2027/illumina) (ILMN) | makes DNA sequencing and array technologies for research and clinical use |  | [announcement](https://www.prnewswire.com/news-releases/illumina-to-webcast-upcoming-investor-conference-302966980.html) |
 | 10:30 AM PT / 1:30 PM ET | [Insulet](https://newscience.ac/jpm-healthcare-conference-2027/insulet) (PODD) | makes tubeless wearable insulin pumps for people with diabetes |  | [announcement](https://www.biospace.com/press-releases/insulet-to-participate-in-the-j-p-morgan-2027-healthcare-conference) |
 | 11:15 AM PT / 2:15 PM ET | [Gilead Sciences](https://newscience.ac/jpm-healthcare-conference-2027/gilead-sciences) (GILD) | makes medicines for HIV, viral hepatitis, COVID-19 and cancer |  | [announcement](https://www.biospace.com/press-releases/gilead-sciences-to-present-at-upcoming-j-p-morgan-2027-healthcare-conference) |
+| 1:30 PM PT / 4:30 PM ET | [Biogen](https://newscience.ac/jpm-healthcare-conference-2027/biogen) (BIIB) | sells medicines for multiple sclerosis, spinal muscular atrophy and Alzheimer's disease | Christopher A. Viehbacher, CEO | [announcement](https://www.biopharmawatch.com/news/BIIB/biogen-present-jp-morgan-2027-healthcare-conference) |
 | 1:30 PM PT / 4:30 PM ET | [Design Therapeutics](https://newscience.ac/jpm-healthcare-conference-2027/design-therapeutics) (DSGN) | develops treatments for serious degenerative genetic diseases | Pratik Shah, Chairperson and CEO | [announcement](https://www.biospace.com/press-releases/design-therapeutics-to-present-at-45th-annual-j-p-morgan-healthcare-conference) |
 | 1:30 PM PT / 4:30 PM ET | [Edwards Lifesciences](https://newscience.ac/jpm-healthcare-conference-2027/edwards-lifesciences) (EW) | makes replacement heart valves and devices that repair heart valves | Bernard Zovighian, CEO | [announcement](https://finviz.com/news/434613/edwards-lifesciences-to-present-at-the-jp-morgan-healthcare-conference) |
 | 1:30 PM PT / 4:30 PM ET | [Incyte](https://newscience.ac/jpm-healthcare-conference-2027/incyte) (INCY) | makes medicines for blood diseases, cancer, inflammation and autoimmune conditions |  | [announcement](https://finviz.com/news/435907/incyte-to-present-at-upcoming-investor-conference) |

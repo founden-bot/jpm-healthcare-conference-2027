@@ -1,7 +1,7 @@
 {
  "source": "NewScience",
  "page": "https://newscience.ac/jpm-healthcare-conference-2027",
- "read_on": "2026-12-27",
+ "read_on": "2026-12-28",
  "conference": {
   "id": "jpm-healthcare-2027",
   "name": "J.P. Morgan Healthcare Conference 2027",
@@ -14,7 +14,7 @@
   "city": "San Francisco",
   "venue": "Westin St. Francis hotel"
  },
- "count": 108,
+ "count": 109,
  "presenters": [
   {
    "slug": "caredx",
@@ -357,6 +357,25 @@
    "announced_on": "2026-12-22",
    "starts_at": "2027-01-11T19:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/gilead-sciences"
+  },
+  {
+   "slug": "biogen",
+   "company": "Biogen",
+   "ticker": "BIIB",
+   "listing": null,
+   "field": "medicines",
+   "does": "sells medicines for multiple sclerosis, spinal muscular atrophy and Alzheimer's disease",
+   "day": "2027-01-11",
+   "time_pt": "13:30",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": "Christopher A. Viehbacher, CEO",
+   "webcast": "investors.biogen.com",
+   "quote": "The webcast will be live on Monday, January 11, 2027, at 4:30 p.m. ET / 1:30 p.m. PT.",
+   "source_url": "https://www.biopharmawatch.com/news/BIIB/biogen-present-jp-morgan-2027-healthcare-conference",
+   "announced_on": "2026-12-15",
+   "starts_at": "2027-01-11T21:30:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/biogen"
   },
   {
    "slug": "design-therapeutics",

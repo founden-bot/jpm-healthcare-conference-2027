@@ -1,7 +1,7 @@
 {
  "source": "NewScience",
  "page": "https://newscience.ac/jpm-healthcare-conference-2027/events",
- "read_on": "2026-12-27",
+ "read_on": "2026-12-28",
  "count": 194,
  "events": [
   {
@@ -731,7 +731,7 @@
    "street": "1111 California Street",
    "entry": "open",
    "price": "free",
-   "state": "full or waitlist",
+   "state": null,
    "quote": null,
    "about": "Drug prices, China and the policy behind American biotech.",
    "source": "ticket",
@@ -777,26 +777,6 @@
    "source": "luma",
    "host_page": "https://luma.com/wctlf6gz",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#japan-as-a-strategic-partner-for-global-drug-development"
-  },
-  {
-   "slug": "younger-festival-2027",
-   "name": "Younger Festival 2027",
-   "host": "NeuroAge Therapeutics",
-   "kind": "conference",
-   "date": "2027-01-11",
-   "end_date": "2027-01-12",
-   "start": "09:00",
-   "end": "16:00",
-   "venue": "Gateway Pavilion - Pier 2",
-   "street": "2 Marina Blvd",
-   "entry": "ticket",
-   "price": "from $49.99",
-   "state": null,
-   "quote": null,
-   "about": "Two days of talks, workshops and an exhibition on ageing and longevity.",
-   "source": "luma",
-   "host_page": "https://luma.com/u9wibs98",
-   "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#younger-festival-2027"
   },
   {
    "slug": "coffee-chats-cell-gene-therapy-conversations",
@@ -857,6 +837,26 @@
    "source": "luma",
    "host_page": "https://luma.com/the-z8i0",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#vc-startup-founder-mixer"
+  },
+  {
+   "slug": "younger-festival-2027",
+   "name": "Younger Festival 2027",
+   "host": "NeuroAge Therapeutics",
+   "kind": "conference",
+   "date": "2027-01-11",
+   "end_date": "2027-01-12",
+   "start": "09:30",
+   "end": "17:00",
+   "venue": "Gateway Pavilion - Pier 2",
+   "street": "2 Marina Blvd",
+   "entry": "ticket",
+   "price": "from $49.99",
+   "state": null,
+   "quote": null,
+   "about": "Two days of talks, workshops and an exhibition on ageing and longevity.",
+   "source": "luma",
+   "host_page": "https://luma.com/u9wibs98",
+   "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#younger-festival-2027"
   },
   {
    "slug": "healthcare-cybersecurity-lunch",
@@ -3351,7 +3351,7 @@
    "street": "710 Sansome St",
    "entry": "open",
    "price": "free",
-   "state": null,
+   "state": "full or waitlist",
    "quote": null,
    "about": "Italian and American life science companies meet.",
    "source": "luma",
