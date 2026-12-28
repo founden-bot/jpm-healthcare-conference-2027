@@ -171,7 +171,7 @@ Use Python with the dependencies in `requirements.txt`. Run `python update.py` f
 
 The `quote` column gives the sentence in which the company announced its presentation date. We check the text against the linked source.
 
-Companies can still announce or change a time. When only the date is known, the calendar file shows an all-day reminder. For timed talks, the calendar allows 40 minutes for a listed company and 25 for a private one, based on the 2026 agenda.
+Companies can still announce or change a time. When only the date is known, the calendar file shows an all-day reminder. If a start time is known but the end time is missing, the calendar allows 40 minutes for a listed company and 25 for a private one, based on the 2026 agenda.
 
 This list is not made by or connected with J.P. Morgan, and it is not investment advice.
 
