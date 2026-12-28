@@ -38,9 +38,9 @@ def main():
         label = f"{d:%A}, {d:%B} {d.day}, {d.year}"
         title = f"JPM Healthcare Conference 2027, {d:%A} {d:%B} {d.day}: who presents when"
         body = "\n".join([
-            f"**{len(rows)} companies have announced that they present on {label}** at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco, "
-            f"by their own announcements, last read on {read_on:%B} {read_on.day}, {read_on.year}. J.P. Morgan itself publishes no open schedule, so a company "
-            "that has not announced its time is not here yet.", "", table(rows), "",
+            f"**{len(rows)} companies are scheduled to present on {label}** at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco. "
+            f"We last checked the announcements on {read_on:%B} {read_on.day}, {read_on.year}. "
+            "When a company has announced the date alone, the time column reads “not announced”.", "", table(rows), "",
             f"All four days, each company's webcast and what it has coming next: [{SITE[8:]}/jpm-healthcare-conference-2027]({SITE}/jpm-healthcare-conference-2027). "
             f"To see only your own companies, [paste your tickers]({SITE}/biotech-watchlist).", "",
             "Refreshed every morning. Data: CC BY 4.0. Not affiliated with J.P. Morgan. This is not investment advice."])
