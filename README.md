@@ -187,3 +187,10 @@ A missing or wrong slot? [Open an issue](../../issues) with a link to the announ
 ## Licence
 
 [CC BY 4.0](LICENSE): use it for anything, and name NewScience (https://newscience.ac/jpm-healthcare-conference-2027) as the source. The quoted sentences belong to the companies that wrote them.
+
+## Assemble a JPM 2027 clinical-evidence diligence brief
+
+Evaluating specific JPM 2027 presenting companies or AI-developed drugs ahead of meetings? Assemble a sourced clinical-evidence brief combining up to six drugs and companies with trial statuses, primary completion date shifts, sponsor on-time track records, FDA decision dates, and primary source citations:
+
+- Interactive builder: [newscience.ac/diligence-brief](https://newscience.ac/diligence-brief?utm_source=github&utm_medium=readme&utm_campaign=jpm-2027-diligence-brief)
+- CLI script in this repo: `python3 scripts/diligence_brief.py --companies vertex,sarepta-therapeutics --format preview`
