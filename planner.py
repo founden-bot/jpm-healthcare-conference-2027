@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import re
 import sqlite3
-from urllib.parse import urlsplit, urlencode
+from urllib.parse import parse_qsl, urlsplit, urlencode
 from zoneinfo import ZoneInfo
 
 from workbook import write_book
@@ -19,7 +19,10 @@ CAMPAIGN = "jpm-2027-planner"
 
 
 def link(url, channel):
-    return url + "?" + urlencode(dict(utm_source=channel, utm_medium="dataset", utm_campaign=CAMPAIGN))
+    target = urlsplit(url)
+    query = dict(parse_qsl(target.query, keep_blank_values=True))
+    query.update(utm_source=channel, utm_medium="dataset", utm_campaign=CAMPAIGN)
+    return target._replace(query=urlencode(query)).geturl()
 
 
 def unique(rows):
