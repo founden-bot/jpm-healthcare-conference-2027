@@ -1,6 +1,6 @@
 # J.P. Morgan Healthcare Conference 2027: who presents when
 
-The 45th J.P. Morgan Healthcare Conference is in San Francisco from January 11 to 14, 2027. This is the schedule of the companies that have announced their slot, each with its time in San Francisco (PT) and New York (ET), its speaker and the announcement the time comes from.
+The 45th J.P. Morgan Healthcare Conference is in San Francisco from January 11 to 14, 2027. Each row links to the company's announcement. When the company gives a start time, we show it in San Francisco (PT) and New York (ET).
 
 - [Search it by company, ticker, day or disease](https://newscience.ac/jpm-healthcare-conference-2027), or get it by email with what changes
 - [Only the companies you follow](https://newscience.ac/biotech-watchlist): paste names or tickers and see each one's talk, FDA date and trial results, free and without an account
@@ -169,9 +169,9 @@ Use Python with the dependencies in `requirements.txt`. Run `python update.py` f
 
 ## How it is made
 
-An AI reads the companies' announcements and copies the sentence that names the day and time. A script then checks, character by character, that the sentence stands on the page it came from. The `quote` column holds that sentence.
+The `quote` column gives the sentence in which the company announced its presentation date. We check the text against the linked source.
 
-The list is not complete: more companies are invited than have announced, and a company can still change its time. When a company named no end, the calendar file assumes 40 minutes for a listed company and 25 for a private one, which is what the bank's 2026 agenda gave them.
+Companies can still announce or change a time. When only the date is known, the calendar file shows an all-day reminder. For timed talks, the calendar allows 40 minutes for a listed company and 25 for a private one, based on the 2026 agenda.
 
 This list is not made by or connected with J.P. Morgan, and it is not investment advice.
 
