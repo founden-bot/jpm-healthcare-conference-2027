@@ -71,7 +71,8 @@ def main():
     (DATA / "jpm-2027-schedule.ics").write_bytes(read(FEED + "?format=ics", 2))
 
     read_on = dt.date.fromisoformat(feed["read_on"])
-    parts = [f"**{len(rows)} companies have announced when they speak.** Announcements last read on {read_on:%B} {read_on.day}, {read_on.year}."]
+    timed = sum(bool(row.get("time_pt")) for row in rows)
+    parts = [f"**{len(rows)} companies have confirmed a presentation date. {timed} have also announced a start time.** Last checked on {read_on:%B} {read_on.day}, {read_on.year}."]
     for day in feed["conference"]["days"]:
         of_day = [row for row in rows if row["day"] == day]
         if of_day:
