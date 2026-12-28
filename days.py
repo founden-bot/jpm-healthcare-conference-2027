@@ -40,7 +40,7 @@ def main():
         body = "\n".join([
             f"**{len(rows)} companies are scheduled to present on {label}** at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco. "
             f"We last checked the announcements on {read_on:%B} {read_on.day}, {read_on.year}. "
-            "When a company has announced the date alone, the time column reads “not announced”.", "", table(rows), "",
+            "When a company has announced the date alone, the time column reads “not announced”.", "", table(rows, feed.get("same_start", [])), "",
             f"All four days, each company's webcast and what it has coming next: [{SITE[8:]}/jpm-healthcare-conference-2027]({SITE}/jpm-healthcare-conference-2027). "
             f"To see only your own companies, [paste your tickers]({SITE}/biotech-watchlist).", "",
             "Refreshed every morning. Data: CC BY 4.0. Not affiliated with J.P. Morgan. This is not investment advice."])
