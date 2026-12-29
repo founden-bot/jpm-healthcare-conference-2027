@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:JPM 2027 (NewScience)
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-caredx@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T153000Z
 DTEND:20270111T161000Z
 SUMMARY:CareDx (CDNA) at JPM 2027
@@ -19,8 +19,22 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/caredx
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-livanova@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270111T153000Z
+DTEND:20270111T161000Z
+SUMMARY:LivaNova (LIVN) at JPM 2027
+DESCRIPTION:Starts at 7:30 AM PT\, 10:30 AM ET. The end is our estimate.\nL
+ isten on livanova.com\nIn the company's words: will present a general busi
+ ness update at the 45th Annual J.P. Morgan Healthcare Conference in San Fr
+ ancisco on Monday\, Jan. 11\, 2027\, at 7:30 a.m. Pacific Standard Time.\n
+ https://newscience.ac/jpm-healthcare-conference-2027/livanova
+URL:https://newscience.ac/jpm-healthcare-conference-2027/livanova
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-revvity@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T153000Z
 DTEND:20270111T161000Z
 SUMMARY:Revvity (RVTY) at JPM 2027
@@ -34,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-sanofi@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T153000Z
 DTEND:20270111T161000Z
 SUMMARY:Sanofi (SNY) at JPM 2027
@@ -48,8 +62,21 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/sanofi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-transmedics@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270111T153000Z
+DTEND:20270111T161000Z
+SUMMARY:TransMedics (TMDX) at JPM 2027
+DESCRIPTION:Starts at 7:30 AM PT\, 10:30 AM ET. The end is our estimate.\nL
+ isten on investors.transmedics.com\nIn the company's words: The presentati
+ on will take place on Monday\, January 11\, 2027\, at 7:30 a.m. PT / 10:30
+  a.m. ET\nhttps://newscience.ac/jpm-healthcare-conference-2027/transmedics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/transmedics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-advancell@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T160000Z
 DTEND:20270111T162500Z
 SUMMARY:AdvanCell at JPM 2027
@@ -65,7 +92,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-roche@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T160000Z
 DTEND:20270111T164000Z
 SUMMARY:Roche (Zurich: ROG) at JPM 2027
@@ -77,8 +104,24 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/roche
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-inspire-medical-systems@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270111T161500Z
+DTEND:20270111T165500Z
+SUMMARY:Inspire Medical Systems (INSP) at JPM 2027
+DESCRIPTION:Starts at 8:15 AM PT\, 11:15 AM ET. The end is our estimate.\nL
+ isten on investors.inspiresleep.com\nIn the company's words: announced tod
+ ay that its management team will present at the 45th Annual J.P. Morgan He
+ althcare Conference on Monday\, January 11\, 2027. Advertisement Inspire i
+ s scheduled to present at 11:15 a.m. Eastern Time.\nhttps://newscience.ac/
+ jpm-healthcare-conference-2027/inspire-medical-systems
+URL:https://newscience.ac/jpm-healthcare-conference-2027/inspire-medical-sy
+ stems
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-novartis@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T161500Z
 DTEND:20270111T165500Z
 SUMMARY:Novartis (NVS) at JPM 2027
@@ -92,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-sarepta-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T161500Z
 DTEND:20270111T165500Z
 SUMMARY:Sarepta Therapeutics (SRPT) at JPM 2027
@@ -107,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-telix-pharmaceuticals@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T161500Z
 DTEND:20270111T165500Z
 SUMMARY:Telix Pharmaceuticals (TLX) at JPM 2027
@@ -123,7 +166,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-vertex-pharmaceuticals@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T161500Z
 DTEND:20270111T165500Z
 SUMMARY:Vertex Pharmaceuticals (VRTX) at JPM 2027
@@ -139,8 +182,35 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/vertex-pharmaceuti
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-10x-genomics@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270111T170000Z
+DTEND:20270111T174000Z
+SUMMARY:10x Genomics (TXG) at JPM 2027
+DESCRIPTION:Starts at 9:00 AM PT\, 12:00 PM ET. The end is our estimate.\nL
+ isten on investors.10xgenomics.com\nIn the company's words: Annual J.P. Mo
+ rgan Healthcare Conference on Monday\, January 11\, at 9:00 a.m. Pacific T
+ ime.\nhttps://newscience.ac/jpm-healthcare-conference-2027/10x-genomics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/10x-genomics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-bd@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270111T170000Z
+DTEND:20270111T174000Z
+SUMMARY:BD (BDX) at JPM 2027
+DESCRIPTION:Starts at 9:00 AM PT\, 12:00 PM ET. The end is our estimate.\nL
+ isten on investors.bd.com\nIn the company's words: today announced that it
+  will present at the J.P. Morgan 2027 Healthcare Conference on Monday\, Ja
+ nuary 11\, 2027\, at 12:00 p.m. Eastern Time.\nhttps://newscience.ac/jpm-h
+ ealthcare-conference-2027/bd
+URL:https://newscience.ac/jpm-healthcare-conference-2027/bd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-johnson-johnson@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T170000Z
 DTEND:20270111T174000Z
 SUMMARY:Johnson & Johnson (JNJ) at JPM 2027
@@ -155,7 +225,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-ptc-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T170000Z
 DTEND:20270111T174000Z
 SUMMARY:PTC Therapeutics (PTCT) at JPM 2027
@@ -170,7 +240,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-catalym@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T173000Z
 DTEND:20270111T175500Z
 SUMMARY:CatalYm at JPM 2027
@@ -183,8 +253,22 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/catalym
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-innovage@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270111T174500Z
+DTEND:20270111T182500Z
+SUMMARY:InnovAge (INNV) at JPM 2027
+DESCRIPTION:Starts at 9:45 AM PT\, 12:45 PM ET. The end is our estimate.\nS
+ peaker: Patrick Blair\, CEO\nIn the company's words: today announced that 
+ CEO Patrick Blair will present at the 45th Annual J.P. Morgan Healthcare C
+ onference on Monday\, Jan. 11\, 2027\, at 9:45 a.m. (PT) / 12:45 p.m. (ET)
+ .\nhttps://newscience.ac/jpm-healthcare-conference-2027/innovage
+URL:https://newscience.ac/jpm-healthcare-conference-2027/innovage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-resmed@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T174500Z
 DTEND:20270111T182500Z
 SUMMARY:Resmed (RMD) at JPM 2027
@@ -199,7 +283,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-west-pharmaceutical-services@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T174500Z
 DTEND:20270111T182500Z
 SUMMARY:West Pharmaceutical Services (WST) at JPM 2027
@@ -214,7 +298,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-strand-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T180000Z
 DTEND:20270111T182500Z
 SUMMARY:Strand Therapeutics at JPM 2027
@@ -230,7 +314,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-illumina@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T183000Z
 DTEND:20270111T191000Z
 SUMMARY:Illumina (ILMN) at JPM 2027
@@ -245,7 +329,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-insulet@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T183000Z
 DTEND:20270111T191000Z
 SUMMARY:Insulet (PODD) at JPM 2027
@@ -258,8 +342,37 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/insulet
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-tempus-ai@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270111T183000Z
+DTEND:20270111T191000Z
+SUMMARY:Tempus AI (TEM) at JPM 2027
+DESCRIPTION:Starts at 10:30 AM PT\, 1:30 PM ET. The end is our estimate.\nS
+ peaker: Eric Lefkofsky\, founder and CEO\nListen on investors.tempus.com\n
+ In the company's words: Tempus Founder and CEO Eric Lefkofsky is scheduled
+  to present and participate in a Q&A session on Monday\, January 11\, at 1
+ 0:30 a.m. Pacific Time / 1:30 p.m. Eastern Time.\nhttps://newscience.ac/jp
+ m-healthcare-conference-2027/tempus-ai
+URL:https://newscience.ac/jpm-healthcare-conference-2027/tempus-ai
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-alkermes@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270111T191500Z
+DTEND:20270111T195500Z
+SUMMARY:Alkermes (ALKS) at JPM 2027
+DESCRIPTION:Starts at 11:15 AM PT\, 2:15 PM ET. The end is our estimate.\nS
+ peaker: Blair Jackson\, CEO\nListen on alkermes.com\nIn the company's word
+ s: The presentation will take place on Monday\, Jan. 11\, 2027 at 11:15 a.
+ m. PST (2:15 p.m. EST/7:15 p.m. GMT).\nhttps://newscience.ac/jpm-healthcar
+ e-conference-2027/alkermes
+URL:https://newscience.ac/jpm-healthcare-conference-2027/alkermes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-gilead-sciences@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T191500Z
 DTEND:20270111T195500Z
 SUMMARY:Gilead Sciences (GILD) at JPM 2027
@@ -273,7 +386,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-biogen@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T213000Z
 DTEND:20270111T221000Z
 SUMMARY:Biogen (BIIB) at JPM 2027
@@ -287,7 +400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-design-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T213000Z
 DTEND:20270111T221000Z
 SUMMARY:Design Therapeutics (DSGN) at JPM 2027
@@ -304,7 +417,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-edwards-lifesciences@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T213000Z
 DTEND:20270111T221000Z
 SUMMARY:Edwards Lifesciences (EW) at JPM 2027
@@ -319,7 +432,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-incyte@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T213000Z
 DTEND:20270111T221000Z
 SUMMARY:Incyte (INCY) at JPM 2027
@@ -333,7 +446,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-sab-bio@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T213000Z
 DTEND:20270111T221000Z
 SUMMARY:SAB BIO (SABS) at JPM 2027
@@ -346,7 +459,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-definium-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T221500Z
 DTEND:20270111T225500Z
 SUMMARY:Definium Therapeutics (DFTX) at JPM 2027
@@ -361,7 +474,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-madrigal-pharmaceuticals@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T221500Z
 DTEND:20270111T225500Z
 SUMMARY:Madrigal Pharmaceuticals (MDGL) at JPM 2027
@@ -376,7 +489,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-moderna@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T221500Z
 DTEND:20270111T225500Z
 SUMMARY:Moderna (MRNA) at JPM 2027
@@ -390,7 +503,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-regeneron@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T221500Z
 DTEND:20270111T225500Z
 SUMMARY:Regeneron (REGN) at JPM 2027
@@ -404,8 +517,21 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/regeneron
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-replimune@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270111T221500Z
+DTEND:20270111T225500Z
+SUMMARY:Replimune (REPL) at JPM 2027
+DESCRIPTION:Starts at 2:15 PM PT\, 5:15 PM ET. The end is our estimate.\nLi
+ sten on replimune.com\nIn the company's words: Annual J.P. Morgan Healthca
+ re Conference on Monday\, January 11 at 5:15 PM ET.\nhttps://newscience.ac
+ /jpm-healthcare-conference-2027/replimune
+URL:https://newscience.ac/jpm-healthcare-conference-2027/replimune
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-baxter@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T230000Z
 DTEND:20270111T234000Z
 SUMMARY:Baxter International (BAX) at JPM 2027
@@ -417,8 +543,23 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/baxter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-united-therapeutics@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270111T230000Z
+DTEND:20270111T234000Z
+SUMMARY:United Therapeutics (UTHR) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET.\nSpeaker: Michael Benkowitz\
+ , President and COO\nListen on ir.unither.com\nIn the company's words: wil
+ l provide a company overview and update on Monday\, January 11\, 2027\, fr
+ om 3:00 p.m. to 3:40 p.m.\, PST\,\nhttps://newscience.ac/jpm-healthcare-co
+ nference-2027/united-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/united-therapeutic
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-tango-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T234500Z
 DTEND:20270112T002500Z
 SUMMARY:Tango Therapeutics (TNGX) at JPM 2027
@@ -434,7 +575,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-marengo-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T000000Z
 DTEND:20270112T002500Z
 SUMMARY:Marengo Therapeutics at JPM 2027
@@ -449,7 +590,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-jazz-pharmaceuticals@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T003000Z
 DTEND:20270112T011000Z
 SUMMARY:Jazz Pharmaceuticals (JAZZ) at JPM 2027
@@ -465,8 +606,22 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/jazz-pharmaceutica
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-neogenomics@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270112T003000Z
+DTEND:20270112T011000Z
+SUMMARY:NeoGenomics (NEO) at JPM 2027
+DESCRIPTION:Starts at 4:30 PM PT\, 7:30 PM ET. The end is our estimate.\nLi
+ sten on ir.neogenomics.com\nIn the company's words: NeoGenomics’ managem
+ ent is scheduled to present and participate in a Q&A session on Monday\, J
+ anuary 11\, 2027\, at 4:30 pm PT / 7:30 pm ET.\nhttps://newscience.ac/jpm-
+ healthcare-conference-2027/neogenomics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/neogenomics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-omada-health@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T003000Z
 DTEND:20270112T011000Z
 SUMMARY:Omada Health (OMDA) at JPM 2027
@@ -481,7 +636,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-avenzo-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T011500Z
 DTEND:20270112T015500Z
 SUMMARY:Avenzo Therapeutics (AVZO) at JPM 2027
@@ -497,7 +652,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-sitryx@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T013000Z
 DTEND:20270112T015500Z
 SUMMARY:Sitryx at JPM 2027
@@ -512,7 +667,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-biomerieux@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:bioMérieux (Paris: BIM) at JPM 2027
@@ -525,7 +680,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-ascentage-pharma@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T153000Z
 DTEND:20270112T161000Z
 SUMMARY:Ascentage Pharma (AAPG) at JPM 2027
@@ -538,7 +693,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-beone-medicines@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T153000Z
 DTEND:20270112T161000Z
 SUMMARY:BeOne Medicines (ONC) at JPM 2027
@@ -552,7 +707,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-gsk@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T153000Z
 DTEND:20270112T161000Z
 SUMMARY:GSK at JPM 2027
@@ -566,8 +721,39 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/gsk
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-waters@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270112T153000Z
+DTEND:20270112T161000Z
+SUMMARY:Waters (WAT) at JPM 2027
+DESCRIPTION:Starts at 7:30 AM PT\, 10:30 AM ET. The end is our estimate.\nS
+ peaker: Udit Batra\, President and CEO\nListen on ir.waters.com\nIn the co
+ mpany's words: announced that Udit Batra\, Ph.D.\, Waters President and Ch
+ ief Executive Officer\, will present at the J.P. Morgan 2027 Healthcare Co
+ nference on Tuesday\, January 12\, 2027\, at 7:30 AM Pacific Time (10:30 A
+ M Eastern Time).\nhttps://newscience.ac/jpm-healthcare-conference-2027/wat
+ ers
+URL:https://newscience.ac/jpm-healthcare-conference-2027/waters
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-zimmer-biomet@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270112T153000Z
+DTEND:20270112T161000Z
+SUMMARY:Zimmer Biomet (ZBH) at JPM 2027
+DESCRIPTION:Starts at 7:30 AM PT\, 10:30 AM ET. The end is our estimate.\nL
+ isten on investor.zimmerbiomet.com\nIn the company's words: today announce
+ d that members of the Zimmer Biomet management team will be presenting at 
+ the 45th Annual J.P. Morgan Healthcare Conference on Tuesday\, January 12\
+ , 2027\, at 7:30 a.m. PT (10:30 a.m. ET).\nhttps://newscience.ac/jpm-healt
+ hcare-conference-2027/zimmer-biomet
+URL:https://newscience.ac/jpm-healthcare-conference-2027/zimmer-biomet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-angelini-pharma@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T160000Z
 DTEND:20270112T162500Z
 SUMMARY:Angelini Pharma at JPM 2027
@@ -582,7 +768,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-agilent-technologies@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T161500Z
 DTEND:20270112T165500Z
 SUMMARY:Agilent Technologies (A) at JPM 2027
@@ -596,8 +782,22 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/agilent-technologi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-alcon@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270112T170000Z
+DTEND:20270112T174000Z
+SUMMARY:Alcon (ALC) at JPM 2027
+DESCRIPTION:Starts at 9:00 AM PT\, 12:00 PM ET. The end is our estimate.\nS
+ peaker: David Endicott\, CEO\nListen on investor.alcon.com\nIn the company
+ 's words: CEO David Endicott will present at the 2027 J.P. Morgan Healthca
+ re Conference on Tuesday\, January 12\, 2027\, at 9:00 a.m. PST.\nhttps://
+ newscience.ac/jpm-healthcare-conference-2027/alcon
+URL:https://newscience.ac/jpm-healthcare-conference-2027/alcon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-chugai@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T170000Z
 DTEND:20270112T174000Z
 SUMMARY:Chugai Pharmaceutical (Tokyo: 4519) at JPM 2027
@@ -610,7 +810,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-mckesson@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T170000Z
 DTEND:20270112T174000Z
 SUMMARY:McKesson (MCK) at JPM 2027
@@ -623,7 +823,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-vera-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T170000Z
 DTEND:20270112T174000Z
 SUMMARY:Vera Therapeutics (VERA) at JPM 2027
@@ -636,7 +836,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-acadia-pharmaceuticals@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T174500Z
 DTEND:20270112T182500Z
 SUMMARY:Acadia Pharmaceuticals (ACAD) at JPM 2027
@@ -652,7 +852,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-medline@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T174500Z
 DTEND:20270112T182500Z
 SUMMARY:Medline (MDLN) at JPM 2027
@@ -668,7 +868,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-royalty-pharma@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T174500Z
 DTEND:20270112T182500Z
 SUMMARY:Royalty Pharma (RPRX) at JPM 2027
@@ -680,8 +880,24 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/royalty-pharma
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-thermo-fisher-scientific@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270112T174500Z
+DTEND:20270112T182500Z
+SUMMARY:Thermo Fisher Scientific (TMO) at JPM 2027
+DESCRIPTION:Starts at 9:45 AM PT\, 12:45 PM ET. The end is our estimate.\nS
+ peaker: Marc N. Casper\, Chairman and CEO\nListen on thermofisher.com\nIn 
+ the company's words: announced that Marc N. Casper\, chairman and chief ex
+ ecutive officer\, will present at the J.P. Morgan 2027 Healthcare Conferen
+ ce on Tuesday\, January 12\, 2027\, at 12:45 p.m. (ET).\nhttps://newscienc
+ e.ac/jpm-healthcare-conference-2027/thermo-fisher-scientific
+URL:https://newscience.ac/jpm-healthcare-conference-2027/thermo-fisher-scie
+ ntific
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-secretome-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T180000Z
 DTEND:20270112T182500Z
 SUMMARY:Secretome Therapeutics at JPM 2027
@@ -696,7 +912,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-danaher@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T183000Z
 DTEND:20270112T191000Z
 SUMMARY:Danaher (DHR) at JPM 2027
@@ -712,7 +928,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-henry-schein@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T191500Z
 DTEND:20270112T195500Z
 SUMMARY:Henry Schein (HSIC) at JPM 2027
@@ -728,7 +944,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-absci@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T213000Z
 DTEND:20270112T221000Z
 SUMMARY:Absci (ABSI) at JPM 2027
@@ -742,7 +958,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-adarx-pharmaceuticals@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T213000Z
 DTEND:20270112T221000Z
 SUMMARY:ADARx Pharmaceuticals (ADRX) at JPM 2027
@@ -757,8 +973,23 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/adarx-pharmaceutic
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-ge-healthcare@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270112T213000Z
+DTEND:20270112T221000Z
+SUMMARY:GE HealthCare (GEHC) at JPM 2027
+DESCRIPTION:Starts at 1:30 PM PT\, 4:30 PM ET. The end is our estimate.\nLi
+ sten on investor.gehealthcare.com\nIn the company's words: is announcing t
+ hat members of its management team will present at the J.P. Morgan 2027 He
+ althcare Conference in San Francisco\, CA on January 12\, 2027\, at 1:30 p
+ .m. PT/4:30 p.m. ET/3:30 p.m. CT.\nhttps://newscience.ac/jpm-healthcare-co
+ nference-2027/ge-healthcare
+URL:https://newscience.ac/jpm-healthcare-conference-2027/ge-healthcare
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-goodrx@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T213000Z
 DTEND:20270112T221000Z
 SUMMARY:GoodRx (GDRX) at JPM 2027
@@ -773,7 +1004,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-ingersoll-rand@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T213000Z
 DTEND:20270112T221000Z
 SUMMARY:Ingersoll Rand (IR) at JPM 2027
@@ -787,7 +1018,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-haemonetics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T221500Z
 DTEND:20270112T225500Z
 SUMMARY:Haemonetics (HAE) at JPM 2027
@@ -802,7 +1033,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-mbx-biosciences@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T221500Z
 DTEND:20270112T225500Z
 SUMMARY:MBX Biosciences (MBX) at JPM 2027
@@ -817,7 +1048,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-septerna@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T221500Z
 DTEND:20270112T225500Z
 SUMMARY:Septerna (SEPN) at JPM 2027
@@ -833,7 +1064,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-takeda-pharmaceutical@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T221500Z
 DTEND:20270112T225500Z
 SUMMARY:Takeda Pharmaceutical (TAK) at JPM 2027
@@ -847,7 +1078,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-glaukos@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T230000Z
 DTEND:20270112T234000Z
 SUMMARY:Glaukos (GKOS) at JPM 2027
@@ -862,7 +1093,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-icu-medical@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T230000Z
 DTEND:20270112T234000Z
 SUMMARY:ICU Medical (ICUI) at JPM 2027
@@ -877,7 +1108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-labcorp@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T230000Z
 DTEND:20270112T234000Z
 SUMMARY:Labcorp (LH) at JPM 2027
@@ -891,7 +1122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-viatris@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T230000Z
 DTEND:20270112T234000Z
 SUMMARY:Viatris (VTRS) at JPM 2027
@@ -906,7 +1137,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-ypsomed@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T234500Z
 DTEND:20270113T002500Z
 SUMMARY:Ypsomed (Zurich: YPSN) at JPM 2027
@@ -920,7 +1151,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-first-tracks-biotherapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T003000Z
 DTEND:20270113T011000Z
 SUMMARY:First Tracks Biotherapeutics (TRAX) at JPM 2027
@@ -937,7 +1168,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-mettler-toledo-international@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T003000Z
 DTEND:20270113T011000Z
 SUMMARY:Mettler-Toledo International (MTD) at JPM 2027
@@ -951,7 +1182,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-nanoscope-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T003000Z
 DTEND:20270113T005500Z
 SUMMARY:Nanoscope Therapeutics at JPM 2027
@@ -965,7 +1196,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-alignment-healthcare@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T011500Z
 DTEND:20270113T015500Z
 SUMMARY:Alignment Healthcare (ALHC) at JPM 2027
@@ -979,8 +1210,22 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/alignment-healthca
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-ceribell@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270113T153000Z
+DTEND:20270113T161000Z
+SUMMARY:Ceribell (CBLL) at JPM 2027
+DESCRIPTION:Starts at 7:30 AM PT\, 10:30 AM ET. The end is our estimate.\nS
+ peaker: Jane Chao\, co-founder and CEO\nListen on investors.ceribell.com\n
+ In the company's words: The presentation will take place on Wednesday\, Ja
+ nuary 13\, 2027\, at 7:30 am Pacific Standard Time / 10:30 am Eastern Stan
+ dard Time.\nhttps://newscience.ac/jpm-healthcare-conference-2027/ceribell
+URL:https://newscience.ac/jpm-healthcare-conference-2027/ceribell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-gmr-solutions@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T153000Z
 DTEND:20270113T161000Z
 SUMMARY:GMR Solutions (GMRS) at JPM 2027
@@ -995,7 +1240,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-atricure@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T161500Z
 DTEND:20270113T165500Z
 SUMMARY:AtriCure (ATRC) at JPM 2027
@@ -1009,7 +1254,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-regenxbio@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T161500Z
 DTEND:20270113T165500Z
 SUMMARY:REGENXBIO (RGNX) at JPM 2027
@@ -1021,8 +1266,23 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/regenxbio
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-waystar@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270113T161500Z
+DTEND:20270113T165500Z
+SUMMARY:Waystar (WAY) at JPM 2027
+DESCRIPTION:Starts at 8:15 AM PT\, 11:15 AM ET. The end is our estimate.\nS
+ peaker: Matt Hawkins\, CEO\nListen on investors.waystar.com\nIn the compan
+ y's words: today announced that Chief Executive Officer Matt Hawkins will 
+ present at the 45th Annual J.P. Morgan Healthcare Conference on Wednesday\
+ , January 13\, 2027\, at 8:15 a.m. PT.\nhttps://newscience.ac/jpm-healthca
+ re-conference-2027/waystar
+URL:https://newscience.ac/jpm-healthcare-conference-2027/waystar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-generate-biomedicines@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T170000Z
 DTEND:20270113T174000Z
 SUMMARY:Generate Biomedicines (GENB) at JPM 2027
@@ -1037,7 +1297,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-legend-biotech@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T170000Z
 DTEND:20270113T174000Z
 SUMMARY:Legend Biotech (LEGN) at JPM 2027
@@ -1051,7 +1311,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-freenome@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T174500Z
 DTEND:20270113T182500Z
 SUMMARY:Freenome (FRNM) at JPM 2027
@@ -1064,7 +1324,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-sellas-life-sciences@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T174500Z
 DTEND:20270113T182500Z
 SUMMARY:SELLAS Life Sciences (SLS) at JPM 2027
@@ -1078,7 +1338,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-element-biosciences@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T190000Z
 DTEND:20270113T192500Z
 SUMMARY:Element Biosciences at JPM 2027
@@ -1093,7 +1353,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-beam-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T191500Z
 DTEND:20270113T195500Z
 SUMMARY:Beam Therapeutics (BEAM) at JPM 2027
@@ -1108,7 +1368,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-eyepoint@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T191500Z
 DTEND:20270113T195500Z
 SUMMARY:EyePoint (EYPT) at JPM 2027
@@ -1124,7 +1384,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-grail@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T191500Z
 DTEND:20270113T195500Z
 SUMMARY:GRAIL (GRAL) at JPM 2027
@@ -1140,7 +1400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-butterfly-network@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T213000Z
 DTEND:20270113T221000Z
 SUMMARY:Butterfly Network (BFLY) at JPM 2027
@@ -1155,8 +1415,24 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/butterfly-network
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-lumexa-imaging@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270113T213000Z
+DTEND:20270113T221000Z
+SUMMARY:Lumexa Imaging (LMRI) at JPM 2027
+DESCRIPTION:Starts at 1:30 PM PT\, 4:30 PM ET. The end is our estimate.\nSp
+ eaker: Caitlin Zulla\, CEO and Tony Martin\, CFO\nListen on ir.lumexaimagi
+ ng.com\nIn the company's words: announced today that Caitlin Zulla\, CEO\,
+  and Tony Martin\, CFO\, will participate in the J.P. Morgan 2027 Healthca
+ re Conference\, being held in San Francisco\, California\, including a pre
+ sentation at 1:30 pm PST on Wednesday\, January 13\, 2027.\nhttps://newsci
+ ence.ac/jpm-healthcare-conference-2027/lumexa-imaging
+URL:https://newscience.ac/jpm-healthcare-conference-2027/lumexa-imaging
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-4d-molecular-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T221500Z
 DTEND:20270113T225500Z
 SUMMARY:4D Molecular Therapeutics (FDMT) at JPM 2027
@@ -1171,7 +1447,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-billiontoone@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T221500Z
 DTEND:20270113T225500Z
 SUMMARY:BillionToOne (BLLN) at JPM 2027
@@ -1184,7 +1460,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-alphatec@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T230000Z
 DTEND:20270113T234000Z
 SUMMARY:Alphatec (ATEC) (ATEC) at JPM 2027
@@ -1197,7 +1473,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-beta-bionics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T230000Z
 DTEND:20270113T234000Z
 SUMMARY:Beta Bionics (BBNX) at JPM 2027
@@ -1211,7 +1487,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-claris-biotherapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T230000Z
 DTEND:20270113T232500Z
 SUMMARY:Claris Biotherapeutics at JPM 2027
@@ -1225,7 +1501,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-minimed@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T230000Z
 DTEND:20270113T234000Z
 SUMMARY:MiniMed (MMED) at JPM 2027
@@ -1240,7 +1516,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-opus-genetics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T230000Z
 DTEND:20270113T234000Z
 SUMMARY:Opus Genetics (IRD) at JPM 2027
@@ -1254,7 +1530,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-twist-bioscience@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T234500Z
 DTEND:20270114T002500Z
 SUMMARY:Twist Bioscience (TWST) at JPM 2027
@@ -1269,7 +1545,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-arnatar-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T003000Z
 DTEND:20270114T005500Z
 SUMMARY:Arnatar Therapeutics at JPM 2027
@@ -1283,7 +1559,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-embecta@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T003000Z
 DTEND:20270114T011000Z
 SUMMARY:Embecta (EMBC) at JPM 2027
@@ -1297,7 +1573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-neogen@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T003000Z
 DTEND:20270114T011000Z
 SUMMARY:Neogen (NEOG) at JPM 2027
@@ -1312,7 +1588,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-alpha-tau-medical@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T011500Z
 DTEND:20270114T015500Z
 SUMMARY:Alpha Tau Medical (DRTS) at JPM 2027
@@ -1325,7 +1601,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-precigen@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T011500Z
 DTEND:20270114T015500Z
 SUMMARY:Precigen (PGEN) at JPM 2027
@@ -1339,7 +1615,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-fresenius@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Fresenius (Frankfurt: FRE) at JPM 2027
@@ -1352,7 +1628,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-medacta-group@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Medacta Group (Zurich: MOVE) at JPM 2027
@@ -1364,7 +1640,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-kura-oncology@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T161500Z
 DTEND:20270114T165500Z
 SUMMARY:Kura Oncology (KURA) at JPM 2027
@@ -1377,8 +1653,21 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/kura-oncology
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-healthcare-2027-climb-bio@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270114T170000Z
+DTEND:20270114T174000Z
+SUMMARY:Climb Bio (CLYM) at JPM 2027
+DESCRIPTION:Starts at 9:00 AM PT\, 12:00 PM ET.\nIn the company's words: An
+ nual J.P. Morgan Healthcare Conference Format: Presentation Date: Thursday
+ \, January 14 Time: 9:00 – 9:40 a.m. PST\nhttps://newscience.ac/jpm-heal
+ thcare-conference-2027/climb-bio
+URL:https://newscience.ac/jpm-healthcare-conference-2027/climb-bio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-healthcare-2027-cytek-biosciences@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T170000Z
 DTEND:20270114T174000Z
 SUMMARY:Cytek Biosciences (CTKB) at JPM 2027
@@ -1393,7 +1682,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-verastem-oncology@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T170000Z
 DTEND:20270114T174000Z
 SUMMARY:Verastem Oncology (VSTM) at JPM 2027
@@ -1408,7 +1697,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-hemab-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T174500Z
 DTEND:20270114T182500Z
 SUMMARY:Hemab Therapeutics (COAG) at JPM 2027
@@ -1423,7 +1712,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-palisade-bio@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T174500Z
 DTEND:20270114T182500Z
 SUMMARY:Palisade Bio (PALI) at JPM 2027
@@ -1436,7 +1725,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-avita-medical@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T183000Z
 DTEND:20270114T191000Z
 SUMMARY:AVITA Medical (RCEL) at JPM 2027
@@ -1453,7 +1742,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-senseonics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T183000Z
 DTEND:20270114T191000Z
 SUMMARY:Senseonics (SENS) at JPM 2027
@@ -1467,7 +1756,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-ardelyx@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T191500Z
 DTEND:20270114T195500Z
 SUMMARY:Ardelyx (ARDX) at JPM 2027
@@ -1481,7 +1770,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-pharmaessentia@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T193000Z
 DTEND:20270114T201000Z
 SUMMARY:PharmaEssentia (Taipei: 6446) at JPM 2027
@@ -1495,7 +1784,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-azenta@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T200000Z
 DTEND:20270114T204000Z
 SUMMARY:Azenta (AZTA) at JPM 2027
@@ -1511,7 +1800,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-candel-therapeutics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T200000Z
 DTEND:20270114T204000Z
 SUMMARY:Candel Therapeutics (CADL) at JPM 2027
@@ -1526,7 +1815,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-clover-health@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T200000Z
 DTEND:20270114T204000Z
 SUMMARY:Clover Health (CLOV) at JPM 2027
@@ -1541,7 +1830,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-immunitybio@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T200000Z
 DTEND:20270114T204000Z
 SUMMARY:ImmunityBio (IBRX) at JPM 2027
@@ -1555,7 +1844,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-everest-medicines@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T201500Z
 DTEND:20270114T205500Z
 SUMMARY:Everest Medicines (Hong Kong: 1952) at JPM 2027
@@ -1568,7 +1857,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-jcr-pharmaceuticals@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T201500Z
 DTEND:20270114T205500Z
 SUMMARY:JCR Pharmaceuticals (Tokyo: 4552) at JPM 2027
@@ -1582,7 +1871,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-healthcare-2027-lotte-biologics@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T221500Z
 DTEND:20270114T224000Z
 SUMMARY:LOTTE Biologics at JPM 2027

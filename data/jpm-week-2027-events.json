@@ -1,8 +1,8 @@
 {
  "source": "NewScience",
  "page": "https://newscience.ac/jpm-healthcare-conference-2027/events",
- "read_on": "2026-12-28",
- "count": 194,
+ "read_on": "2026-12-29",
+ "count": 200,
  "events": [
   {
    "slug": "re-agent-ii-the-virtual-biotech",
@@ -21,6 +21,7 @@
    "quote": null,
    "about": "A weekend of building AI agents for drug development.",
    "source": "luma",
+   "agenda_code": "Smyfa5c",
    "host_page": "https://luma.com/3qpuutkz",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#re-agent-ii-the-virtual-biotech"
   },
@@ -36,11 +37,12 @@
    "venue": null,
    "street": null,
    "entry": "ticket",
-   "price": "from $25",
+   "price": "$50",
    "state": null,
    "quote": null,
    "about": "Longevity startups pitch to investors.",
    "source": "luma",
+   "agenda_code": "fhmBI9p",
    "host_page": "https://luma.com/47c7gmk2",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#longevity-biotech-pitch-day"
   },
@@ -61,6 +63,7 @@
    "quote": "will take place on the 9th January 2027 at the Marines’ Memorial Club, San Francisco",
    "about": "Some 200 people and 15 or more companies in obesity, heart and metabolism.",
    "source": "page",
+   "agenda_code": "Pb8dxqS",
    "host_page": "https://sachsforum.com/events/3rd-ocif",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#3rd-annual-obesity-cardiometabolic-innovation-forum"
   },
@@ -81,8 +84,30 @@
    "quote": null,
    "about": "Chief executives of biotechs, heads of research and investors, off the record.",
    "source": "ticket",
+   "agenda_code": "0Ub7DXM",
    "host_page": "https://www.longwoodhealthcareleaders.com/sfceo",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#san-francisco-ceo-2027"
+  },
+  {
+   "slug": "bfc-global-healthcare-bd-investment-conference",
+   "name": "10th BFC Global Healthcare BD & Investment Conference",
+   "host": "BFC, with Cooley as a sponsor",
+   "kind": "conference",
+   "date": "2027-01-10",
+   "end_date": null,
+   "start": "08:00",
+   "end": "18:00",
+   "venue": "The St. Regis San Francisco",
+   "street": "125 Third Street",
+   "entry": null,
+   "price": null,
+   "state": null,
+   "quote": "January 10, 2027 8:00 am – 6:00 pm Pacific Standard Time The St. Regis San Francisco",
+   "about": "A full day on biotech investment, deals with large pharma companies and AI in drug discovery.",
+   "source": "page",
+   "agenda_code": "UEbYl3f",
+   "host_page": "https://www.cooley.com/events/2027/2027-01-10-10th-annual-bfc-global-healthcare-bd-and-investment-conference",
+   "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#bfc-global-healthcare-bd-investment-conference"
   },
   {
    "slug": "bioseedin-winter-innovation-partnering-summit",
@@ -101,6 +126,7 @@
    "quote": null,
    "about": "Nineteen biotechs in cancer, heart and metabolism, and immunology present to buyers and investors.",
    "source": "ticket",
+   "agenda_code": "Ke0IwZi",
    "host_page": "https://www.eventbrite.com/e/bioseedin-winter-innovation-partnering-summit-jpm-spotlight-tickets-2004471119076",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#bioseedin-winter-innovation-partnering-summit"
   },
@@ -124,6 +150,7 @@
    "own": [
     "street"
    ],
+   "agenda_code": "F0pRpHe",
    "host_page": "https://www.eventbrite.com/e/the-8th-access-asia-bd-forum-jpm-2027-tickets-2003900991810",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#8th-access-asia-bd-forum"
   },
@@ -144,6 +171,7 @@
    "quote": "Sunday, Jan 10, 9 a.m. – 4 p.m. PT House Party Health",
    "about": "A day of talks on health technology, the day before the conference.",
    "source": "page",
+   "agenda_code": "TpwtAVi",
    "host_page": "https://www.outcomesrocket.com/house-party-health",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#house-party-health"
   },
@@ -164,6 +192,7 @@
    "quote": null,
    "about": "Health startups and investors meet over brunch.",
    "source": "ticket",
+   "agenda_code": "Mg1Zxq7",
    "host_page": "https://www.eventbrite.com/e/1997167882900/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#annual-healthcare-investor-brunch-jpm-week"
   },
@@ -189,6 +218,7 @@
     "end",
     "street"
    ],
+   "agenda_code": "HW4_GD9",
    "host_page": "https://www.eventbrite.com/e/jp-morgan-2027-kick-off-brunch-networking-by-reciprocal-space-tickets-2004129819239",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-kick-off-brunch"
   },
@@ -209,6 +239,7 @@
    "quote": "Sunday, January 10 Fresh Air & Good Company: A Marin Headlands Hike & Waterfront Reception Date: Sunday, January 10, 2027 Time: 11:00 a.m. – 4:00 p.m.",
    "about": "A hike north of the Golden Gate Bridge, then a reception by the water.",
    "source": "page",
+   "agenda_code": "O484yhr",
    "host_page": "https://www.sidley.com/en/insights/resources/2027-jpmorgan-healthcare-conference-sidley-events",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#marin-headlands-hike-waterfront-reception"
   },
@@ -229,6 +260,7 @@
    "quote": null,
    "about": "Why therapies that work do not always sell, with investors and pharma deal makers.",
    "source": "ticket",
+   "agenda_code": "2eFJf61",
    "host_page": "https://www.eventbrite.com/e/cross-border-bioventures-summit-tickets-2002474701738",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#cross-border-bioventures-summit"
   },
@@ -249,6 +281,7 @@
    "quote": null,
    "about": "Graduates of INSEAD and other business schools who work in health.",
    "source": "ticket",
+   "agenda_code": "0JBsA0i",
    "host_page": "https://www.eventbrite.com/e/ihan-at-jp-morgan-healthcare-conference-tickets-2004105225679",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#insead-alumni-at-the-j-p-morgan-week"
   },
@@ -269,6 +302,7 @@
    "quote": null,
    "about": "An afternoon in Alameda for Persian founders, scientists and investors in biotech. Also shown online.",
    "source": "luma",
+   "agenda_code": "QMY7NYV",
    "host_page": "https://luma.com/nwgtqazj",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#persian-bioconnect-at-jpm"
   },
@@ -289,6 +323,7 @@
    "quote": "January 10, 2027 from 3:00 pm to 8:00 pm",
    "about": "Makers of lab tools and tissue printers present to investors.",
    "source": "page",
+   "agenda_code": "JenqhuA",
    "host_page": "https://3dheals.com/3heals-biotools-innovator-at-jpm-2027/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#biotools-innovator-and-3dheals-afternoon"
   },
@@ -309,6 +344,7 @@
    "quote": null,
    "about": "Third year of a mixer for people in biotech, techbio and life sciences.",
    "source": "luma",
+   "agenda_code": "kPteV-z",
    "host_page": "https://luma.com/w1u6xmwj",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#biomixer-jpm-2027"
   },
@@ -329,6 +365,7 @@
    "quote": "Sunday, January 10, 2027, 5-8pm",
    "about": "More than 250 healthcare executives and investors on the evening before the conference.",
    "source": "page",
+   "agenda_code": "BIWbKFM",
    "host_page": "https://www.healthcareleaders.org/events/rooftopcocktailparty",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#7th-annual-rooftop-cocktail-party"
   },
@@ -349,6 +386,7 @@
    "quote": "Annual Wine Reception at J.P. Morgan Healthcare Conference Sunday, Jan. 10, 2027 | 5–8 p.m. PST",
    "about": "Wine and conversation on the eve of the conference.",
    "source": "page",
+   "agenda_code": "UXo1VwT",
    "host_page": "https://www.rsmus.com/events/2026-events/connect-jp-morgan-healthcare-conference",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#annual-wine-reception"
   },
@@ -375,6 +413,7 @@
     "venue",
     "street"
    ],
+   "agenda_code": "WIW7LfF",
    "host_page": "https://luma.com/jk3scmjz",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#blpn-soires-at-the-golden-gate-yacht-club"
   },
@@ -395,6 +434,7 @@
    "quote": null,
    "about": "An evening on new treatments, brain stimulation and the business of mental health care.",
    "source": "ticket",
+   "agenda_code": "xASvzXo",
    "host_page": "https://www.eventbrite.com/e/ramht-jpm-san-francisco-tickets-2004928425893",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#rapid-acting-mental-health-treatments"
   },
@@ -415,6 +455,7 @@
    "quote": "will take place once again at the Marines Memorial Club, San Francisco on the 10th of January 2027",
    "about": "Some 400 people and 30 or more companies in brain medicine.",
    "source": "page",
+   "agenda_code": "Ye4QCgK",
    "host_page": "https://sachsforum.com/events/10th-nif",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#10th-annual-neuroscience-innovation-forum"
   },
@@ -435,6 +476,7 @@
    "quote": "Hyatt Regency (Embarcadero) San Francisco, CA January 10, 2027",
    "about": "Companies and investors in skin disease, a day before the conference.",
    "source": "page",
+   "agenda_code": "CT0BUsJ",
    "host_page": "https://advancing-derm.org/platform/conferences/dermatology-summit-2027/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#dermatology-summit-2027"
   },
@@ -455,6 +497,7 @@
    "quote": "San Francisco | 10 January 2027 | During JP Morgan Conference",
    "about": "European healthcare investors have a drink on Sunday.",
    "source": "page",
+   "agenda_code": "u5bfM-w",
    "host_page": "https://www.ehia.org/event-calendar/investors-in-healthcare-drinks/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#networking-drinks-san-francisco"
   },
@@ -475,6 +518,7 @@
    "quote": "The Bridge January 10 | Co-hosted with Canaan Partners",
    "about": "British and European biotech leaders meet American investors.",
    "source": "page",
+   "agenda_code": "-j1VrCl",
    "host_page": "https://www.winstontaylor.com/insights/driving-what-s-next-in-healthcare-connect-with-us-during-the-j-p-morgan-healthcare-conference-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-bridge"
   },
@@ -495,6 +539,7 @@
    "quote": null,
    "about": "Hot yoga at 6 AM, then breakfast with people from biopharma, investing and AI.",
    "source": "luma",
+   "agenda_code": "ysw_bmq",
    "host_page": "https://luma.com/q8fwsvnd",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#namast-ai"
   },
@@ -515,6 +560,7 @@
    "quote": "Monday, January 11, 2027 @ 6:30 a.m. PT Get your week off to a running start with the 2nd annual Sweat Equity 5K!",
    "about": "An easy five kilometer run before the first meetings.",
    "source": "page",
+   "agenda_code": "lVZkcIW",
    "host_page": "https://tickettobiotech.com/programming/jpm-2027/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#sweat-equity-5k-fun-run"
   },
@@ -535,6 +581,7 @@
    "quote": "Monday, January 11, 2027 7 a.m.-7 p.m. PT; Tuesday, January 12, 2027 11 a.m.-7 p.m. PT",
    "about": "A place to sit, meet and eat from food trucks. Monday 7 AM to 7 PM, Tuesday 11 AM to 7 PM.",
    "source": "page",
+   "agenda_code": "-Nljpu1",
    "host_page": "https://www.arnoldporter.com/en/perspectives/events/2027/01/join-arnold-and-porter-at-jpm-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#drop-in-space-for-the-week"
   },
@@ -555,6 +602,7 @@
    "quote": "January 11-12, 2027 7:00 AM - 5:00 PM PST",
    "about": "Two mornings of interviews on who holds the power in biopharma. The talks can also be watched online for free.",
    "source": "page",
+   "agenda_code": "aaVENAw",
    "host_page": "https://events.endpoints.news/jpm27",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#endpoints-at-jpm27"
   },
@@ -575,6 +623,7 @@
    "quote": null,
    "about": "Where pharma and venture capital are placing their bets in 2027.",
    "source": "luma",
+   "agenda_code": "ys-ONNr",
    "host_page": "https://luma.com/aii4a8yf",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#hlx-biopharma-leadership-breakfast-2027"
   },
@@ -595,6 +644,7 @@
    "quote": null,
    "about": "A small breakfast on the practice tasks that AI models for life sciences are trained on.",
    "source": "luma",
+   "agenda_code": "V7JSrFX",
    "host_page": "https://luma.com/rwziszz7",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#kinetic-systems-breakfast-training-ai-for-life-sciences"
   },
@@ -615,6 +665,7 @@
    "quote": "Date Monday, January 11, 2027 – Tuesday, January 12, 2027 Time 7:30 a.m. – 4:00 p.m. PST",
    "about": "Coffee, light bites and power for your phone between meetings, both days from 7:30 AM to 4 PM.",
    "source": "page",
+   "agenda_code": "n6w6YRU",
    "host_page": "https://www.sidley.com/en/insights/events/2027/01/recharge-recaffeinate-with-sidley-jpm",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#recharge-recaffeinate-coffee-bar"
   },
@@ -635,6 +686,7 @@
    "quote": "Date: Monday, January 11, 2027 Time: 7:30–10:00 AM (Pacific Standard Time) Venue: 333 Bush Conference Center, 333 Bush Street, San Francisco, CA 94104, USA",
    "about": "Four Swedish life science companies present to investors and pharma.",
    "source": "page",
+   "agenda_code": "WEJTrup",
    "host_page": "https://events.business-sweden.com/events/ac8740f92b",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#team-sweden-networking-breakfast"
   },
@@ -655,6 +707,7 @@
    "quote": "Jan 11-13, 2027 Chotto Matte • 7:30 am – 4:00 pm daily 50 O’Farrell St, San Francisco, CA 94108",
    "about": "Free space to hold your own meetings, each day from 7:30 AM to 4 PM.",
    "source": "page",
+   "agenda_code": "iTWZPpp",
    "host_page": "https://www.pyapc.com/jpm-2027/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-exchange-meeting-space"
   },
@@ -675,6 +728,7 @@
    "quote": null,
    "about": "Two days of talks and one-to-one meetings between life science companies and investors.",
    "source": "luma",
+   "agenda_code": "GD8FlNR",
    "host_page": "https://luma.com/p28275x6",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#abd-capital-connect-jpm-healthcare-week"
   },
@@ -695,6 +749,7 @@
    "quote": null,
    "about": "Coffee with founders and investors in longevity biotech.",
    "source": "luma",
+   "agenda_code": "7oBSGzw",
    "host_page": "https://luma.com/h66j92o7",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#coffee-conversations-with-age1"
   },
@@ -715,6 +770,7 @@
    "quote": null,
    "about": "Two panels on buying and selling life science companies, from people who have done it.",
    "source": "luma",
+   "agenda_code": "t5fvnii",
    "host_page": "https://luma.com/jgtnc7i4",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#getting-life-sciences-deals-done"
   },
@@ -735,6 +791,7 @@
    "quote": null,
    "about": "Drug prices, China and the policy behind American biotech.",
    "source": "ticket",
+   "agenda_code": "TvKi0QK",
    "host_page": "https://www.eventbrite.com/e/jpm-week-2027-incubate-x-dla-piper-policy-breakfast-tickets-2004125632717",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#incubate-x-dla-piper-policy-breakfast"
   },
@@ -755,6 +812,7 @@
    "quote": null,
    "about": "An informal breakfast for senior people in biotech and pharma.",
    "source": "luma",
+   "agenda_code": "Lm6kmjH",
    "host_page": "https://luma.com/3aclita0",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#lux-capital-x-benchling-executive-jpm-breakfast"
   },
@@ -775,6 +833,7 @@
    "quote": null,
    "about": "Japan's drug regulator and public bodies explain how they help foreign companies develop medicines there.",
    "source": "luma",
+   "agenda_code": "-13OLG2",
    "host_page": "https://luma.com/wctlf6gz",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#japan-as-a-strategic-partner-for-global-drug-development"
   },
@@ -795,8 +854,30 @@
    "quote": null,
    "about": "Coffee for people in cell and gene therapy, after the Alliance for Regenerative Medicine's member meeting.",
    "source": "luma",
+   "agenda_code": "YEkodgl",
    "host_page": "https://luma.com/b5pp8yiv",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#coffee-chats-cell-gene-therapy-conversations"
+  },
+  {
+   "slug": "healthcare-jpm-breakfast-by-alterra-labs",
+   "name": "Healthcare JPM Breakfast by Alterra Labs",
+   "host": "Alterra Labs",
+   "kind": "breakfast",
+   "date": "2027-01-11",
+   "end_date": null,
+   "start": "09:30",
+   "end": "11:30",
+   "venue": null,
+   "street": null,
+   "entry": "request",
+   "price": "free",
+   "state": null,
+   "quote": null,
+   "about": "Founders, investors and clinicians on what makes medical AI reliable with real patients.",
+   "source": "luma",
+   "agenda_code": "-InFZIY",
+   "host_page": "https://luma.com/thccoh1f",
+   "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#healthcare-jpm-breakfast-by-alterra-labs"
   },
   {
    "slug": "the-exit-advantage",
@@ -815,6 +896,7 @@
    "quote": null,
    "about": "What founders who have built and sold several health and biotech companies can teach first-timers.",
    "source": "luma",
+   "agenda_code": "KCuSvtX",
    "host_page": "https://luma.com/zffiyh1f",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-exit-advantage"
   },
@@ -835,6 +917,7 @@
    "quote": null,
    "about": "A morning mixer for investors and founders in healthcare.",
    "source": "luma",
+   "agenda_code": "m3soYvJ",
    "host_page": "https://luma.com/the-z8i0",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#vc-startup-founder-mixer"
   },
@@ -855,6 +938,7 @@
    "quote": null,
    "about": "Two days of talks, workshops and an exhibition on ageing and longevity.",
    "source": "luma",
+   "agenda_code": "bD-K-ZX",
    "host_page": "https://luma.com/u9wibs98",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#younger-festival-2027"
   },
@@ -875,6 +959,7 @@
    "quote": null,
    "about": "One table of security leaders from healthcare, off the record, without pitches.",
    "source": "luma",
+   "agenda_code": "Mzg52qX",
    "host_page": "https://luma.com/the-iwj9",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#healthcare-cybersecurity-lunch"
   },
@@ -895,6 +980,7 @@
    "quote": "12:30pm – 2:30pm PT From uncertainty to opportunity: The 2027 life sciences dealmaking landscape",
    "about": "Venture investors, bankers and buyers on financing, listings and takeovers in 2027.",
    "source": "page",
+   "agenda_code": "_30DCC_",
    "host_page": "https://www.dlapiper.com/en/events/2027/01/jpm-healthcare-conference-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-2027-life-sciences-dealmaking-landscape"
   },
@@ -915,6 +1001,7 @@
    "quote": null,
    "about": "Chinese companies with new eye medicines and devices.",
    "source": "ticket",
+   "agenda_code": "F95O6yY",
    "host_page": "https://www.eventbrite.com/e/2027-jpm-week-eyennovation-china-ophthalmology-innovation-showcase-tickets-1997952053375",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#eyennovation-china-ophthalmology-innovation-showcase"
   },
@@ -935,6 +1022,7 @@
    "quote": null,
    "about": "Women's health startups pitch and compete for prizes.",
    "source": "ticket",
+   "agenda_code": "QbbDJc8",
    "host_page": "https://www.eventbrite.com/e/global-innovation-in-womens-health-pitch-showcase-tickets-2001270869042",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#global-innovation-in-womens-health-pitch-showcase"
   },
@@ -955,6 +1043,7 @@
    "quote": null,
    "about": "A gathering of 30 to 40 healthcare founders and growth investors.",
    "source": "luma",
+   "agenda_code": "CeJEJZO",
    "host_page": "https://luma.com/l0ox6avd",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#scaling-healthcare-startups-to-1-billion"
   },
@@ -975,6 +1064,7 @@
    "quote": null,
    "about": "The University of Pennsylvania on new ways to treat cancer precisely.",
    "source": "ticket",
+   "agenda_code": "dvLA3U5",
    "host_page": "https://www.eventbrite.com/e/from-radiopharmaceuticals-to-proton-beams-the-future-of-precision-medicine-tickets-2003061829854",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#from-radiopharmaceuticals-to-proton-beams"
   },
@@ -995,6 +1085,7 @@
    "quote": null,
    "about": "Afternoon tea for founders and investors in women's health.",
    "source": "luma",
+   "agenda_code": "7Ff--Kh",
    "host_page": "https://luma.com/hcqijyil",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#womens-health-founder-high-tea"
   },
@@ -1015,6 +1106,7 @@
    "quote": "KPMG and Kirkland & Ellis Healthcare Panels Date: Monday, January 11, 2027",
    "about": "Two panels on what 2027 brings healthcare companies.",
    "source": "page",
+   "agenda_code": "IvByrs2",
    "host_page": "https://kpmg.com/us/en/events/2026/connect-kpmg-during-2027-jp-morgan-healthcare-conference.html",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#kpmg-and-kirkland-ellis-healthcare-panels"
   },
@@ -1035,6 +1127,7 @@
    "quote": null,
    "about": "Why so many eggs never become embryos, and which new biotechnologies could change that.",
    "source": "luma",
+   "agenda_code": "JPGPFp4",
    "host_page": "https://luma.com/mbc-y9ti",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#rethinking-ivf-new-biotechnologies-for-better-outcomes"
   },
@@ -1055,6 +1148,7 @@
    "quote": null,
    "about": "An evening reception at Shack15.",
    "source": "luma",
+   "agenda_code": "bg1Mk7-",
    "host_page": "https://luma.com/r9l10iie",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#bloc-at-jpm-reception"
   },
@@ -1075,6 +1169,7 @@
    "quote": null,
    "about": "Speakers, sponsors and investors of HealthTech Week.",
    "source": "luma",
+   "agenda_code": "Re49N7b",
    "host_page": "https://luma.com/HT27VIP",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#healthtech-week-vip-reception"
   },
@@ -1095,6 +1190,7 @@
    "quote": null,
    "about": "Life science startups from the University of Chicago, Carnegie Mellon and other Midwest universities.",
    "source": "luma",
+   "agenda_code": "3Q84-AR",
    "host_page": "https://luma.com/polsky-01-11-2027-event-2061",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#midwest-biotech-startup-showcase"
   },
@@ -1115,6 +1211,7 @@
    "quote": null,
    "about": "The yearly digital health reunion, at the tiki bar Pagan Idol.",
    "source": "luma",
+   "agenda_code": "LynzRuH",
    "host_page": "https://luma.com/wfu91hra",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#rock-health-jpm-happy-hour-2027"
   },
@@ -1135,6 +1232,7 @@
    "quote": null,
    "about": "Healthcare executives, founders and investors who build AI that already runs in healthcare.",
    "source": "luma",
+   "agenda_code": "E3wFJQE",
    "host_page": "https://luma.com/jpmhealth2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-ai-digital-health-stack-jpm"
   },
@@ -1155,6 +1253,7 @@
    "quote": null,
    "about": "Korean biotech and digital health companies meet investors and industry experts.",
    "source": "luma",
+   "agenda_code": "DxENzrf",
    "host_page": "https://luma.com/K-Bio_2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#2027-k-bio-global-partnership-jpm-week"
   },
@@ -1175,6 +1274,7 @@
    "quote": "January 11 | 5:30 PM - 8:30 PM Cambrian Bio - What’s Next in Obesity",
    "about": "Two panels on the next generation of obesity medicines, then a reception.",
    "source": "page",
+   "agenda_code": "WzYVIZ7",
    "host_page": "https://www.mofo.com/resources/events/270111-mofo-jpm-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#whats-next-in-obesity"
   },
@@ -1195,6 +1295,7 @@
    "quote": "Monday, January 11, 2027 6–9 p.m. PST Where The Bank at Amador 550 Montgomery St, San Francisco, CA 94111",
    "about": "Cocktails and food with founders, investors and advisers.",
    "source": "page",
+   "agenda_code": "-8X_zdF",
    "host_page": "https://www.reedsmith.com/events/reed-smith-s-2027-jp-morgan-healthcare-conference-reception/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#reed-smiths-healthcare-conference-reception"
   },
@@ -1215,6 +1316,7 @@
    "quote": null,
    "about": "A fireside chat with the head of AI at Assort Health and other engineering leaders.",
    "source": "luma",
+   "agenda_code": "JpNmr8B",
    "host_page": "https://luma.com/bizx2m6p",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#scaling-ai-native-healthcare-companies"
   },
@@ -1235,8 +1337,30 @@
    "quote": null,
    "about": "A small group of investors and scientists on other ways to pay out life science value than a sale or listing.",
    "source": "luma",
+   "agenda_code": "n8tNw-7",
    "host_page": "https://luma.com/ykivwtqf",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#sovereign-table-san-francisco-beyond-the-exit"
+  },
+  {
+   "slug": "stat-at-jpm-the-future-of-health-care",
+   "name": "STAT@JPM: The Future of Health Care",
+   "host": "STAT",
+   "kind": "panel",
+   "date": "2027-01-11",
+   "end_date": null,
+   "start": "18:00",
+   "end": "21:00",
+   "venue": "Merchants Exchange Banking Hall",
+   "street": "465 California Street",
+   "entry": "ticket",
+   "price": null,
+   "state": null,
+   "quote": null,
+   "about": "Talks on AI in drug discovery, research in China and biotech investing. The last 200 tickets open on January 4.",
+   "source": "ticket",
+   "agenda_code": "S6cY5g9",
+   "host_page": "https://www.statnews.com/event/jpm-health-conference-2027-live-event/",
+   "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#stat-at-jpm-the-future-of-health-care"
   },
   {
    "slug": "muse-bio-announcement-celebration",
@@ -1255,6 +1379,7 @@
    "quote": null,
    "about": "A biotech celebrates its news with drinks and small bites.",
    "source": "luma",
+   "agenda_code": "zIZjCXZ",
    "host_page": "https://luma.com/6y4b7rmb",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#muse-bio-announcement-celebration"
   },
@@ -1275,6 +1400,7 @@
    "quote": "7:00pm – 10:00pm PT DLA Piper late night reception",
    "about": "A DJ and late food with healthcare lenders, investors and companies.",
    "source": "page",
+   "agenda_code": "fTWwR91",
    "host_page": "https://www.dlapiper.com/en/events/2027/01/jpm-healthcare-conference-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#dla-piper-late-night-reception"
   },
@@ -1295,6 +1421,7 @@
    "quote": "Taking place January 11–14, 2027, at the Hilton San Francisco Union Square",
    "about": "One-to-one meetings for life science companies, investors and partners.",
    "source": "page",
+   "agenda_code": "FajVswL",
    "host_page": "https://qnovals.com/jpm-partnering-forum/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#13th-annual-partnering-forum"
   },
@@ -1315,6 +1442,7 @@
    "quote": "Date : Monday, January 11 – Wednesday, January 13, 2027 Location : Beacon Grand Hotel, 450 Powell St, San Francisco, CA",
    "about": "One-to-one meetings between investors and more than 140 listed and private healthcare companies.",
    "source": "page",
+   "agenda_code": "3dJT26S",
    "host_page": "https://www.meetmax.com/sched/event_146749/conference_home.html",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#16th-annual-lifesci-partners-corporate-access-event"
   },
@@ -1335,6 +1463,7 @@
    "quote": "January 11-14, 2027 | Kensington Park Hotel | 450 Post Street, San Francisco",
    "about": "Meetings of healthcare companies with investors and analysts.",
    "source": "page",
+   "agenda_code": "fvGfGfx",
    "host_page": "https://campaign.allianceadvisorsir.com/2027-Healthcare-Meeting-Program",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#23rd-annual-healthcare-meeting-program"
   },
@@ -1355,6 +1484,7 @@
    "quote": "Join us 11-13 January, for our annual fireside chat series",
    "about": "Talks on rules, money and market access in life sciences. The firm decides who gets in.",
    "source": "page",
+   "agenda_code": "2-au-Ns",
    "host_page": "https://www.hlc.com/en/events/hogan-lovells-cadwaladers-4th-annual-fireside-chat-series-during-jp-morgan-healthcare-week-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#4th-annual-fireside-chat-series"
   },
@@ -1375,6 +1505,7 @@
    "quote": "host a reception in conjunction with the J.P. Morgan Healthcare Conference on Monday, January 11, 2027",
    "about": "Drinks and light bites with people from the life sciences.",
    "source": "page",
+   "agenda_code": "ZybG28w",
    "host_page": "https://www.bakerbotts.com/events/2027/january/2027-jp-morgan-healthcare-conference",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#baker-botts-and-salem-partners-reception"
   },
@@ -1395,6 +1526,7 @@
    "quote": "our firm will provide a meeting space for networking opportunities from January 11-13 during the broader conference",
    "about": "A space to hold your own meetings, for those who reserve a spot.",
    "source": "page",
+   "agenda_code": "vC0ow5o",
    "host_page": "https://bassberry.com/events/bbs-connect-at-45th-annual-j-p-morgan-healthcare-conference/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#bbs-connect-meeting-space"
   },
@@ -1415,8 +1547,30 @@
    "quote": "BIO Partnering @JPM Week | January 11-14, 2027 | San Francisco Marriott Marquis & Virtual",
    "about": "A system to plan one-to-one meetings with companies and investors, with tables to hold them at.",
    "source": "page",
+   "agenda_code": "4BrzF5_",
    "host_page": "https://bpjw.bio.org/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#bio-partnering-jpm-week"
+  },
+  {
+   "slug": "biotecanada-canadian-networking-breakfast",
+   "name": "BIOTECanada Canadian Networking Breakfast",
+   "host": "BIOTECanada and Mintz",
+   "kind": "breakfast",
+   "date": "2027-01-11",
+   "end_date": null,
+   "start": null,
+   "end": null,
+   "venue": null,
+   "street": null,
+   "entry": null,
+   "price": null,
+   "state": null,
+   "quote": "BIOTECanada Canadian Networking Breakfast on Monday, January 11",
+   "about": "For Canadian biotech leaders, investors and pharma deal makers.",
+   "source": "page",
+   "agenda_code": "40n3OtM",
+   "host_page": "https://www.mintz.com/insights-center/events/2027/45th-annual-jp-morgan-healthcare-conference",
+   "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#biotecanada-canadian-networking-breakfast"
   },
   {
    "slug": "biotech-showcase-2027",
@@ -1435,6 +1589,7 @@
    "quote": "Biotech Showcase 2027 will take place between January 11–13 in San Francisco at the Hilton San Francisco Union Square.",
    "about": "The largest investor and partnering conference beside J.P. Morgan's, with company presentations.",
    "source": "page",
+   "agenda_code": "bdB2JWc",
    "host_page": "https://informaconnect.com/biotech-showcase/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-showcase-2027"
   },
@@ -1452,9 +1607,10 @@
    "entry": null,
    "price": null,
    "state": null,
-   "quote": "JPM 2027 Refuel & Reconnect on Monday, January 11: Mintz is pleased to co-host this networking lunch",
+   "quote": "JPM 2027 Refuel & Reconnect on Monday, January 11: Mintz is co-hosting this networking lunch",
    "about": "A networking lunch between meetings.",
    "source": "page",
+   "agenda_code": "-N4AfQz",
    "host_page": "https://www.mintz.com/insights-center/events/2027/45th-annual-jp-morgan-healthcare-conference",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#refuel-reconnect-lunch"
   },
@@ -1475,6 +1631,7 @@
    "quote": "The RESI Conference will be held on January 11-12 at the San Francisco Marriott Marquis",
    "about": "Young life science companies meet investors who fund early rounds.",
    "source": "page",
+   "agenda_code": "ig_8SuQ",
    "host_page": "https://resiconference.com/resi-jpm/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#resi-jpm-2027"
   },
@@ -1495,6 +1652,7 @@
    "quote": null,
    "about": "A private breakfast for healthcare leaders who let AI agents work with patient records.",
    "source": "luma",
+   "agenda_code": "mDQi3Ra",
    "host_page": "https://luma.com/mtlunubs",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#breakfast-club-scaling-ai-safely-in-healthcare"
   },
@@ -1515,6 +1673,7 @@
    "quote": null,
    "about": "Morning coffee at the Bluestone Lane cafe for founders, executives and investors.",
    "source": "luma",
+   "agenda_code": "QISNBKS",
    "host_page": "https://luma.com/sbrbye7c",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#founders-fuel-coffee-meetup"
   },
@@ -1535,6 +1694,7 @@
    "quote": "Breakfast Event: The road ahead for life sciences in 2027 Tuesday, Jan. 12, 2027 | 7:15—9:30 a.m. PST",
    "about": "A breakfast talk on policy, rules and the economy.",
    "source": "page",
+   "agenda_code": "fDAFTqv",
    "host_page": "https://www.rsmus.com/events/2026-events/connect-jp-morgan-healthcare-conference",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-road-ahead-for-life-sciences-in-2027"
   },
@@ -1555,6 +1715,7 @@
    "quote": "Jan 12, 2027 3:30 PM–6 PM UTC Nixon Peabody, San Francisco office",
    "about": "A networking breakfast for visitors from abroad.",
    "source": "page",
+   "agenda_code": "J2kTeiG",
    "host_page": "https://www.nixonpeabody.com/events/global-life-sciences-breakfast",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#global-life-sciences-breakfast"
   },
@@ -1575,6 +1736,7 @@
    "quote": null,
    "about": "A small breakfast on the practice tasks that AI models for healthcare are trained on.",
    "source": "luma",
+   "agenda_code": "e8X7qCp",
    "host_page": "https://luma.com/46ah7is4",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#kinetic-systems-breakfast-training-ai-for-healthcare"
   },
@@ -1595,6 +1757,7 @@
    "quote": null,
    "about": "Breakfast for chief scientific officers, drug developers and investors.",
    "source": "luma",
+   "agenda_code": "-Zx2PdH",
    "host_page": "https://luma.com/y3pzp8mf",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#cso-breakfast-club"
   },
@@ -1615,6 +1778,7 @@
    "quote": null,
    "about": "Omios, Rezo Therapeutics, Neotis and Twist Bioscience on finding new drug targets.",
    "source": "luma",
+   "agenda_code": "-hPhKZa",
    "host_page": "https://luma.com/c5r8hb1c",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#breakfast-breakthroughs-new-ways-to-find-drug-targets"
   },
@@ -1635,6 +1799,7 @@
    "quote": "January 12 | 8:30 AM - 11:30 AM Amino Capital Frontier Lab Investment Breakfast",
    "about": "A round table on investing in AI and science labs.",
    "source": "page",
+   "agenda_code": "0pJxQMV",
    "host_page": "https://www.mofo.com/resources/events/270111-mofo-jpm-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#frontier-lab-investment-breakfast"
   },
@@ -1655,6 +1820,7 @@
    "quote": null,
    "about": "Leaders from care, insurance and diagnostics on where health systems break and how to repair them.",
    "source": "luma",
+   "agenda_code": "cQ2vgFC",
    "host_page": "https://luma.com/llzgq62j",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-health-breakfast-with-kindred-ventures"
   },
@@ -1675,6 +1841,7 @@
    "quote": "8:30am – 10:30am PT Quantum impact on life sciences",
    "about": "What quantum computers already do in drug research, and what comes next.",
    "source": "page",
+   "agenda_code": "I7Jo-1C",
    "host_page": "https://www.dlapiper.com/en/events/2027/01/jpm-healthcare-conference-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#quantum-impact-on-life-sciences"
   },
@@ -1695,6 +1862,7 @@
    "quote": null,
    "about": "Can an AI model predict what happens in a living system when you change one thing?",
    "source": "luma",
+   "agenda_code": "IqmSDpi",
    "host_page": "https://luma.com/1z6zl9yh",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#world-models-for-biology-breakfast"
   },
@@ -1715,6 +1883,7 @@
    "quote": null,
    "about": "Investors meet early healthcare startups one after another.",
    "source": "luma",
+   "agenda_code": "YKIeWqO",
    "host_page": "https://luma.com/xvci3m3m",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#investor-speed-dating"
   },
@@ -1735,6 +1904,7 @@
    "quote": null,
    "about": "Investors on what CES and the J.P. Morgan week say about robotics and AI for science.",
    "source": "luma",
+   "agenda_code": "WrE1MWI",
    "host_page": "https://luma.com/728ht4o6",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#robotics-ai-for-science-investment-breakfast"
   },
@@ -1755,6 +1925,7 @@
    "quote": null,
    "about": "Doctors who invent and start companies, in Burlingame near the airport.",
    "source": "ticket",
+   "agenda_code": "iNQbwFz",
    "host_page": "https://www.innovatormd.com/event-details/innovatormd-global-summit-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#innovatormd-global-summit-2027"
   },
@@ -1775,6 +1946,7 @@
    "quote": "Exclusive Fireside Chat: A Conversation With FDA’s Chief Counsel Date: Tuesday, January 12, 2027 Time: 11:30 a.m. – 2:00 p.m.",
    "about": "The FDA's top lawyer in conversation.",
    "source": "page",
+   "agenda_code": "1WLxrvE",
    "host_page": "https://www.sidley.com/en/insights/resources/2027-jpmorgan-healthcare-conference-sidley-events",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#a-conversation-with-fdas-chief-counsel"
   },
@@ -1795,6 +1967,7 @@
    "quote": null,
    "about": "A coffee break without panels or pitches.",
    "source": "luma",
+   "agenda_code": "QmOum8w",
    "host_page": "https://luma.com/rsdg57kw",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#just-people-mingling"
   },
@@ -1815,6 +1988,7 @@
    "quote": null,
    "about": "How to build a business for people who test, track and pay for their own health.",
    "source": "luma",
+   "agenda_code": "hFpCIe9",
    "host_page": "https://luma.com/womentech-xth9",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-ceo-of-your-own-health"
   },
@@ -1835,6 +2009,7 @@
    "quote": "12:30pm – 2:30pm PT The future of healthcare: Innovation, prevention, and strategic growth",
    "about": "Healthcare that keeps people well for longer, and who pays for it.",
    "source": "page",
+   "agenda_code": "GF5ZPFt",
    "host_page": "https://www.dlapiper.com/en/events/2027/01/jpm-healthcare-conference-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-future-of-healthcare-innovation-prevention-and-strategic"
   },
@@ -1855,6 +2030,7 @@
    "quote": null,
    "about": "An afternoon on investing in healthcare AI.",
    "source": "luma",
+   "agenda_code": "8-2rJb3",
    "host_page": "https://luma.com/g6awn8gy",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#10th-future-health-summit-investment-in-the-age-of-ai"
   },
@@ -1875,6 +2051,7 @@
    "quote": "Event Time: January 12, 2027, 13:00–21:00 (UTC-8)",
    "about": "Chinese drug companies and their partners, with talks by day and an evening party. In Chinese.",
    "source": "page",
+   "agenda_code": "VKnmJHy",
    "host_page": "https://www.bagevent.com/event/9288583",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#cpic-bridge-summit-2027"
   },
@@ -1895,6 +2072,7 @@
    "quote": null,
    "about": "Tea and cakes for people in digital and behavioral health.",
    "source": "luma",
+   "agenda_code": "nQp09-D",
    "host_page": "https://luma.com/homv4i1t",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-afternoon-tea"
   },
@@ -1915,6 +2093,7 @@
    "quote": null,
    "about": "An afternoon lounge for founders and investors in healthcare.",
    "source": "luma",
+   "agenda_code": "HEnps88",
    "host_page": "https://luma.com/5ruyhy2l",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-innovation-networking-lounge"
   },
@@ -1935,6 +2114,7 @@
    "quote": null,
    "about": "Coffee for biotech and AI founders, scientists and investors, without an agenda.",
    "source": "luma",
+   "agenda_code": "U73-eLn",
    "host_page": "https://luma.com/329nl7jx",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-ai-coffee-with-cycore"
   },
@@ -1955,6 +2135,7 @@
    "quote": "7th Global IR Pitching @ JPM 2027 (Organized by: Korea Biotechnology Industry Organization (KoreaBIO), Sidley Austin LLP and BioCentury Inc) Date: Tuesday, January 12, 2027 Time: 2:00 p.m. – 5:00 p.m.",
    "about": "Korean biotechs pitch to investors.",
    "source": "page",
+   "agenda_code": "YbjrpuJ",
    "host_page": "https://www.sidley.com/en/insights/resources/2027-jpmorgan-healthcare-conference-sidley-events",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#7th-global-ir-pitching-jpm-2027"
   },
@@ -1975,6 +2156,7 @@
    "quote": "January 12 | 3:00 PM - 5:00 PM CLE on Beyond the Deal: Navigating Patent, Trade Secret, and Technology Risks in Life Sciences Transactions",
    "about": "A course for lawyers on finding patent trouble before a deal is signed.",
    "source": "page",
+   "agenda_code": "liTOnBH",
    "host_page": "https://www.mofo.com/resources/events/270111-mofo-jpm-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#beyond-the-deal-patents-and-trade-secrets-in-life-science-de"
   },
@@ -1995,6 +2177,7 @@
    "quote": null,
    "about": "Medical device startups show working products to investors and partners.",
    "source": "luma",
+   "agenda_code": "k7mJbYb",
    "host_page": "https://luma.com/q3437hjq",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#build-for-impact-startup-showcase-reception"
   },
@@ -2015,6 +2198,7 @@
    "quote": null,
    "about": "Emergency doctors launch their center for new tools in emergency medicine.",
    "source": "luma",
+   "agenda_code": "22Ch4tw",
    "host_page": "https://luma.com/dwuo6qh6",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#center-for-innovation-launch-jpm"
   },
@@ -2035,6 +2219,7 @@
    "quote": "Sidley, Innovation Endeavors, and Premji Happy Hour Reception at JPM Date: Tuesday, January 12, 2027 Time: 4:00 p.m. – 6:30 p.m.",
    "about": "Early evening drinks with investors and lawyers in life sciences.",
    "source": "page",
+   "agenda_code": "QpeKj8u",
    "host_page": "https://www.sidley.com/en/insights/resources/2027-jpmorgan-healthcare-conference-sidley-events",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#happy-hour-reception-at-jpm"
   },
@@ -2055,6 +2240,7 @@
    "quote": null,
    "about": "Bankers who advise healthcare companies meet the people inside them who do the deals.",
    "source": "luma",
+   "agenda_code": "Mx7w0AO",
    "host_page": "https://luma.com/rdb80ocm",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#healthcare-investment-banking-corporate-development-mixer"
   },
@@ -2075,6 +2261,7 @@
    "quote": null,
    "about": "Healthcare investors compare notes and meet co-investors, off the record.",
    "source": "luma",
+   "agenda_code": "OXNBj64",
    "host_page": "https://luma.com/yq0t13de",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#healthcare-vc-mixer"
   },
@@ -2095,6 +2282,7 @@
    "quote": null,
    "about": "Ten investment firms say what they fund, then young companies present.",
    "source": "luma",
+   "agenda_code": "LWAYyyx",
    "host_page": "https://luma.com/LSEJPM27",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-biomed-summit"
   },
@@ -2115,6 +2303,7 @@
    "quote": null,
    "about": "An evening for the founders of young biotech companies and those who back them.",
    "source": "luma",
+   "agenda_code": "onTd3dI",
    "host_page": "https://luma.com/mbc-9yhr",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-spotlight-a-celebration-of-mbc-biolabs-founders"
   },
@@ -2135,6 +2324,7 @@
    "quote": null,
    "about": "Where biodefense policy and its money are heading, at the Exploratorium.",
    "source": "luma",
+   "agenda_code": "z2Ftd_J",
    "host_page": "https://luma.com/biodefense",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#2nd-biodefense-summit-reception"
   },
@@ -2155,6 +2345,7 @@
    "quote": null,
    "about": "An evening for StartUp Health's founders, investors and partners.",
    "source": "luma",
+   "agenda_code": "UgSaXe9",
    "host_page": "https://luma.com/apollohouse2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#apollo-house-ai-prevention-the-next-health-moonshots"
   },
@@ -2175,6 +2366,7 @@
    "quote": "5:00pm – 8:00pm PT DLA Piper reception",
    "about": "Food and a live band playing the sixties.",
    "source": "page",
+   "agenda_code": "hcO2nfp",
    "host_page": "https://www.dlapiper.com/en/events/2027/01/jpm-healthcare-conference-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#dla-piper-reception"
   },
@@ -2195,6 +2387,7 @@
    "quote": null,
    "about": "Startups, investors and health systems at demo tables instead of panels.",
    "source": "luma",
+   "agenda_code": "G1eRhpS",
    "host_page": "https://luma.com/fblhealth",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#health-tech-breakthrough-summit"
   },
@@ -2215,6 +2408,7 @@
    "quote": null,
    "about": "Health startups compete for a place on the summit's stage.",
    "source": "luma",
+   "agenda_code": "1F9NNFC",
    "host_page": "https://luma.com/HT27Pitch",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#healthtech-week-startup-pitch-competition"
   },
@@ -2235,6 +2429,7 @@
    "quote": null,
    "about": "An evening on AI in healthcare at The Green Room.",
    "source": "luma",
+   "agenda_code": "EQbgKR1",
    "host_page": "https://luma.com/gusaz6kl",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-after-hours-conversations-on-ai"
   },
@@ -2255,6 +2450,7 @@
    "quote": null,
    "about": "Selected European and US health startups pitch to American investors.",
    "source": "luma",
+   "agenda_code": "uRe4Hih",
    "host_page": "https://luma.com/8toet7mr",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-amplify-funding-summit"
   },
@@ -2275,6 +2471,7 @@
    "quote": null,
    "about": "What AI has really changed in pharma research, measured in results.",
    "source": "luma",
+   "agenda_code": "bAfnBnK",
    "host_page": "https://luma.com/j0z80mw7",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#proof-over-promise-ai-driven-scientific-discovery"
   },
@@ -2295,6 +2492,7 @@
    "quote": null,
    "about": "Where the money in robotic surgery is going, from the robot to the tools around it.",
    "source": "luma",
+   "agenda_code": "Cvf5eN_",
    "host_page": "https://luma.com/k91k964b",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#robots-on-the-surgical-team"
   },
@@ -2315,6 +2513,7 @@
    "quote": null,
    "about": "A salon about MDMA-like medicines and who will provide the treatment.",
    "source": "luma",
+   "agenda_code": "oYt7vqa",
    "host_page": "https://luma.com/whcug9cb",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-future-of-entactogen-healthcare"
   },
@@ -2335,6 +2534,7 @@
    "quote": null,
    "about": "AI can design experiments. What does it take to let it run them on real instruments?",
    "source": "luma",
+   "agenda_code": "6BTsiGw",
    "host_page": "https://luma.com/BVLJPM2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-self-driving-lab-when-ai-agents-meet-the-wet-lab"
   },
@@ -2355,8 +2555,30 @@
    "quote": null,
    "about": "Drinks with people from biotech, pharma and AI research.",
    "source": "luma",
+   "agenda_code": "vxoz7LJ",
    "host_page": "https://luma.com/4acfxl8l",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#ai-x-drug-discovery-happy-hour"
+  },
+  {
+   "slug": "beyond-the-bottleneck-regulatory-ai",
+   "name": "Beyond the Bottleneck: What Separates Real Regulatory AI from the Crowd",
+   "host": "Sanai",
+   "kind": "panel",
+   "date": "2027-01-12",
+   "end_date": null,
+   "start": "17:30",
+   "end": "20:30",
+   "venue": null,
+   "street": null,
+   "entry": "ticket",
+   "price": "$20",
+   "state": null,
+   "quote": null,
+   "about": "A panel and drinks on using AI to write the documents regulators ask for.",
+   "source": "luma",
+   "agenda_code": "z499__c",
+   "host_page": "https://luma.com/owmoabej",
+   "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#beyond-the-bottleneck-regulatory-ai"
   },
   {
    "slug": "happy-hour-with-arete",
@@ -2375,6 +2597,7 @@
    "quote": null,
    "about": "An easy evening for people who build diagnostics, devices and lab tools.",
    "source": "luma",
+   "agenda_code": "Lq4V73i",
    "host_page": "https://luma.com/0a90snix",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#happy-hour-with-arete"
   },
@@ -2395,6 +2618,7 @@
    "quote": null,
    "about": "How healthcare organizations use AI in everyday work, then a startup showcase.",
    "source": "luma",
+   "agenda_code": "31IdzyX",
    "host_page": "https://luma.com/promptql-multiplayer-healthcare",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#multiplayer-ai-for-healthcare"
   },
@@ -2415,8 +2639,30 @@
    "quote": null,
    "about": "Oxford alumni who found, fund or run companies in health.",
    "source": "luma",
+   "agenda_code": "LfT-9HE",
    "host_page": "https://luma.com/obocvzy4",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#oxonians-in-health-life-sciences"
+  },
+  {
+   "slug": "the-next-frontier-in-womens-brain-health",
+   "name": "The Next Frontier in Women's Brain Health",
+   "host": "MelanInScience",
+   "kind": "panel",
+   "date": "2027-01-12",
+   "end_date": null,
+   "start": "17:30",
+   "end": "20:00",
+   "venue": "Frontier Tower",
+   "street": "995 Market St",
+   "entry": "open",
+   "price": "free",
+   "state": null,
+   "quote": null,
+   "about": "What science knows, and does not know yet, about brain fog and other changes women report.",
+   "source": "luma",
+   "agenda_code": "yNkfUSE",
+   "host_page": "https://luma.com/womensbrainhealth",
+   "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-next-frontier-in-womens-brain-health"
   },
   {
    "slug": "biotech-networks-speed-networking",
@@ -2435,6 +2681,7 @@
    "quote": null,
    "about": "Short one-to-one talks, one after another, at Mission Rock.",
    "source": "ticket",
+   "agenda_code": "0aITrNt",
    "host_page": "https://www.eventbrite.com/e/2006098458492/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-networks-speed-networking"
   },
@@ -2455,6 +2702,7 @@
    "quote": "Dartmouth @ JP Morgan 2027 | Tuesday, January 12, 2027 | Beacon Grand Hotel | 450 Powell Street, San Francisco, CA",
    "about": "An evening with Dartmouth's medical school and cancer center. Sign up by January 4.",
    "source": "page",
+   "agenda_code": "G6fhZ8f",
    "host_page": "https://dhmcalumdev.hitchcock.org/events/jp-morgan-reception",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#dartmouth-jp-morgan"
   },
@@ -2475,6 +2723,7 @@
    "quote": "KPMG Healthcare and Life Sciences Cocktail Reception Date: Tuesday, January 12, 2027",
    "about": "An evening with people from healthcare and life sciences.",
    "source": "page",
+   "agenda_code": "OV_z-g_",
    "host_page": "https://kpmg.com/us/en/events/2026/connect-kpmg-during-2027-jp-morgan-healthcare-conference.html",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#kpmg-healthcare-and-life-sciences-cocktail-reception"
   },
@@ -2495,28 +2744,9 @@
    "quote": null,
    "about": "Testing health AI against outcomes that have not happened yet.",
    "source": "luma",
+   "agenda_code": "y9dTEZv",
    "host_page": "https://luma.com/protege-evidation-reception",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#live-lab-protege-x-evidation"
-  },
-  {
-   "slug": "the-next-frontier-in-womens-brain-health",
-   "name": "The Next Frontier in Women's Brain Health",
-   "host": "MelanInScience",
-   "kind": "panel",
-   "date": "2027-01-12",
-   "end_date": null,
-   "start": "18:00",
-   "end": "19:30",
-   "venue": "Frontier Tower",
-   "street": "995 Market St",
-   "entry": "open",
-   "price": "free",
-   "state": null,
-   "quote": null,
-   "about": "What science knows, and does not know yet, about brain fog and other changes women report.",
-   "source": "luma",
-   "host_page": "https://luma.com/womensbrainhealth",
-   "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-next-frontier-in-womens-brain-health"
   },
   {
    "slug": "the-programmable-brain-jpm-healthcare-2027",
@@ -2535,6 +2765,7 @@
    "quote": null,
    "about": "How progress in reading the brain is being turned into treatments, followed by drinks.",
    "source": "luma",
+   "agenda_code": "ZHU8Yly",
    "host_page": "https://luma.com/jqzr6dw6",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-programmable-brain-jpm-healthcare-2027"
   },
@@ -2555,6 +2786,7 @@
    "quote": null,
    "about": "Rules, sales channels and partners for foreign health companies that want to enter the United States.",
    "source": "luma",
+   "agenda_code": "bnDbDCt",
    "host_page": "https://luma.com/sf_reception2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-u-s-healthcare-playbook"
   },
@@ -2575,6 +2807,7 @@
    "quote": null,
    "about": "Tsinghua graduates in medicine, health and investing meet. The event is in Chinese.",
    "source": "luma",
+   "agenda_code": "eeMPhGI",
    "host_page": "https://luma.com/r795y6fo",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#tsinghua-alumni-jpm-2027-get-together"
   },
@@ -2595,6 +2828,7 @@
    "quote": null,
    "about": "What it takes before patients can rely on an AI for health questions.",
    "source": "luma",
+   "agenda_code": "wG4Xdw2",
    "host_page": "https://luma.com/jpm27-safe-agents-for-patients",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#safe-agents-for-patients"
   },
@@ -2615,6 +2849,7 @@
    "quote": null,
    "about": "The yearly public mixer of people in neurotechnology.",
    "source": "luma",
+   "agenda_code": "E2H0Hkf",
    "host_page": "https://luma.com/ytje69ne",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#neurotech-new-years-jpm-2027"
   },
@@ -2635,6 +2870,7 @@
    "quote": "Annual Cocktail Reception at the Minna Gallery Tuesday, Jan. 12, 2027 | 8–11 p.m. PST",
    "about": "A late reception with colleagues from the industry.",
    "source": "page",
+   "agenda_code": "9CW9CvG",
    "host_page": "https://www.rsmus.com/events/2026-events/connect-jp-morgan-healthcare-conference",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#annual-cocktail-reception-at-the-minna-gallery"
   },
@@ -2655,6 +2891,7 @@
    "quote": "AI and biotech innovation: healthcare of the future Tuesday January 12th 2027",
    "about": "Can AI and biotechnology make care cheaper and better at once?",
    "source": "page",
+   "agenda_code": "qseieJ2",
    "host_page": "https://events.economistenterprise.com/jpm-health/home/ai-and-biotech-innovation/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#ai-and-biotech-innovation-healthcare-of-the-future"
   },
@@ -2675,6 +2912,7 @@
    "quote": "CRA's Breakfast Panel Discussion during JPMHC Tuesday, January 12, 2027",
    "about": "The consultancy's morning panel.",
    "source": "page",
+   "agenda_code": "TjrfU06",
    "host_page": "https://events.crai.com/onlineregistrationJPM2027/?utm-source=online",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#breakfast-panel-discussion"
   },
@@ -2695,6 +2933,7 @@
    "quote": "Cocktails and Conversation Above the City January 12 | Co-hosted with FTI Consulting",
    "about": "An evening for healthcare investors and executives.",
    "source": "page",
+   "agenda_code": "MW2OBvN",
    "host_page": "https://www.winstontaylor.com/insights/driving-what-s-next-in-healthcare-connect-with-us-during-the-j-p-morgan-healthcare-conference-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#cocktails-and-conversation-above-the-city"
   },
@@ -2715,6 +2954,7 @@
    "quote": "SPIN | 690 Folsom St #100, San Francisco, CA 94107",
    "about": "Cocktails and ping pong.",
    "source": "page",
+   "agenda_code": "MQzayRR",
    "host_page": "https://www.mcdermottlaw.com/events/mcdermott-at-jpm-healthcare-conference-2027/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#mcdermotts-annual-reception-at-spin"
   },
@@ -2735,6 +2975,7 @@
    "quote": "Mintz's J.P. Morgan Healthcare Conference Cocktail Reception on Tuesday, January 12",
    "about": "The firm's yearly reception for biotech, devices, digital health and their investors.",
    "source": "page",
+   "agenda_code": "f2A7a3X",
    "host_page": "https://www.mintz.com/insights-center/events/2027/45th-annual-jp-morgan-healthcare-conference",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#mintz-cocktail-reception"
   },
@@ -2755,6 +2996,7 @@
    "quote": "The health advantage: investing in healthier economies Tuesday January 12th 2027",
    "about": "What better health is worth to an economy.",
    "source": "page",
+   "agenda_code": "adfDN0p",
    "host_page": "https://events.economistenterprise.com/jpm-health/home/the-health-advantage-investing-in-healthier-economies/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-health-advantage-investing-in-healthier-economies"
   },
@@ -2775,6 +3017,7 @@
    "quote": "The metabolic challenge: rethinking the future of chronic disease Tuesday January 12th 2027",
    "about": "Diabetes, obesity and heart disease treated earlier and together.",
    "source": "page",
+   "agenda_code": "exfKUHp",
    "host_page": "https://events.economistenterprise.com/jpm-health/home/the-metabolic-challenge-rethinking-the-future-of-chronic-disease/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-metabolic-challenge-rethinking-the-future-of-chronic-dis"
   },
@@ -2795,6 +3038,7 @@
    "quote": "The valuation paradox: scaling healthcare investments January 12th 2027 • San Francisco",
    "about": "How investors put a price on companies that are half technology, half medicine.",
    "source": "page",
+   "agenda_code": "li5PuHJ",
    "host_page": "https://events.economistenterprise.com/custom-events/the-valuation-paradox/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-valuation-paradox-scaling-healthcare-investments"
   },
@@ -2815,6 +3059,7 @@
    "quote": "Women in Life Sciences Networking Reception on Tuesday, January 12",
    "about": "Women who lead and found life science companies, just before the firm's cocktail reception.",
    "source": "page",
+   "agenda_code": "VxlRMzm",
    "host_page": "https://www.mintz.com/insights-center/events/2027/45th-annual-jp-morgan-healthcare-conference",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#women-in-life-sciences-networking-reception"
   },
@@ -2835,6 +3080,7 @@
    "quote": null,
    "about": "Five young companies in AI diagnostics and drug discovery pitch over a French breakfast.",
    "source": "luma",
+   "agenda_code": "bRRAxMX",
    "host_page": "https://luma.com/4we07wix",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#ai-drug-discovery-precision-medicine-french-breakfast-pitch"
   },
@@ -2855,6 +3101,7 @@
    "quote": null,
    "about": "A morning run or walk through the city before the meetings start.",
    "source": "luma",
+   "agenda_code": "Eg6g5wS",
    "host_page": "https://luma.com/mbc-v6v3",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#outrun-the-jpm-chaos-run-walk"
   },
@@ -2875,6 +3122,7 @@
    "quote": null,
    "about": "A day of talks and networking for life science companies and investors.",
    "source": "ticket",
+   "agenda_code": "8E1gPEI",
    "host_page": "https://www.eventbrite.com/e/welcome-to-2027-cabs-investor-forum-tickets-2003241753009",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#cabs-investor-forum-2027"
   },
@@ -2895,6 +3143,7 @@
    "quote": null,
    "about": "When a young biotech should leave shared lab space, and what its own costs.",
    "source": "luma",
+   "agenda_code": "d8n4aam",
    "host_page": "https://luma.com/hmjoxlhg",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#from-incubator-to-independent-lab"
   },
@@ -2915,6 +3164,7 @@
    "quote": "KPMG + Goodwin Procter Life Sciences Symposium Date: Wednesday, January 13, 2027",
    "about": "A day of talks on the life science business.",
    "source": "page",
+   "agenda_code": "1lmUgTi",
    "host_page": "https://kpmg.com/us/en/events/2026/connect-kpmg-during-2027-jp-morgan-healthcare-conference.html",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#8th-annual-life-sciences-symposium"
   },
@@ -2935,6 +3185,7 @@
    "quote": null,
    "about": "Breakfast and a place to work for founders and friends of Entrepreneurs First.",
    "source": "luma",
+   "agenda_code": "mbMCMZD",
    "host_page": "https://luma.com/tvqp78oo",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#ef-friends-jpm-breakfast-basecamp"
   },
@@ -2955,6 +3206,7 @@
    "quote": null,
    "about": "A day at the Stanford Faculty Club on turning longevity research into medicine.",
    "source": "luma",
+   "agenda_code": "a6HYplQ",
    "host_page": "https://luma.com/ohelncoa",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#silicon-valley-applied-longevity-translation-symposium"
   },
@@ -2975,6 +3227,7 @@
    "quote": null,
    "about": "Founders and researchers on where AI and biology are heading.",
    "source": "luma",
+   "agenda_code": "yPcCNgI",
    "host_page": "https://luma.com/t46vw6v2",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#techbio-breakfast-with-kindred-ventures"
   },
@@ -2995,6 +3248,7 @@
    "quote": null,
    "about": "A frank morning for researchers who are starting a company.",
    "source": "luma",
+   "agenda_code": "M8j_eEU",
    "host_page": "https://luma.com/r6ce95mk",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#from-scientist-and-engineer-to-founder"
   },
@@ -3015,6 +3269,7 @@
    "quote": null,
    "about": "Three days on longevity, diagnostics, digital health and drug development.",
    "source": "luma",
+   "agenda_code": "3TOve74",
    "host_page": "https://luma.com/HTSummit27",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#healthtech-summit-2027"
   },
@@ -3031,10 +3286,11 @@
    "street": null,
    "entry": "request",
    "price": "free",
-   "state": null,
+   "state": "full or waitlist",
    "quote": null,
    "about": "Robots, sensors and new data in biology and health, with startups that build them.",
    "source": "luma",
+   "agenda_code": "bGs_ap3",
    "host_page": "https://luma.com/r6spplro",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#physical-ai-meets-bio-health"
   },
@@ -3055,6 +3311,7 @@
    "quote": "San Francisco Marriott Marquis January 13, 2027 | 9:30 AM–11:30 AM PT",
    "about": "Startups that use AI in biology pitch to investors.",
    "source": "page",
+   "agenda_code": "31OY3PU",
    "host_page": "https://www.genscript.com/genscript-nvidia-pitchfest-program.html",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#life-sciences-startup-pitchfest"
   },
@@ -3075,6 +3332,7 @@
    "quote": null,
    "about": "A brunch for founders and investors in health tech. The host still has to confirm the day and place.",
    "source": "luma",
+   "agenda_code": "2n2RheB",
    "host_page": "https://luma.com/the-baik",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#founders-guild-x-norton-rose-fulbright-brunch"
   },
@@ -3095,6 +3353,7 @@
    "quote": null,
    "about": "Young biotechs from Cambridge and London present to American investors.",
    "source": "ticket",
+   "agenda_code": "iGbl4f_",
    "host_page": "https://www.eventbrite.co.uk/e/cambridge-x-london-life-sciences-showcase-tickets-1997560852282",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#cambridge-x-london-life-sciences-showcase"
   },
@@ -3115,6 +3374,7 @@
    "quote": "Date Wednesday, January 13, 2027 Time 12 pm – 5 pm PT; Reception to Follow Location Metropolitan Club, 640 Sutter St, San Francisco, CA 94102",
    "about": "Funding agencies and investors say what they want to fund, then a reception.",
    "source": "page",
+   "agenda_code": "CVQZo8_",
    "host_page": "https://grantengine.com/events/grant-engine-jpm-2027/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#grant-engine-jpm-2027"
   },
@@ -3135,6 +3395,7 @@
    "quote": null,
    "about": "Health startups pitch to investor judges. More people signed up than fit: first come, first served.",
    "source": "luma",
+   "agenda_code": "uiiB2pr",
    "host_page": "https://luma.com/angellaunchjan13",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#silicon-valley-healthtech-forum"
   },
@@ -3155,6 +3416,7 @@
    "quote": null,
    "about": "How trial data can become public policy that improves care.",
    "source": "luma",
+   "agenda_code": "qVnrm-h",
    "host_page": "https://luma.com/5d9wyvwh",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#from-clinical-research-to-public-policy"
   },
@@ -3175,6 +3437,7 @@
    "quote": null,
    "about": "Drugmakers, regulators and investors on using AI to run clinical trials faster.",
    "source": "luma",
+   "agenda_code": "_SiAv4K",
    "host_page": "https://luma.com/8uvz5spd",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#ai-native-clinical-development-summit"
   },
@@ -3195,6 +3458,7 @@
    "quote": null,
    "about": "Companies that produce biological data for pharma and AI labs explain their platforms.",
    "source": "luma",
+   "agenda_code": "vL4UD6I",
    "host_page": "https://luma.com/6izmo2nt",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#data-factories-today-and-tomorrow"
   },
@@ -3215,6 +3479,7 @@
    "quote": null,
    "about": "Pizza with founders, scientists and investors of early biotech companies.",
    "source": "luma",
+   "agenda_code": "ab-CbWv",
    "host_page": "https://luma.com/lvmy2bt0",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#proof-of-concept-pizza-with-lexi-ventures"
   },
@@ -3235,6 +3500,7 @@
    "quote": null,
    "about": "Which AI for clinical trials delivers, tested on data from real trials.",
    "source": "luma",
+   "agenda_code": "NxyPXSV",
    "host_page": "https://luma.com/7i5o9jgw",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-clinical-ai-data-forum"
   },
@@ -3255,6 +3521,7 @@
    "quote": null,
    "about": "A fireside chat with a co-founder of Kerna Labs on AI in biology.",
    "source": "luma",
+   "agenda_code": "zXTWowx",
    "host_page": "https://luma.com/xg484rl4",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#ai-x-bio-reception-jpm"
   },
@@ -3275,6 +3542,7 @@
    "quote": null,
    "about": "An evening for leaders of early biotech companies and investors.",
    "source": "luma",
+   "agenda_code": "LYK-LYv",
    "host_page": "https://luma.com/cddvault-ruxv",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#cdd-vault-happy-hour"
   },
@@ -3289,12 +3557,13 @@
    "end": "20:00",
    "venue": null,
    "street": null,
-   "entry": "request",
+   "entry": "open",
    "price": "free",
    "state": null,
    "quote": null,
    "about": "European companies that rethink diagnosis and care.",
    "source": "luma",
+   "agenda_code": "yfWDVmK",
    "host_page": "https://luma.com/6xu3akt0",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#europes-next-wave-of-healthcare-innovation"
   },
@@ -3315,6 +3584,7 @@
    "quote": null,
    "about": "Founders and investors in life sciences and digital health, at the Union Square Hilton.",
    "source": "luma",
+   "agenda_code": "xLxBcf2",
    "host_page": "https://luma.com/EFLxJPM2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#founders-funders-mixer"
   },
@@ -3335,6 +3605,7 @@
    "quote": null,
    "about": "What proof turns an AI's suggestion into a drug candidate, with Enveda and Basecamp Research.",
    "source": "luma",
+   "agenda_code": "LzBo029",
    "host_page": "https://luma.com/vilshf6v",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#from-ai-discovery-to-drug-candidate"
   },
@@ -3355,6 +3626,7 @@
    "quote": null,
    "about": "Italian and American life science companies meet.",
    "source": "luma",
+   "agenda_code": "CBHBkTX",
    "host_page": "https://luma.com/t5ya294c",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#italy-on-the-move"
   },
@@ -3375,6 +3647,7 @@
    "quote": null,
    "about": "A private dinner where only the founders on stage are raising money.",
    "source": "luma",
+   "agenda_code": "aDqoXbK",
    "host_page": "https://luma.com/seed2t-st0g",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#seed2table-pitch-dinner"
   },
@@ -3395,6 +3668,7 @@
    "quote": null,
    "about": "The year's studies of AI in the clinic, and what they mean. With a magic show.",
    "source": "luma",
+   "agenda_code": "vuB49kg",
    "host_page": "https://luma.com/68whrbaf",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#state-of-clinical-ai-2027-launch"
   },
@@ -3415,6 +3689,7 @@
    "quote": null,
    "about": "A startup celebrates its funding round with people in health tech.",
    "source": "luma",
+   "agenda_code": "i8HmtzJ",
    "host_page": "https://luma.com/yqji5kmv",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#agent-resolutions-a-healthtech-happy-hour"
   },
@@ -3435,6 +3710,7 @@
    "quote": null,
    "about": "Founders and investors on the rooftop of First Citizens Innovation Banking.",
    "source": "luma",
+   "agenda_code": "jvU-e9y",
    "host_page": "https://luma.com/entre-wzez",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#founder-vc-mixer"
   },
@@ -3455,6 +3731,7 @@
    "quote": null,
    "about": "Pizza and a panel on open AI models and open data in healthcare.",
    "source": "luma",
+   "agenda_code": "6TLeDnT",
    "host_page": "https://luma.com/18oa5y8w",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#health-tech-x-open-source-ai"
   },
@@ -3475,6 +3752,7 @@
    "quote": "Korea Night @ JPM 2027 Date: Wednesday, January 13, 2027 Time: 6:00 p.m. – 10:00 p.m.",
    "about": "The yearly evening of the Korean life science community.",
    "source": "page",
+   "agenda_code": "IG9GEzy",
    "host_page": "https://www.sidley.com/en/insights/resources/2027-jpmorgan-healthcare-conference-sidley-events",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#korea-night-jpm-2027"
   },
@@ -3495,6 +3773,7 @@
    "quote": "January 13 | 6:00 PM - 9:00 PM MoFo in the Mix | JPM 2027",
    "about": "A reception for founders and investors in biotech.",
    "source": "page",
+   "agenda_code": "_vVGO0M",
    "host_page": "https://www.mofo.com/resources/events/270111-mofo-jpm-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#mofo-in-the-mix"
   },
@@ -3515,6 +3794,7 @@
    "quote": null,
    "about": "Executives, investors and policymakers from Thailand and Southeast Asia.",
    "source": "luma",
+   "agenda_code": "CEkNjJg",
    "host_page": "https://luma.com/vv2tz9i7",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#southeast-asia-health-innovation-night"
   },
@@ -3535,6 +3815,7 @@
    "quote": null,
    "about": "What a pharma company would look like if it were designed today, with AI at its core.",
    "source": "luma",
+   "agenda_code": "rU1X1Kf",
    "host_page": "https://luma.com/nvidia-visium-jpm-healthcare",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-ai-native-pharma"
   },
@@ -3555,6 +3836,7 @@
    "quote": null,
    "about": "Pizza, posters and short pitches with young biotech founders, at the Exploratorium.",
    "source": "luma",
+   "agenda_code": "eUkmLyZ",
    "host_page": "https://luma.com/7w6fgh9g",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#nucleate-jpm27-reception"
   },
@@ -3575,6 +3857,7 @@
    "quote": null,
    "about": "An evening party for 300 people who build, fund and lead healthcare.",
    "source": "luma",
+   "agenda_code": "rGJ8FIf",
    "host_page": "https://luma.com/s5xgtle7",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-gala-by-grand-rounds-health-command"
   },
@@ -3595,6 +3878,7 @@
    "quote": null,
    "about": "A late mixer for investors and founders in healthcare and deep tech.",
    "source": "luma",
+   "agenda_code": "DhjagaS",
    "host_page": "https://luma.com/mwnu1axc",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#vc-mixer-jpm-2027"
   },
@@ -3615,6 +3899,7 @@
    "quote": "January 13, 2027 · Free to attend Marines’ Memorial Hotel · San Francisco",
    "about": "American funding agencies explain which grants they give and how to apply.",
    "source": "page",
+   "agenda_code": "WgDLBvl",
    "host_page": "https://freemindgroup.com/22nd-annual-non-dilutive-funding-summit/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#22nd-annual-non-dilutive-funding-summit"
   },
@@ -3635,6 +3920,7 @@
    "quote": "2027 GenScript Biotech Global Forum Location: San Francisco Marriott Marquis Date: January 13, 2027",
    "about": "Cell and gene therapy and AI in drug discovery, by a maker of genes for research.",
    "source": "page",
+   "agenda_code": "uNTXI1X",
    "host_page": "https://www.genscript.com/2027-genscript-biotech-global-forum.html",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#genscript-biotech-global-forum-2027"
   },
@@ -3655,6 +3941,7 @@
    "quote": null,
    "about": "A free run along the bay at sunrise.",
    "source": "luma",
+   "agenda_code": "SKylB-S",
    "host_page": "https://luma.com/1y31rgfq",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-sunrise-run"
   },
@@ -3675,6 +3962,7 @@
    "quote": "BOOST WORKSHOP: Advancing Innovation in Military Medicine Hilton Union Square, San Francisco January 14, 2027 8:00 AM–1:00 PM PST",
    "about": "A workshop on bringing new medical technology to the armed forces.",
    "source": "page",
+   "agenda_code": "Z2FZJk9",
    "host_page": "https://qnovals.com/jpm-partnering-forum/",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#advancing-innovation-in-military-medicine"
   },
@@ -3695,6 +3983,7 @@
    "quote": null,
    "about": "A day on longevity and wellness, with a party afterwards.",
    "source": "luma",
+   "agenda_code": "ZjBenE4",
    "host_page": "https://luma.com/ageless3",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#ageless-summit-2027"
   },
@@ -3715,6 +4004,7 @@
    "quote": "January 14 | 9:00 AM - 3:00 PM Primer Ventures 2027 Annual Meeting",
    "about": "The investor's companies present, with talks on biology and AI.",
    "source": "page",
+   "agenda_code": "VN7GS1b",
    "host_page": "https://www.mofo.com/resources/events/270111-mofo-jpm-2027",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#primer-ventures-2027-annual-meeting"
   },
@@ -3735,6 +4025,7 @@
    "quote": null,
    "about": "From wearables to molecular data: how measurements become useful for health.",
    "source": "luma",
+   "agenda_code": "yvvVTDl",
    "host_page": "https://luma.com/ftxn3wjw",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-journey-of-health-data"
   },
@@ -3755,6 +4046,7 @@
    "quote": null,
    "about": "Why breakthroughs in women's health take so long to reach women.",
    "source": "luma",
+   "agenda_code": "XgIaZb4",
    "host_page": "https://luma.com/hnllb3i9",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-womens-health-inflection-point"
   },
@@ -3775,6 +4067,7 @@
    "quote": null,
    "about": "How AI is changing care and research, with healthcare leaders, researchers and founders.",
    "source": "luma",
+   "agenda_code": "vnSOjjN",
    "host_page": "https://luma.com/fig-9mu5",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-heartbeat-of-healthcare-in-the-ai-age"
   },
@@ -3795,6 +4088,7 @@
    "quote": null,
    "about": "Working together and climbing, to close the week.",
    "source": "luma",
+   "agenda_code": "fL6MdfX",
    "host_page": "https://luma.com/mmc1piwa",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-wrap-up-healthtech-climb-co-work"
   },
@@ -3815,6 +4109,7 @@
    "quote": null,
    "about": "A hands-on workshop on AI and genomics, then a happy hour.",
    "source": "luma",
+   "agenda_code": "HjG00Qy",
    "host_page": "https://luma.com/HealthOmicsInnovation",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#health-omics-innovation-lab-mixer"
   },
@@ -3835,6 +4130,7 @@
    "quote": null,
    "about": "Practical talks for young companies on raising money, hiring and press.",
    "source": "luma",
+   "agenda_code": "rdD1nXR",
    "host_page": "https://luma.com/growthplaybook",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#the-seed-to-series-a-growth-playbook"
   },
@@ -3855,6 +4151,7 @@
    "quote": null,
    "about": "An informal happy hour for founders, scientists and investors.",
    "source": "luma",
+   "agenda_code": "BSw4EOa",
    "host_page": "https://luma.com/ru9xw76u",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#builders-backers-biotech"
   },
@@ -3875,6 +4172,7 @@
    "quote": null,
    "about": "Five startups, three proof points each. The room votes, then two investors say what they would do.",
    "source": "luma",
+   "agenda_code": "7EiS1ym",
    "host_page": "https://luma.com/yvjrjzjv",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#fund-or-fold-how-vcs-decide"
   },
@@ -3895,8 +4193,30 @@
    "quote": null,
    "about": "An evening on which biological data AI companies should buy.",
    "source": "luma",
+   "agenda_code": "GMPtRCy",
    "host_page": "https://luma.com/65hgz5tg",
    "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#signal-or-noise-which-life-science-data-is-worth-paying-for"
+  },
+  {
+   "slug": "theophany-jpm-afterlight",
+   "name": "Theophany: JPM Afterlight",
+   "host": "Haus",
+   "kind": "other",
+   "date": "2027-01-14",
+   "end_date": null,
+   "start": "20:00",
+   "end": "02:00",
+   "venue": null,
+   "street": null,
+   "entry": "ticket",
+   "price": "from $35",
+   "state": null,
+   "quote": null,
+   "about": "A closing party with six hours of dance music and art.",
+   "source": "luma",
+   "agenda_code": "fxjZrgo",
+   "host_page": "https://luma.com/theophany",
+   "page": "https://newscience.ac/jpm-healthcare-conference-2027/events#theophany-jpm-afterlight"
   }
  ]
 }

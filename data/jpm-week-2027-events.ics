@@ -6,29 +6,28 @@ METHOD:PUBLISH
 X-WR-CALNAME:J.P. Morgan week 2027 (NewScience)
 BEGIN:VEVENT
 UID:jpm-week-2027-re-agent-ii-the-virtual-biotech@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 SUMMARY:re:AGENT II: The Virtual Biotech (GXL)
-DESCRIPTION:Saturday\, January 9 to Sunday\, January 10\, 8:30 AM to 3:00 P
- M PT.\nAsk for a place\, the host decides\nSign up or ask on the page of G
- XL. Details: https://newscience.ac/jpm-healthcare-conference-2027/events#r
- e-agent-ii-the-virtual-biotech
+DESCRIPTION:Saturday\, January 9 to Sunday\, January 10. Check daily hours 
+ with the host.\nFull\, or a waiting list\nFree\nAdding this event does not
+  reserve a place. Details: https://newscience.ac/jpm-healthcare-conference
+ -2027/events#re-agent-ii-the-virtual-biotech
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#re-agent-ii
  -the-virtual-biotech
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-longevity-biotech-pitch-day@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270109T230000Z
 DTEND:20270110T030000Z
 SUMMARY:Longevity Biotech Pitch Day (Longevity Investor Network and Lifespa
  n Research Institute)
-DESCRIPTION:Saturday\, January 9\, 3:00 PM to 7:00 PM PT.\nTicket needed\nS
- ign up or ask on the page of Longevity Investor Network and Lifespan Resea
- rch Institute. Details: https://newscience.ac/jpm-healthcare-conference-20
- 27/events#longevity-biotech-pitch-day
+DESCRIPTION:Saturday\, January 9\, 3:00 PM to 7:00 PM PT.\nTicket needed\n$
+ 50\nAdding this event does not reserve a place. Details: https://newscienc
+ e.ac/jpm-healthcare-conference-2027/events#longevity-biotech-pitch-day
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#longevity-b
  iotech-pitch-day
 TRANSP:TRANSPARENT
@@ -36,155 +35,173 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-3rd-annual-obesity-cardiometabolic-innovation-forum@newsc
  ience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:3rd Annual Obesity & Cardiometabolic Innovation Forum (Sachs Associ
  ates)
 DESCRIPTION:Saturday\, January 9. The host gives no time.\nMarines' Memoria
- l Club\, 609 Sutter St\nSign up or ask on the page of Sachs Associates. De
- tails: https://newscience.ac/jpm-healthcare-conference-2027/events#3rd-ann
- ual-obesity-cardiometabolic-innovation-forum
+ l Club\, 609 Sutter St\nAdding this event does not reserve a place. Detail
+ s: https://newscience.ac/jpm-healthcare-conference-2027/events#3rd-annual-
+ obesity-cardiometabolic-innovation-forum
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#3rd-annual-
  obesity-cardiometabolic-innovation-forum
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-san-francisco-ceo-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 SUMMARY:San Francisco CEO 2027 (Longwood Healthcare Leaders)
-DESCRIPTION:Saturday\, January 9 to Sunday\, January 10. The host gives no 
- time.\nFour Seasons Hotel San Francisco\, 757 Market Street\nSign up or as
- k on the page of Longwood Healthcare Leaders. Details: https://newscience.
- ac/jpm-healthcare-conference-2027/events#san-francisco-ceo-2027
+DESCRIPTION:Saturday\, January 9 to Sunday\, January 10. Check daily hours 
+ with the host.\nFour Seasons Hotel San Francisco\, 757 Market Street\nAddi
+ ng this event does not reserve a place. Details: https://newscience.ac/jpm
+ -healthcare-conference-2027/events#san-francisco-ceo-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#san-francis
  co-ceo-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-bfc-global-healthcare-bd-investment-conference@newscience
+ .ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270110T160000Z
+DTEND:20270111T020000Z
+SUMMARY:10th BFC Global Healthcare BD & Investment Conference (BFC\, with C
+ ooley as a sponsor)
+DESCRIPTION:Sunday\, January 10\, 8:00 AM to 6:00 PM PT.\nThe St. Regis San
+  Francisco\, 125 Third Street\nAdding this event does not reserve a place.
+  Details: https://newscience.ac/jpm-healthcare-conference-2027/events#bfc-
+ global-healthcare-bd-investment-conference
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#bfc-global-
+ healthcare-bd-investment-conference
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-bioseedin-winter-innovation-partnering-summit@newscience.
  ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270110T163000Z
 DTEND:20270111T013000Z
 SUMMARY:BIOSeedin Winter Innovation Partnering Summit (bioSeedin)
 DESCRIPTION:Sunday\, January 10\, 8:30 AM to 5:30 PM PT.\nSan Francisco Mar
- riott Union Square\, 480 Sutter Street\nTicket needed\nSign up or ask on t
- he page of bioSeedin. Details: https://newscience.ac/jpm-healthcare-confer
- ence-2027/events#bioseedin-winter-innovation-partnering-summit
+ riott Union Square\, 480 Sutter Street\nTicket needed\nFrom $214.19\nAddin
+ g this event does not reserve a place. Details: https://newscience.ac/jpm-
+ healthcare-conference-2027/events#bioseedin-winter-innovation-partnering-s
+ ummit
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#bioseedin-w
  inter-innovation-partnering-summit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-8th-access-asia-bd-forum@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270110T170000Z
 DTEND:20270111T033000Z
 SUMMARY:8th ACCESS ASIA BD Forum (YAFO Capital)
-DESCRIPTION:Sunday\, January 10\, 9:00 AM to 7:30 PM PT.\nTicket needed\nSi
- gn up or ask on the page of YAFO Capital. Details: https://newscience.ac/j
- pm-healthcare-conference-2027/events#8th-access-asia-bd-forum
+DESCRIPTION:Sunday\, January 10\, 9:00 AM to 7:30 PM PT.\nTicket needed\nFr
+ om $215.26\nAdding this event does not reserve a place. Details: https://n
+ ewscience.ac/jpm-healthcare-conference-2027/events#8th-access-asia-bd-foru
+ m
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#8th-access-
  asia-bd-forum
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-house-party-health@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270110T170000Z
 DTEND:20270111T000000Z
 SUMMARY:House Party Health (Outcomes Rocket and Verizon)
 DESCRIPTION:Sunday\, January 10\, 9:00 AM to 4:00 PM PT.\nVerizon Innovatio
- n Lab\, 360 Spear St\, 3rd floor\nTicket needed\nSign up or ask on the pag
- e of Outcomes Rocket and Verizon. Details: https://newscience.ac/jpm-healt
- hcare-conference-2027/events#house-party-health
+ n Lab\, 360 Spear St\, 3rd floor\nTicket needed\n$450\nAdding this event d
+ oes not reserve a place. Details: https://newscience.ac/jpm-healthcare-con
+ ference-2027/events#house-party-health
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#house-party
  -health
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-annual-healthcare-investor-brunch-jpm-week@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270110T190000Z
 DTEND:20270110T213000Z
 SUMMARY:Annual Healthcare Investor Brunch @ JPM Week (CONNECTpreneur and Op
  us8)
 DESCRIPTION:Sunday\, January 10\, 11:00 AM to 1:30 PM PT.\nFogo de Chão Br
- azilian Steakhouse\, 201 3rd St\, Suite 100\nTicket needed\nSign up or ask
-  on the page of CONNECTpreneur and Opus8. Details: https://newscience.ac/j
- pm-healthcare-conference-2027/events#annual-healthcare-investor-brunch-jpm
- -week
+ azilian Steakhouse\, 201 3rd St\, Suite 100\nTicket needed\nFrom $53.63\nA
+ dding this event does not reserve a place. Details: https://newscience.ac/
+ jpm-healthcare-conference-2027/events#annual-healthcare-investor-brunch-jp
+ m-week
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#annual-heal
  thcare-investor-brunch-jpm-week
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-2027-kick-off-brunch@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270110T190000Z
 DTEND:20270110T220000Z
 SUMMARY:JPM 2027 Kick-Off Brunch (Reciprocal Space)
 DESCRIPTION:Sunday\, January 10\, 11:00 AM to 2:00 PM PT.\nHotel Zetta\, 55
-  5th Street\nSign up with the host\nSign up or ask on the page of Reciproc
- al Space. Details: https://newscience.ac/jpm-healthcare-conference-2027/ev
- ents#jpm-2027-kick-off-brunch
+  5th Street\nFull\, or a waiting list\nFree\nAdding this event does not re
+ serve a place. Details: https://newscience.ac/jpm-healthcare-conference-20
+ 27/events#jpm-2027-kick-off-brunch
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-ki
  ck-off-brunch
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-marin-headlands-hike-waterfront-reception@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270110T190000Z
 DTEND:20270111T000000Z
 SUMMARY:Marin Headlands Hike & Waterfront Reception (Sidley)
-DESCRIPTION:Sunday\, January 10\, 11:00 AM to 4:00 PM PT.\nSign up or ask o
- n the page of Sidley. Details: https://newscience.ac/jpm-healthcare-confer
- ence-2027/events#marin-headlands-hike-waterfront-reception
+DESCRIPTION:Sunday\, January 10\, 11:00 AM to 4:00 PM PT.\nAdding this even
+ t does not reserve a place. Details: https://newscience.ac/jpm-healthcare-
+ conference-2027/events#marin-headlands-hike-waterfront-reception
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#marin-headl
  ands-hike-waterfront-reception
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cross-border-bioventures-summit@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270110T200000Z
 DTEND:20270111T033000Z
 SUMMARY:Cross-Border BioVentures Summit (ProBio)
 DESCRIPTION:Sunday\, January 10\, 12:00 PM to 7:30 PM PT.\nMerchants Exchan
- ge Club\, The Great Hall\, 75 Leidesdorff Street\nTicket needed\nSign up o
- r ask on the page of ProBio. Details: https://newscience.ac/jpm-healthcare
- -conference-2027/events#cross-border-bioventures-summit
+ ge Club\, The Great Hall\, 75 Leidesdorff Street\nTicket needed\nFrom $25\
+ nAdding this event does not reserve a place. Details: https://newscience.a
+ c/jpm-healthcare-conference-2027/events#cross-border-bioventures-summit
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#cross-borde
  r-bioventures-summit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-insead-alumni-at-the-j-p-morgan-week@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270110T210000Z
 DTEND:20270111T010000Z
 SUMMARY:INSEAD Alumni at the J.P. Morgan Week (INSEAD San Francisco Hub)
 DESCRIPTION:Sunday\, January 10\, 1:00 PM to 5:00 PM PT.\nINSEAD San Franci
- sco Hub for Business Innovation\, 224 Townsend Street\nSign up with the ho
- st\nSign up or ask on the page of INSEAD San Francisco Hub. Details: https
- ://newscience.ac/jpm-healthcare-conference-2027/events#insead-alumni-at-th
- e-j-p-morgan-week
+ sco Hub for Business Innovation\, 224 Townsend Street\nFull\, or a waiting
+  list\nFree\nAdding this event does not reserve a place. Details: https://
+ newscience.ac/jpm-healthcare-conference-2027/events#insead-alumni-at-the-j
+ -p-morgan-week
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#insead-alum
  ni-at-the-j-p-morgan-week
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-persian-bioconnect-at-jpm@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270110T210000Z
 DTEND:20270111T010000Z
 SUMMARY:Persian Bioconnect at JPM (Persian Bioconnect)
 DESCRIPTION:Sunday\, January 10\, 1:00 PM to 5:00 PM PT.\nAsk for a place\,
-  the host decides\nSign up or ask on the page of Persian Bioconnect. Detai
+  the host decides\nFree\nAdding this event does not reserve a place. Detai
  ls: https://newscience.ac/jpm-healthcare-conference-2027/events#persian-bi
  oconnect-at-jpm
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#persian-bio
@@ -193,28 +210,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-biotools-innovator-and-3dheals-afternoon@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270110T230000Z
 DTEND:20270111T040000Z
 SUMMARY:BioTools Innovator and 3DHEALS afternoon (BioTools Innovator and 3D
  HEALS)
 DESCRIPTION:Sunday\, January 10\, 3:00 PM to 8:00 PM PT.\nK&L Gates\, 4 Emb
- arcadero Center\nAsk for a place\, the host decides\nSign up or ask on the
-  page of BioTools Innovator and 3DHEALS. Details: https://newscience.ac/jp
- m-healthcare-conference-2027/events#biotools-innovator-and-3dheals-afterno
- on
+ arcadero Center\nAsk for a place\, the host decides\nAdding this event doe
+ s not reserve a place. Details: https://newscience.ac/jpm-healthcare-confe
+ rence-2027/events#biotools-innovator-and-3dheals-afternoon
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotools-in
  novator-and-3dheals-afternoon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-biomixer-jpm-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T000000Z
 DTEND:20270111T030000Z
 SUMMARY:Biomixer @ JPM 2027 (Biomixer)
-DESCRIPTION:Sunday\, January 10\, 4:00 PM to 7:00 PM PT.\nAsk for a place\,
-  the host decides\nSign up or ask on the page of Biomixer. Details: https:
+DESCRIPTION:Sunday\, January 10\, 4:00 PM to 7:00 PM PT.\nFull\, or a waiti
+ ng list\nFree\nAdding this event does not reserve a place. Details: https:
  //newscience.ac/jpm-healthcare-conference-2027/events#biomixer-jpm-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biomixer-jp
  m-2027
@@ -222,182 +238,181 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-7th-annual-rooftop-cocktail-party@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T010000Z
 DTEND:20270111T040000Z
 SUMMARY:7th Annual Rooftop Cocktail Party (Healthcare Leaders)
 DESCRIPTION:Sunday\, January 10\, 5:00 PM to 8:00 PM PT.\nKAIYŌ Rooftop\, 
- 701 3rd St\, 12th floor\nAsk for a place\, the host decides\nSign up or as
- k on the page of Healthcare Leaders. Details: https://newscience.ac/jpm-he
- althcare-conference-2027/events#7th-annual-rooftop-cocktail-party
+ 701 3rd St\, 12th floor\nAsk for a place\, the host decides\nAdding this e
+ vent does not reserve a place. Details: https://newscience.ac/jpm-healthca
+ re-conference-2027/events#7th-annual-rooftop-cocktail-party
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#7th-annual-
  rooftop-cocktail-party
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-annual-wine-reception@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T010000Z
 DTEND:20270111T040000Z
 SUMMARY:Annual Wine Reception (RSM\, Troutman Pepper Locke\, Marsh and Axen
  a Health)
 DESCRIPTION:Sunday\, January 10\, 5:00 PM to 8:00 PM PT.\nPress Club\, 20 Y
- erba Buena Lane\nSign up or ask on the page of RSM\, Troutman Pepper Locke
- \, Marsh and Axena Health. Details: https://newscience.ac/jpm-healthcare-c
- onference-2027/events#annual-wine-reception
+ erba Buena Lane\nAdding this event does not reserve a place. Details: http
+ s://newscience.ac/jpm-healthcare-conference-2027/events#annual-wine-recept
+ ion
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#annual-wine
  -reception
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-blpn-soires-at-the-golden-gate-yacht-club@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270114
 SUMMARY:BLPN soirées at the Golden Gate Yacht Club (BLPN)
-DESCRIPTION:Sunday\, January 10 to Wednesday\, January 13\, 5:00 PM to 9:00
-  PM PT.\nGolden Gate Yacht Club\, 1 Yacht Rd\nTicket needed\nSign up or as
- k on the page of BLPN. Details: https://newscience.ac/jpm-healthcare-confe
- rence-2027/events#blpn-soires-at-the-golden-gate-yacht-club
+DESCRIPTION:Sunday\, January 10 to Wednesday\, January 13. Check daily hour
+ s with the host.\nGolden Gate Yacht Club\, 1 Yacht Rd\nTicket needed\n$500
+ \nAdding this event does not reserve a place. Details: https://newscience.
+ ac/jpm-healthcare-conference-2027/events#blpn-soires-at-the-golden-gate-ya
+ cht-club
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#blpn-soires
  -at-the-golden-gate-yacht-club
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-rapid-acting-mental-health-treatments@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T020000Z
 DTEND:20270111T050000Z
 SUMMARY:Rapid-Acting Mental Health Treatments (The Frontier Psychiatrists)
 DESCRIPTION:Sunday\, January 10\, 6:00 PM to 9:00 PM PT.\nGolden Gate Yacht
-  Club\, 1 Yacht Road\nTicket needed\nSign up or ask on the page of The Fro
- ntier Psychiatrists. Details: https://newscience.ac/jpm-healthcare-confere
- nce-2027/events#rapid-acting-mental-health-treatments
+  Club\, 1 Yacht Road\nTicket needed\nFrom $28.52\nAdding this event does n
+ ot reserve a place. Details: https://newscience.ac/jpm-healthcare-conferen
+ ce-2027/events#rapid-acting-mental-health-treatments
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#rapid-actin
  g-mental-health-treatments
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-10th-annual-neuroscience-innovation-forum@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:10th Annual Neuroscience Innovation Forum (Sachs Associates)
 DESCRIPTION:Sunday\, January 10. The host gives no time.\nMarines' Memorial
-  Club\, 609 Sutter St\nSign up or ask on the page of Sachs Associates. Det
- ails: https://newscience.ac/jpm-healthcare-conference-2027/events#10th-ann
- ual-neuroscience-innovation-forum
+  Club\, 609 Sutter St\nAdding this event does not reserve a place. Details
+ : https://newscience.ac/jpm-healthcare-conference-2027/events#10th-annual-
+ neuroscience-innovation-forum
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#10th-annual
  -neuroscience-innovation-forum
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-dermatology-summit-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Dermatology Summit 2027 (Advancing Innovation in Dermatology)
 DESCRIPTION:Sunday\, January 10. The host gives no time.\nHyatt Regency Emb
- arcadero\nTicket needed\nSign up or ask on the page of Advancing Innovatio
- n in Dermatology. Details: https://newscience.ac/jpm-healthcare-conference
- -2027/events#dermatology-summit-2027
+ arcadero\nTicket needed\n$995\nAdding this event does not reserve a place.
+  Details: https://newscience.ac/jpm-healthcare-conference-2027/events#derm
+ atology-summit-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#dermatology
  -summit-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-networking-drinks-san-francisco@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Networking Drinks San Francisco (European Healthcare Investor Assoc
  iation)
-DESCRIPTION:Sunday\, January 10. The host gives no time.\nSign up or ask on
-  the page of European Healthcare Investor Association. Details: https://ne
- wscience.ac/jpm-healthcare-conference-2027/events#networking-drinks-san-fr
- ancisco
+DESCRIPTION:Sunday\, January 10. The host gives no time.\nAdding this event
+  does not reserve a place. Details: https://newscience.ac/jpm-healthcare-c
+ onference-2027/events#networking-drinks-san-francisco
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#networking-
  drinks-san-francisco
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-bridge@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:The Bridge (Winston Taylor and Canaan Partners)
 DESCRIPTION:Sunday\, January 10. The host gives no time.\nAsk for a place\,
-  the host decides\nSign up or ask on the page of Winston Taylor and Canaan
-  Partners. Details: https://newscience.ac/jpm-healthcare-conference-2027/e
- vents#the-bridge
+  the host decides\nAdding this event does not reserve a place. Details: ht
+ tps://newscience.ac/jpm-healthcare-conference-2027/events#the-bridge
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-bridge
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-namast-ai@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T140000Z
 DTEND:20270111T160000Z
 SUMMARY:Namast-AI (Owkin and AWS)
 DESCRIPTION:Monday\, January 11\, 6:00 AM to 8:00 AM PT.\nAsk for a place\,
-  the host decides\nSign up or ask on the page of Owkin and AWS. Details: h
- ttps://newscience.ac/jpm-healthcare-conference-2027/events#namast-ai
+  the host decides\nFree\nAdding this event does not reserve a place. Detai
+ ls: https://newscience.ac/jpm-healthcare-conference-2027/events#namast-ai
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#namast-ai
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-sweat-equity-5k-fun-run@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T143000Z
 DTEND:20270111T163000Z
 SUMMARY:Sweat Equity 5K fun run (CG Life\, MC Services\, Gilmartin Group an
  d Ticket to Biotech)
 DESCRIPTION:Monday\, January 11\, 6:30 AM PT. The end is our estimate.\nSig
- n up with the host\nSign up or ask on the page of CG Life\, MC Services\, 
- Gilmartin Group and Ticket to Biotech. Details: https://newscience.ac/jpm-
- healthcare-conference-2027/events#sweat-equity-5k-fun-run
+ n up with the host\nAdding this event does not reserve a place. Details: h
+ ttps://newscience.ac/jpm-healthcare-conference-2027/events#sweat-equity-5k
+ -fun-run
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#sweat-equit
  y-5k-fun-run
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-drop-in-space-for-the-week@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
 SUMMARY:Drop-in space for the week (Arnold & Porter)
-DESCRIPTION:Monday\, January 11 to Tuesday\, January 12\, 7:00 AM to 7:00 P
- M PT.\nHarlan Records\, 18 Harlan Place\nSign up with the host\nSign up or
-  ask on the page of Arnold & Porter. Details: https://newscience.ac/jpm-he
- althcare-conference-2027/events#drop-in-space-for-the-week
+DESCRIPTION:Monday\, January 11 to Tuesday\, January 12. Check daily hours 
+ with the host.\nHarlan Records\, 18 Harlan Place\nSign up with the host\nA
+ dding this event does not reserve a place. Details: https://newscience.ac/
+ jpm-healthcare-conference-2027/events#drop-in-space-for-the-week
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#drop-in-spa
  ce-for-the-week
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-endpoints-at-jpm27@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
 SUMMARY:Endpoints at #JPM27 (Endpoints News)
-DESCRIPTION:Monday\, January 11 to Tuesday\, January 12\, 7:00 AM to 5:00 P
- M PT.\n780 Mission St\nTicket needed\nSign up or ask on the page of Endpoi
- nts News. Details: https://newscience.ac/jpm-healthcare-conference-2027/ev
- ents#endpoints-at-jpm27
+DESCRIPTION:Monday\, January 11 to Tuesday\, January 12. Check daily hours 
+ with the host.\n780 Mission St\nTicket needed\nFrom $475\nAdding this even
+ t does not reserve a place. Details: https://newscience.ac/jpm-healthcare-
+ conference-2027/events#endpoints-at-jpm27
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#endpoints-a
  t-jpm27
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-hlx-biopharma-leadership-breakfast-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T150000Z
 DTEND:20270111T170000Z
 SUMMARY:Hlx Biopharma Leadership Breakfast 2027 (Hlx Life Sciences)
 DESCRIPTION:Monday\, January 11\, 7:00 AM to 9:00 AM PT.\nThe Ritz-Carlton\
- , The Ritz-Carlton\nAsk for a place\, the host decides\nSign up or ask on 
- the page of Hlx Life Sciences. Details: https://newscience.ac/jpm-healthca
- re-conference-2027/events#hlx-biopharma-leadership-breakfast-2027
+ nAsk for a place\, the host decides\nFree\nAdding this event does not rese
+ rve a place. Details: https://newscience.ac/jpm-healthcare-conference-2027
+ /events#hlx-biopharma-leadership-breakfast-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#hlx-biophar
  ma-leadership-breakfast-2027
 TRANSP:TRANSPARENT
@@ -405,115 +420,116 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-kinetic-systems-breakfast-training-ai-for-life-sciences@n
  ewscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T153000Z
 DTEND:20270111T170000Z
 SUMMARY:Kinetic Systems breakfast: training AI for life sciences (Kinetic S
  ystems)
 DESCRIPTION:Monday\, January 11\, 7:30 AM to 9:00 AM PT.\nAsk for a place\,
-  the host decides\nSign up or ask on the page of Kinetic Systems. Details:
-  https://newscience.ac/jpm-healthcare-conference-2027/events#kinetic-syste
- ms-breakfast-training-ai-for-life-sciences
+  the host decides\nFree\nAdding this event does not reserve a place. Detai
+ ls: https://newscience.ac/jpm-healthcare-conference-2027/events#kinetic-sy
+ stems-breakfast-training-ai-for-life-sciences
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#kinetic-sys
  tems-breakfast-training-ai-for-life-sciences
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-recharge-recaffeinate-coffee-bar@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
 SUMMARY:Recharge & Recaffeinate: Coffee Bar (Sidley)
-DESCRIPTION:Monday\, January 11 to Tuesday\, January 12\, 7:30 AM to 4:00 P
- M PT.\nSign up or ask on the page of Sidley. Details: https://newscience.a
- c/jpm-healthcare-conference-2027/events#recharge-recaffeinate-coffee-bar
+DESCRIPTION:Monday\, January 11 to Tuesday\, January 12. Check daily hours 
+ with the host.\nAdding this event does not reserve a place. Details: https
+ ://newscience.ac/jpm-healthcare-conference-2027/events#recharge-recaffeina
+ te-coffee-bar
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#recharge-re
  caffeinate-coffee-bar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-team-sweden-networking-breakfast@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T153000Z
 DTEND:20270111T180000Z
 SUMMARY:Team Sweden Networking Breakfast (Business Sweden and Team Sweden)
 DESCRIPTION:Monday\, January 11\, 7:30 AM to 10:00 AM PT.\n333 Bush Confere
- nce Center\, 333 Bush Street\nAsk for a place\, the host decides\nSign up 
- or ask on the page of Business Sweden and Team Sweden. Details: https://ne
- wscience.ac/jpm-healthcare-conference-2027/events#team-sweden-networking-b
- reakfast
+ nce Center\, 333 Bush Street\nAsk for a place\, the host decides\nFree\nAd
+ ding this event does not reserve a place. Details: https://newscience.ac/j
+ pm-healthcare-conference-2027/events#team-sweden-networking-breakfast
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#team-sweden
  -networking-breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-exchange-meeting-space@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270114
 SUMMARY:The Exchange: meeting space (PYA)
-DESCRIPTION:Monday\, January 11 to Wednesday\, January 13\, 7:30 AM to 4:00
-  PM PT.\nChotto Matte\, 50 O'Farrell St\nAsk for a place\, the host decide
- s\nSign up or ask on the page of PYA. Details: https://newscience.ac/jpm-h
- ealthcare-conference-2027/events#the-exchange-meeting-space
+DESCRIPTION:Monday\, January 11 to Wednesday\, January 13. Check daily hour
+ s with the host.\nChotto Matte\, 50 O'Farrell St\nAsk for a place\, the ho
+ st decides\nFree\nAdding this event does not reserve a place. Details: htt
+ ps://newscience.ac/jpm-healthcare-conference-2027/events#the-exchange-meet
+ ing-space
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-exchang
  e-meeting-space
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-abd-capital-connect-jpm-healthcare-week@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
 SUMMARY:ABD Capital Connect @ JPM Healthcare Week (American Business Develo
  pment and BLPN)
-DESCRIPTION:Monday\, January 11 to Tuesday\, January 12\, 8:00 AM to 5:00 P
- M PT.\nMarines' Memorial Club & Hotel\, 609 Sutter St\nTicket needed\nSign
-  up or ask on the page of American Business Development and BLPN. Details:
-  https://newscience.ac/jpm-healthcare-conference-2027/events#abd-capital-c
- onnect-jpm-healthcare-week
+DESCRIPTION:Monday\, January 11 to Tuesday\, January 12. Check daily hours 
+ with the host.\nMarines' Memorial Club & Hotel\, 609 Sutter St\nTicket nee
+ ded\nFrom $440\nAdding this event does not reserve a place. Details: https
+ ://newscience.ac/jpm-healthcare-conference-2027/events#abd-capital-connect
+ -jpm-healthcare-week
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#abd-capital
  -connect-jpm-healthcare-week
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-coffee-conversations-with-age1@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T160000Z
 DTEND:20270111T180000Z
 SUMMARY:Coffee & Conversations with age1 (age1)
 DESCRIPTION:Monday\, January 11\, 8:00 AM to 10:00 AM PT.\n512 2nd St\nAsk 
- for a place\, the host decides\nSign up or ask on the page of age1. Detail
- s: https://newscience.ac/jpm-healthcare-conference-2027/events#coffee-conv
- ersations-with-age1
+ for a place\, the host decides\nFree\nAdding this event does not reserve a
+  place. Details: https://newscience.ac/jpm-healthcare-conference-2027/even
+ ts#coffee-conversations-with-age1
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#coffee-conv
  ersations-with-age1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-getting-life-sciences-deals-done@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T160000Z
 DTEND:20270111T180000Z
 SUMMARY:Getting Life Sciences Deals Done (DNAnexus and EisnerAmper)
 DESCRIPTION:Monday\, January 11\, 8:00 AM to 10:00 AM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of DNAnexus and EisnerAmper
- . Details: https://newscience.ac/jpm-healthcare-conference-2027/events#get
- ting-life-sciences-deals-done
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#getting-l
+ ife-sciences-deals-done
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#getting-lif
  e-sciences-deals-done
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-incubate-x-dla-piper-policy-breakfast@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T160000Z
 DTEND:20270111T190000Z
 SUMMARY:Incubate x DLA Piper Policy Breakfast (Incubate and DLA Piper)
 DESCRIPTION:Monday\, January 11\, 8:00 AM to 11:00 AM PT.\nThe Masonic\, 11
- 11 California Street\nSign up with the host\nSign up or ask on the page of
-  Incubate and DLA Piper. Details: https://newscience.ac/jpm-healthcare-con
- ference-2027/events#incubate-x-dla-piper-policy-breakfast
+ 11 California Street\nSign up with the host\nFree\nAdding this event does 
+ not reserve a place. Details: https://newscience.ac/jpm-healthcare-confere
+ nce-2027/events#incubate-x-dla-piper-policy-breakfast
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#incubate-x-
  dla-piper-policy-breakfast
 TRANSP:TRANSPARENT
@@ -521,15 +537,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-lux-capital-x-benchling-executive-jpm-breakfast@newscienc
  e.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T160000Z
 DTEND:20270111T190000Z
 SUMMARY:Lux Capital x Benchling Executive JPM Breakfast (Lux Capital and Be
  nchling)
 DESCRIPTION:Monday\, January 11\, 8:00 AM to 11:00 AM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of Lux Capital and Benchlin
- g. Details: https://newscience.ac/jpm-healthcare-conference-2027/events#lu
- x-capital-x-benchling-executive-jpm-breakfast
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#lux-capit
+ al-x-benchling-executive-jpm-breakfast
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#lux-capital
  -x-benchling-executive-jpm-breakfast
 TRANSP:TRANSPARENT
@@ -537,16 +553,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-japan-as-a-strategic-partner-for-global-drug-development@
  newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T163000Z
 DTEND:20270111T193000Z
 SUMMARY:Japan as a Strategic Partner for Global Drug Development (PMDA Wash
  ington Office\, NCCJ and JETRO San Francisco)
-DESCRIPTION:Monday\, January 11\, 8:30 AM to 11:30 AM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of PMDA Washington Office\,
-  NCCJ and JETRO San Francisco. Details: https://newscience.ac/jpm-healthca
- re-conference-2027/events#japan-as-a-strategic-partner-for-global-drug-dev
- elopment
+DESCRIPTION:Monday\, January 11\, 8:30 AM to 11:30 AM PT.\nFull\, or a wait
+ ing list\nFree\nAdding this event does not reserve a place. Details: https
+ ://newscience.ac/jpm-healthcare-conference-2027/events#japan-as-a-strategi
+ c-partner-for-global-drug-development
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#japan-as-a-
  strategic-partner-for-global-drug-development
 TRANSP:TRANSPARENT
@@ -554,84 +569,98 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-coffee-chats-cell-gene-therapy-conversations@newscience.a
  c
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T173000Z
 DTEND:20270111T190000Z
 SUMMARY:Coffee Chats: Cell & Gene Therapy Conversations (Listed on Luma)
 DESCRIPTION:Monday\, January 11\, 9:30 AM to 11:00 AM PT.\nSign up with the
-  host\nSign up or ask on the page of Listed on Luma. Details: https://news
- cience.ac/jpm-healthcare-conference-2027/events#coffee-chats-cell-gene-the
- rapy-conversations
+  host\nFree\nAdding this event does not reserve a place. Details: https://
+ newscience.ac/jpm-healthcare-conference-2027/events#coffee-chats-cell-gene
+ -therapy-conversations
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#coffee-chat
  s-cell-gene-therapy-conversations
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-healthcare-jpm-breakfast-by-alterra-labs@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270111T173000Z
+DTEND:20270111T193000Z
+SUMMARY:Healthcare JPM Breakfast by Alterra Labs (Alterra Labs)
+DESCRIPTION:Monday\, January 11\, 9:30 AM to 11:30 AM PT.\nAsk for a place\
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#healthcar
+ e-jpm-breakfast-by-alterra-labs
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#healthcare-
+ jpm-breakfast-by-alterra-labs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-the-exit-advantage@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T173000Z
 DTEND:20270111T200000Z
 SUMMARY:The Exit Advantage (NDVC and Berkeley Pharma Tech Foundation)
 DESCRIPTION:Monday\, January 11\, 9:30 AM to 12:00 PM PT.\nHanwha AI Center
- \, 300 Grant Ave Ste 500\nAsk for a place\, the host decides\nSign up or a
- sk on the page of NDVC and Berkeley Pharma Tech Foundation. Details: https
- ://newscience.ac/jpm-healthcare-conference-2027/events#the-exit-advantage
+ \, 300 Grant Ave Ste 500\nAsk for a place\, the host decides\nFree\nAdding
+  this event does not reserve a place. Details: https://newscience.ac/jpm-h
+ ealthcare-conference-2027/events#the-exit-advantage
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-exit-ad
  vantage
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-vc-startup-founder-mixer@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T173000Z
 DTEND:20270111T190000Z
 SUMMARY:VC & Startup Founder Mixer (Open Future Forum)
 DESCRIPTION:Monday\, January 11\, 9:30 AM to 11:00 AM PT.\nJOE & THE JUICE\
- , 301 Howard St Street\nAsk for a place\, the host decides\nSign up or ask
-  on the page of Open Future Forum. Details: https://newscience.ac/jpm-heal
- thcare-conference-2027/events#vc-startup-founder-mixer
+ , 301 Howard St Street\nAsk for a place\, the host decides\nFree\nAdding t
+ his event does not reserve a place. Details: https://newscience.ac/jpm-hea
+ lthcare-conference-2027/events#vc-startup-founder-mixer
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#vc-startup-
  founder-mixer
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-younger-festival-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
 SUMMARY:Younger Festival 2027 (NeuroAge Therapeutics)
-DESCRIPTION:Monday\, January 11 to Tuesday\, January 12\, 9:30 AM to 5:00 P
- M PT.\nGateway Pavilion - Pier 2\, 2 Marina Blvd\nTicket needed\nSign up o
- r ask on the page of NeuroAge Therapeutics. Details: https://newscience.ac
- /jpm-healthcare-conference-2027/events#younger-festival-2027
+DESCRIPTION:Monday\, January 11 to Tuesday\, January 12. Check daily hours 
+ with the host.\nGateway Pavilion - Pier 2\, 2 Marina Blvd\nTicket needed\n
+ From $49.99\nAdding this event does not reserve a place. Details: https://
+ newscience.ac/jpm-healthcare-conference-2027/events#younger-festival-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#younger-fes
  tival-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthcare-cybersecurity-lunch@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T194500Z
 DTEND:20270111T220000Z
 SUMMARY:Healthcare Cybersecurity Lunch (Open Future Forum)
 DESCRIPTION:Monday\, January 11\, 11:45 AM to 2:00 PM PT.\nW San Francisco\
- , 181 3rd St\nAsk for a place\, the host decides\nSign up or ask on the pa
- ge of Open Future Forum. Details: https://newscience.ac/jpm-healthcare-con
- ference-2027/events#healthcare-cybersecurity-lunch
+ , 181 3rd St\nAsk for a place\, the host decides\nFree\nAdding this event 
+ does not reserve a place. Details: https://newscience.ac/jpm-healthcare-co
+ nference-2027/events#healthcare-cybersecurity-lunch
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#healthcare-
  cybersecurity-lunch
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-2027-life-sciences-dealmaking-landscape@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T203000Z
 DTEND:20270111T223000Z
 SUMMARY:The 2027 life sciences dealmaking landscape (DLA Piper)
 DESCRIPTION:Monday\, January 11\, 12:30 PM to 2:30 PM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of DLA Piper. Details: http
- s://newscience.ac/jpm-healthcare-conference-2027/events#the-2027-life-scie
- nces-dealmaking-landscape
+ , the host decides\nAdding this event does not reserve a place. Details: h
+ ttps://newscience.ac/jpm-healthcare-conference-2027/events#the-2027-life-s
+ ciences-dealmaking-landscape
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-2027-li
  fe-sciences-dealmaking-landscape
 TRANSP:TRANSPARENT
@@ -639,16 +668,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-eyennovation-china-ophthalmology-innovation-showcase@news
  cience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T210000Z
 DTEND:20270112T010000Z
 SUMMARY:Eyennovation China Ophthalmology Innovation Showcase (eChinaHealth 
  and ZhenSight)
 DESCRIPTION:Monday\, January 11\, 1:00 PM to 5:00 PM PT.\nPricewaterhouseCo
- opers LLP\, 405 Howard St\, Suite 600\nTicket needed\nSign up or ask on th
- e page of eChinaHealth and ZhenSight. Details: https://newscience.ac/jpm-h
- ealthcare-conference-2027/events#eyennovation-china-ophthalmology-innovati
- on-showcase
+ opers LLP\, 405 Howard St\, Suite 600\nTicket needed\nFrom $99\nAdding thi
+ s event does not reserve a place. Details: https://newscience.ac/jpm-healt
+ hcare-conference-2027/events#eyennovation-china-ophthalmology-innovation-s
+ howcase
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#eyennovatio
  n-china-ophthalmology-innovation-showcase
 TRANSP:TRANSPARENT
@@ -656,74 +685,74 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-global-innovation-in-womens-health-pitch-showcase@newscie
  nce.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T210000Z
 DTEND:20270112T040000Z
 SUMMARY:Global Innovation in Women's Health Pitch Showcase (Aquillius)
 DESCRIPTION:Monday\, January 11\, 1:00 PM to 8:00 PM PT.\nWomen's Building\
- , 3543 18th Street\, #8\nTicket needed\nSign up or ask on the page of Aqui
- llius. Details: https://newscience.ac/jpm-healthcare-conference-2027/event
- s#global-innovation-in-womens-health-pitch-showcase
+ , 3543 18th Street\, #8\nTicket needed\nFrom $39.19\nAdding this event doe
+ s not reserve a place. Details: https://newscience.ac/jpm-healthcare-confe
+ rence-2027/events#global-innovation-in-womens-health-pitch-showcase
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#global-inno
  vation-in-womens-health-pitch-showcase
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-scaling-healthcare-startups-to-1-billion@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T220000Z
 DTEND:20270112T000000Z
 SUMMARY:Scaling Healthcare Startups to $1 Billion (Holland & Knight and Emm
  eline Ventures)
 DESCRIPTION:Monday\, January 11\, 2:00 PM to 4:00 PM PT.\nAsk for a place\,
-  the host decides\nSign up or ask on the page of Holland & Knight and Emme
- line Ventures. Details: https://newscience.ac/jpm-healthcare-conference-20
- 27/events#scaling-healthcare-startups-to-1-billion
+  the host decides\nFree\nAdding this event does not reserve a place. Detai
+ ls: https://newscience.ac/jpm-healthcare-conference-2027/events#scaling-he
+ althcare-startups-to-1-billion
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#scaling-hea
  lthcare-startups-to-1-billion
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-from-radiopharmaceuticals-to-proton-beams@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T230000Z
 DTEND:20270112T013000Z
 SUMMARY:From Radiopharmaceuticals to Proton Beams (Penn Center for Innovati
  on)
 DESCRIPTION:Monday\, January 11\, 3:00 PM to 5:30 PM PT.\nWharton San Franc
- isco\, 2 Harrison Street\nSign up with the host\nSign up or ask on the pag
- e of Penn Center for Innovation. Details: https://newscience.ac/jpm-health
- care-conference-2027/events#from-radiopharmaceuticals-to-proton-beams
+ isco\, 2 Harrison Street\nSign up with the host\nFree\nAdding this event d
+ oes not reserve a place. Details: https://newscience.ac/jpm-healthcare-con
+ ference-2027/events#from-radiopharmaceuticals-to-proton-beams
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#from-radiop
  harmaceuticals-to-proton-beams
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-womens-health-founder-high-tea@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270111T230000Z
 DTEND:20270112T010000Z
 SUMMARY:Women's Health Founder High Tea (Circe\, Rethink Impact and Ingebor
  g Investments)
 DESCRIPTION:Monday\, January 11\, 3:00 PM to 5:00 PM PT.\nAsk for a place\,
-  the host decides\nSign up or ask on the page of Circe\, Rethink Impact an
- d Ingeborg Investments. Details: https://newscience.ac/jpm-healthcare-conf
- erence-2027/events#womens-health-founder-high-tea
+  the host decides\nFree\nAdding this event does not reserve a place. Detai
+ ls: https://newscience.ac/jpm-healthcare-conference-2027/events#womens-hea
+ lth-founder-high-tea
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#womens-heal
  th-founder-high-tea
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-kpmg-and-kirkland-ellis-healthcare-panels@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T000000Z
 DTEND:20270112T020000Z
 SUMMARY:KPMG and Kirkland & Ellis Healthcare Panels (KPMG and Kirkland & El
  lis)
 DESCRIPTION:Monday\, January 11\, 4:00 PM to 6:00 PM PT.\nKirkland & Ellis\
- , 29th floor\, 555 California Street\nSign up or ask on the page of KPMG a
- nd Kirkland & Ellis. Details: https://newscience.ac/jpm-healthcare-confere
- nce-2027/events#kpmg-and-kirkland-ellis-healthcare-panels
+ , 29th floor\, 555 California Street\nAdding this event does not reserve a
+  place. Details: https://newscience.ac/jpm-healthcare-conference-2027/even
+ ts#kpmg-and-kirkland-ellis-healthcare-panels
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#kpmg-and-ki
  rkland-ellis-healthcare-panels
 TRANSP:TRANSPARENT
@@ -731,143 +760,141 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-rethinking-ivf-new-biotechnologies-for-better-outcomes@ne
  wscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T000000Z
 DTEND:20270112T030000Z
 SUMMARY:Rethinking IVF: New Biotechnologies for Better Outcomes (MBC BioLab
  s)
 DESCRIPTION:Monday\, January 11\, 4:00 PM to 7:00 PM PT.\n135 Mississippi S
- t\nSign up with the host\nSign up or ask on the page of MBC BioLabs. Detai
- ls: https://newscience.ac/jpm-healthcare-conference-2027/events#rethinking
- -ivf-new-biotechnologies-for-better-outcomes
+ t\nSign up with the host\nFree\nAdding this event does not reserve a place
+ . Details: https://newscience.ac/jpm-healthcare-conference-2027/events#ret
+ hinking-ivf-new-biotechnologies-for-better-outcomes
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#rethinking-
  ivf-new-biotechnologies-for-better-outcomes
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-bloc-at-jpm-reception@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T033000Z
 SUMMARY:BLOC at JPM Reception (BLOC)
 DESCRIPTION:Monday\, January 11\, 5:00 PM to 7:30 PM PT.\nShack15\, 1\, Fer
- ry Building\, Ste 201\nAsk for a place\, the host decides\nSign up or ask 
- on the page of BLOC. Details: https://newscience.ac/jpm-healthcare-confere
- nce-2027/events#bloc-at-jpm-reception
+ ry Building\, Ste 201\nAsk for a place\, the host decides\nFree\nAdding th
+ is event does not reserve a place. Details: https://newscience.ac/jpm-heal
+ thcare-conference-2027/events#bloc-at-jpm-reception
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#bloc-at-jpm
  -reception
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthtech-week-vip-reception@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T040000Z
 SUMMARY:HealthTech Week VIP Reception (HealthTech Week)
 DESCRIPTION:Monday\, January 11\, 5:00 PM to 8:00 PM PT.\nWar Memorial Vete
- rans Building\, 401 Van Ness Ave\nTicket needed\nSign up or ask on the pag
- e of HealthTech Week. Details: https://newscience.ac/jpm-healthcare-confer
- ence-2027/events#healthtech-week-vip-reception
+ rans Building\, 401 Van Ness Ave\nTicket needed\n$100\nAdding this event d
+ oes not reserve a place. Details: https://newscience.ac/jpm-healthcare-con
+ ference-2027/events#healthtech-week-vip-reception
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#healthtech-
  week-vip-reception
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-midwest-biotech-startup-showcase@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T040000Z
 SUMMARY:Midwest Biotech Startup Showcase (Third Coast Foundry)
 DESCRIPTION:Monday\, January 11\, 5:00 PM to 8:00 PM PT.\nAsk for a place\,
-  the host decides\nSign up or ask on the page of Third Coast Foundry. Deta
- ils: https://newscience.ac/jpm-healthcare-conference-2027/events#midwest-b
- iotech-startup-showcase
+  the host decides\nFree\nAdding this event does not reserve a place. Detai
+ ls: https://newscience.ac/jpm-healthcare-conference-2027/events#midwest-bi
+ otech-startup-showcase
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#midwest-bio
  tech-startup-showcase
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-rock-health-jpm-happy-hour-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T040000Z
 SUMMARY:Rock Health JPM Happy Hour 2027 (Rock Health)
 DESCRIPTION:Monday\, January 11\, 5:00 PM to 8:00 PM PT.\nPagan Idol\, 375 
- Bush St\nAsk for a place\, the host decides\nSign up or ask on the page of
-  Rock Health. Details: https://newscience.ac/jpm-healthcare-conference-202
- 7/events#rock-health-jpm-happy-hour-2027
+ Bush St\nAsk for a place\, the host decides\nFree\nAdding this event does 
+ not reserve a place. Details: https://newscience.ac/jpm-healthcare-confere
+ nce-2027/events#rock-health-jpm-happy-hour-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#rock-health
  -jpm-happy-hour-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-ai-digital-health-stack-jpm@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T050000Z
 SUMMARY:The AI Digital Health Stack @ JPM (Mito Health\, Asteroid\, Knowtex
   and Junction)
 DESCRIPTION:Monday\, January 11\, 5:00 PM to 9:00 PM PT.\nHouse of AI\, 40 
- Boardman Pl\nAsk for a place\, the host decides\nSign up or ask on the pag
- e of Mito Health\, Asteroid\, Knowtex and Junction. Details: https://newsc
- ience.ac/jpm-healthcare-conference-2027/events#the-ai-digital-health-stack
- -jpm
+ Boardman Pl\nAsk for a place\, the host decides\nFree\nAdding this event d
+ oes not reserve a place. Details: https://newscience.ac/jpm-healthcare-con
+ ference-2027/events#the-ai-digital-health-stack-jpm
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-ai-digi
  tal-health-stack-jpm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-2027-k-bio-global-partnership-jpm-week@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T012000Z
 DTEND:20270112T045000Z
 SUMMARY:2027 K-Bio Global Partnership @ JPM Week (KOTRA Silicon Valley)
 DESCRIPTION:Monday\, January 11\, 5:20 PM to 8:50 PM PT.\nAsk for a place\,
-  the host decides\nSign up or ask on the page of KOTRA Silicon Valley. Det
- ails: https://newscience.ac/jpm-healthcare-conference-2027/events#2027-k-b
- io-global-partnership-jpm-week
+  the host decides\nFree\nAdding this event does not reserve a place. Detai
+ ls: https://newscience.ac/jpm-healthcare-conference-2027/events#2027-k-bio
+ -global-partnership-jpm-week
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#2027-k-bio-
  global-partnership-jpm-week
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-whats-next-in-obesity@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T013000Z
 DTEND:20270112T043000Z
 SUMMARY:What's Next in Obesity (Cambrian Bio and Morrison Foerster)
-DESCRIPTION:Monday\, January 11\, 5:30 PM to 8:30 PM PT.\n101 California\, 
- 101 California St\, Suite 850\nSign up or ask on the page of Cambrian Bio 
- and Morrison Foerster. Details: https://newscience.ac/jpm-healthcare-confe
- rence-2027/events#whats-next-in-obesity
+DESCRIPTION:Monday\, January 11\, 5:30 PM to 8:30 PM PT.\n101 California St
+ \, Suite 850\nAdding this event does not reserve a place. Details: https:/
+ /newscience.ac/jpm-healthcare-conference-2027/events#whats-next-in-obesity
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#whats-next-
  in-obesity
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-reed-smiths-healthcare-conference-reception@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T020000Z
 DTEND:20270112T050000Z
 SUMMARY:Reed Smith's Healthcare Conference Reception (Reed Smith)
 DESCRIPTION:Monday\, January 11\, 6:00 PM to 9:00 PM PT.\nThe Bank at Amado
- r\, 550 Montgomery St\nSign up or ask on the page of Reed Smith. Details: 
- https://newscience.ac/jpm-healthcare-conference-2027/events#reed-smiths-he
- althcare-conference-reception
+ r\, 550 Montgomery St\nAdding this event does not reserve a place. Details
+ : https://newscience.ac/jpm-healthcare-conference-2027/events#reed-smiths-
+ healthcare-conference-reception
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#reed-smiths
  -healthcare-conference-reception
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-scaling-ai-native-healthcare-companies@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T020000Z
 DTEND:20270112T050000Z
 SUMMARY:Scaling AI-Native Healthcare Companies (Reducto)
 DESCRIPTION:Monday\, January 11\, 6:00 PM to 9:00 PM PT.\nAsk for a place\,
-  the host decides\nSign up or ask on the page of Reducto. Details: https:/
- /newscience.ac/jpm-healthcare-conference-2027/events#scaling-ai-native-hea
- lthcare-companies
+  the host decides\nFree\nAdding this event does not reserve a place. Detai
+ ls: https://newscience.ac/jpm-healthcare-conference-2027/events#scaling-ai
+ -native-healthcare-companies
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#scaling-ai-
  native-healthcare-companies
 TRANSP:TRANSPARENT
@@ -875,56 +902,70 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-sovereign-table-san-francisco-beyond-the-exit@newscience.
  ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T020000Z
 DTEND:20270112T053000Z
 SUMMARY:Sovereign Table San Francisco: Beyond the Exit (BioVergence)
 DESCRIPTION:Monday\, January 11\, 6:00 PM to 9:30 PM PT.\nAsk for a place\,
-  the host decides\nSign up or ask on the page of BioVergence. Details: htt
- ps://newscience.ac/jpm-healthcare-conference-2027/events#sovereign-table-s
- an-francisco-beyond-the-exit
+  the host decides\nFree\nAdding this event does not reserve a place. Detai
+ ls: https://newscience.ac/jpm-healthcare-conference-2027/events#sovereign-
+ table-san-francisco-beyond-the-exit
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#sovereign-t
  able-san-francisco-beyond-the-exit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-stat-at-jpm-the-future-of-health-care@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270112T020000Z
+DTEND:20270112T050000Z
+SUMMARY:STAT@JPM: The Future of Health Care (STAT)
+DESCRIPTION:Monday\, January 11\, 6:00 PM to 9:00 PM PT.\nMerchants Exchang
+ e Banking Hall\, 465 California Street\nTicket needed\nAdding this event d
+ oes not reserve a place. Details: https://newscience.ac/jpm-healthcare-con
+ ference-2027/events#stat-at-jpm-the-future-of-health-care
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#stat-at-jpm
+ -the-future-of-health-care
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-muse-bio-announcement-celebration@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T023000Z
 DTEND:20270112T053000Z
 SUMMARY:Muse Bio: Announcement & Celebration (Muse Bio and Rho)
 DESCRIPTION:Monday\, January 11\, 6:30 PM to 9:30 PM PT.\nAsk for a place\,
-  the host decides\nSign up or ask on the page of Muse Bio and Rho. Details
- : https://newscience.ac/jpm-healthcare-conference-2027/events#muse-bio-ann
- ouncement-celebration
+  the host decides\nFree\nAdding this event does not reserve a place. Detai
+ ls: https://newscience.ac/jpm-healthcare-conference-2027/events#muse-bio-a
+ nnouncement-celebration
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#muse-bio-an
  nouncement-celebration
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-dla-piper-late-night-reception@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T030000Z
 DTEND:20270112T060000Z
 SUMMARY:DLA Piper late night reception (DLA Piper)
 DESCRIPTION:Monday\, January 11\, 7:00 PM to 10:00 PM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of DLA Piper. Details: http
- s://newscience.ac/jpm-healthcare-conference-2027/events#dla-piper-late-nig
- ht-reception
+ , the host decides\nAdding this event does not reserve a place. Details: h
+ ttps://newscience.ac/jpm-healthcare-conference-2027/events#dla-piper-late-
+ night-reception
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#dla-piper-l
  ate-night-reception
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-13th-annual-partnering-forum@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
 SUMMARY:13th Annual Partnering Forum (QNova LifeSciences)
-DESCRIPTION:Monday\, January 11 to Thursday\, January 14. The host gives no
-  time.\nHilton San Francisco Union Square\, 333 O'Farrell St\nSign up or a
- sk on the page of QNova LifeSciences. Details: https://newscience.ac/jpm-h
- ealthcare-conference-2027/events#13th-annual-partnering-forum
+DESCRIPTION:Monday\, January 11 to Thursday\, January 14. Check daily hours
+  with the host.\nHilton San Francisco Union Square\, 333 O'Farrell St\nAdd
+ ing this event does not reserve a place. Details: https://newscience.ac/jp
+ m-healthcare-conference-2027/events#13th-annual-partnering-forum
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#13th-annual
  -partnering-forum
 TRANSP:TRANSPARENT
@@ -932,129 +973,141 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-16th-annual-lifesci-partners-corporate-access-event@newsc
  ience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270114
 SUMMARY:16th Annual LifeSci Partners Corporate Access Event (LifeSci Partne
  rs)
-DESCRIPTION:Monday\, January 11 to Wednesday\, January 13. The host gives n
- o time.\nBeacon Grand Hotel\, 450 Powell St\nSign up or ask on the page of
-  LifeSci Partners. Details: https://newscience.ac/jpm-healthcare-conferenc
- e-2027/events#16th-annual-lifesci-partners-corporate-access-event
+DESCRIPTION:Monday\, January 11 to Wednesday\, January 13. Check daily hour
+ s with the host.\nBeacon Grand Hotel\, 450 Powell St\nAdding this event do
+ es not reserve a place. Details: https://newscience.ac/jpm-healthcare-conf
+ erence-2027/events#16th-annual-lifesci-partners-corporate-access-event
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#16th-annual
  -lifesci-partners-corporate-access-event
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-23rd-annual-healthcare-meeting-program@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
 SUMMARY:23rd Annual Healthcare Meeting Program (Alliance Advisors IR)
-DESCRIPTION:Monday\, January 11 to Thursday\, January 14. The host gives no
-  time.\nKensington Park Hotel\, 450 Post Street\nSign up or ask on the pag
- e of Alliance Advisors IR. Details: https://newscience.ac/jpm-healthcare-c
- onference-2027/events#23rd-annual-healthcare-meeting-program
+DESCRIPTION:Monday\, January 11 to Thursday\, January 14. Check daily hours
+  with the host.\nKensington Park Hotel\, 450 Post Street\nAdding this even
+ t does not reserve a place. Details: https://newscience.ac/jpm-healthcare-
+ conference-2027/events#23rd-annual-healthcare-meeting-program
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#23rd-annual
  -healthcare-meeting-program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-4th-annual-fireside-chat-series@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270114
 SUMMARY:4th Annual Fireside Chat Series (Hogan Lovells Cadwalader)
-DESCRIPTION:Monday\, January 11 to Wednesday\, January 13. The host gives n
- o time.\nAsk for a place\, the host decides\nSign up or ask on the page of
-  Hogan Lovells Cadwalader. Details: https://newscience.ac/jpm-healthcare-c
- onference-2027/events#4th-annual-fireside-chat-series
+DESCRIPTION:Monday\, January 11 to Wednesday\, January 13. Check daily hour
+ s with the host.\nAsk for a place\, the host decides\nAdding this event do
+ es not reserve a place. Details: https://newscience.ac/jpm-healthcare-conf
+ erence-2027/events#4th-annual-fireside-chat-series
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#4th-annual-
  fireside-chat-series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-baker-botts-and-salem-partners-reception@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Baker Botts and Salem Partners reception (Baker Botts and Salem Par
  tners)
-DESCRIPTION:Monday\, January 11. The host gives no time.\nBy invitation\nSi
- gn up or ask on the page of Baker Botts and Salem Partners. Details: https
- ://newscience.ac/jpm-healthcare-conference-2027/events#baker-botts-and-sal
- em-partners-reception
+DESCRIPTION:Monday\, January 11. The host gives no time.\nBy invitation\nAd
+ ding this event does not reserve a place. Details: https://newscience.ac/j
+ pm-healthcare-conference-2027/events#baker-botts-and-salem-partners-recept
+ ion
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#baker-botts
  -and-salem-partners-reception
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-bbs-connect-meeting-space@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270114
 SUMMARY:BBS Connect: meeting space (Bass\, Berry & Sims)
-DESCRIPTION:Monday\, January 11 to Wednesday\, January 13. The host gives n
- o time.\nAsk for a place\, the host decides\nSign up or ask on the page of
-  Bass\, Berry & Sims. Details: https://newscience.ac/jpm-healthcare-confer
- ence-2027/events#bbs-connect-meeting-space
+DESCRIPTION:Monday\, January 11 to Wednesday\, January 13. Check daily hour
+ s with the host.\nAsk for a place\, the host decides\nAdding this event do
+ es not reserve a place. Details: https://newscience.ac/jpm-healthcare-conf
+ erence-2027/events#bbs-connect-meeting-space
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#bbs-connect
  -meeting-space
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-bio-partnering-jpm-week@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
 SUMMARY:BIO Partnering @ JPM Week (BIO)
-DESCRIPTION:Monday\, January 11 to Thursday\, January 14. The host gives no
-  time.\nSan Francisco Marriott Marquis\, 780 Mission St\nSign up or ask on
-  the page of BIO. Details: https://newscience.ac/jpm-healthcare-conference
- -2027/events#bio-partnering-jpm-week
+DESCRIPTION:Monday\, January 11 to Thursday\, January 14. Check daily hours
+  with the host.\nSan Francisco Marriott Marquis\, 780 Mission St\nAdding t
+ his event does not reserve a place. Details: https://newscience.ac/jpm-hea
+ lthcare-conference-2027/events#bio-partnering-jpm-week
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#bio-partner
  ing-jpm-week
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jpm-week-2027-biotech-showcase-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+UID:jpm-week-2027-biotecanada-canadian-networking-breakfast@newscience.ac
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
+SUMMARY:BIOTECanada Canadian Networking Breakfast (BIOTECanada and Mintz)
+DESCRIPTION:Monday\, January 11. The host gives no time.\nAdding this event
+  does not reserve a place. Details: https://newscience.ac/jpm-healthcare-c
+ onference-2027/events#biotecanada-canadian-networking-breakfast
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotecanada
+ -canadian-networking-breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-biotech-showcase-2027@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270114
 SUMMARY:Biotech Showcase 2027 (Informa Connect)
-DESCRIPTION:Monday\, January 11 to Wednesday\, January 13. The host gives n
- o time.\nHilton San Francisco Union Square\, 333 O'Farrell St\nTicket need
- ed\nSign up or ask on the page of Informa Connect. Details: https://newsci
- ence.ac/jpm-healthcare-conference-2027/events#biotech-showcase-2027
+DESCRIPTION:Monday\, January 11 to Wednesday\, January 13. Check daily hour
+ s with the host.\nHilton San Francisco Union Square\, 333 O'Farrell St\nTi
+ cket needed\nAdding this event does not reserve a place. Details: https://
+ newscience.ac/jpm-healthcare-conference-2027/events#biotech-showcase-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-sho
  wcase-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-refuel-reconnect-lunch@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Refuel & Reconnect lunch (Mintz\, AIX Ventures\, Breakout Ventures 
  and Stifel Bank)
-DESCRIPTION:Monday\, January 11. The host gives no time.\nSign up or ask on
-  the page of Mintz\, AIX Ventures\, Breakout Ventures and Stifel Bank. Det
- ails: https://newscience.ac/jpm-healthcare-conference-2027/events#refuel-r
- econnect-lunch
+DESCRIPTION:Monday\, January 11. The host gives no time.\nAdding this event
+  does not reserve a place. Details: https://newscience.ac/jpm-healthcare-c
+ onference-2027/events#refuel-reconnect-lunch
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#refuel-reco
  nnect-lunch
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-resi-jpm-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
 SUMMARY:RESI JPM 2027 (Life Science Nation)
-DESCRIPTION:Monday\, January 11 to Tuesday\, January 12. The host gives no 
- time.\nSan Francisco Marriott Marquis\, 780 Mission St\nTicket needed\nSig
- n up or ask on the page of Life Science Nation. Details: https://newscienc
- e.ac/jpm-healthcare-conference-2027/events#resi-jpm-2027
+DESCRIPTION:Monday\, January 11 to Tuesday\, January 12. Check daily hours 
+ with the host.\nSan Francisco Marriott Marquis\, 780 Mission St\nTicket ne
+ eded\nFrom $995\nAdding this event does not reserve a place. Details: http
+ s://newscience.ac/jpm-healthcare-conference-2027/events#resi-jpm-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#resi-jpm-20
  27
 TRANSP:TRANSPARENT
@@ -1062,57 +1115,57 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-breakfast-club-scaling-ai-safely-in-healthcare@newscience
  .ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T150000Z
 DTEND:20270112T161500Z
 SUMMARY:Breakfast Club: Scaling AI Safely in Healthcare (StackOne)
 DESCRIPTION:Tuesday\, January 12\, 7:00 AM to 8:15 AM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of StackOne. Details: https
- ://newscience.ac/jpm-healthcare-conference-2027/events#breakfast-club-scal
- ing-ai-safely-in-healthcare
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#breakfast
+ -club-scaling-ai-safely-in-healthcare
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#breakfast-c
  lub-scaling-ai-safely-in-healthcare
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-founders-fuel-coffee-meetup@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T150000Z
 DTEND:20270112T180000Z
 SUMMARY:Founders & Fuel: Coffee Meetup (Wolf & Company\, Healthie\, M&T Ban
  k\, Metriport and CFGI)
 DESCRIPTION:Tuesday\, January 12\, 7:00 AM to 10:00 AM PT.\nAsk for a place
- \, the host decides\nSign up or ask on the page of Wolf & Company\, Health
- ie\, M&T Bank\, Metriport and CFGI. Details: https://newscience.ac/jpm-hea
- lthcare-conference-2027/events#founders-fuel-coffee-meetup
+ \, the host decides\nFree\nAdding this event does not reserve a place. Det
+ ails: https://newscience.ac/jpm-healthcare-conference-2027/events#founders
+ -fuel-coffee-meetup
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#founders-fu
  el-coffee-meetup
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-road-ahead-for-life-sciences-in-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T151500Z
 DTEND:20270112T173000Z
 SUMMARY:The road ahead for life sciences in 2027 (RSM and Holland & Knight)
 DESCRIPTION:Tuesday\, January 12\, 7:15 AM to 9:30 AM PT.\nThe Marker Union
-  Square\, 501 Geary St\nSign up or ask on the page of RSM and Holland & Kn
- ight. Details: https://newscience.ac/jpm-healthcare-conference-2027/events
- #the-road-ahead-for-life-sciences-in-2027
+  Square\, 501 Geary St\nAdding this event does not reserve a place. Detail
+ s: https://newscience.ac/jpm-healthcare-conference-2027/events#the-road-ah
+ ead-for-life-sciences-in-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-road-ah
  ead-for-life-sciences-in-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-global-life-sciences-breakfast@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T153000Z
 DTEND:20270112T180000Z
 SUMMARY:Global Life Sciences Breakfast (Nixon Peabody)
 DESCRIPTION:Tuesday\, January 12\, 7:30 AM to 10:00 AM PT.\nNixon Peabody's
-  office\nSign up with the host\nSign up or ask on the page of Nixon Peabod
- y. Details: https://newscience.ac/jpm-healthcare-conference-2027/events#gl
- obal-life-sciences-breakfast
+  office\nSign up with the host\nAdding this event does not reserve a place
+ . Details: https://newscience.ac/jpm-healthcare-conference-2027/events#glo
+ bal-life-sciences-breakfast
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#global-life
  -sciences-breakfast
 TRANSP:TRANSPARENT
@@ -1120,28 +1173,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-kinetic-systems-breakfast-training-ai-for-healthcare@news
  cience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T153000Z
 DTEND:20270112T170000Z
 SUMMARY:Kinetic Systems breakfast: training AI for healthcare (Kinetic Syst
  ems)
 DESCRIPTION:Tuesday\, January 12\, 7:30 AM to 9:00 AM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of Kinetic Systems. Details
- : https://newscience.ac/jpm-healthcare-conference-2027/events#kinetic-syst
- ems-breakfast-training-ai-for-healthcare
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#kinetic-s
+ ystems-breakfast-training-ai-for-healthcare
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#kinetic-sys
  tems-breakfast-training-ai-for-healthcare
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cso-breakfast-club@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T160000Z
 DTEND:20270112T180000Z
 SUMMARY:CSO Breakfast Club (Teiko)
 DESCRIPTION:Tuesday\, January 12\, 8:00 AM to 10:00 AM PT.\nAsk for a place
- \, the host decides\nSign up or ask on the page of Teiko. Details: https:/
- /newscience.ac/jpm-healthcare-conference-2027/events#cso-breakfast-club
+ \, the host decides\nFree\nAdding this event does not reserve a place. Det
+ ails: https://newscience.ac/jpm-healthcare-conference-2027/events#cso-brea
+ kfast-club
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#cso-breakfa
  st-club
 TRANSP:TRANSPARENT
@@ -1149,90 +1203,89 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-breakfast-breakthroughs-new-ways-to-find-drug-targets@new
  science.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T163000Z
 DTEND:20270112T190000Z
 SUMMARY:Breakfast & Breakthroughs: New Ways to Find Drug Targets (Omios Bio
  logics)
 DESCRIPTION:Tuesday\, January 12\, 8:30 AM to 11:00 AM PT.\n150 California 
- Street\, 150 California St\nAsk for a place\, the host decides\nSign up or
-  ask on the page of Omios Biologics. Details: https://newscience.ac/jpm-he
- althcare-conference-2027/events#breakfast-breakthroughs-new-ways-to-find-d
- rug-targets
+ Street\nAsk for a place\, the host decides\nFree\nAdding this event does n
+ ot reserve a place. Details: https://newscience.ac/jpm-healthcare-conferen
+ ce-2027/events#breakfast-breakthroughs-new-ways-to-find-drug-targets
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#breakfast-b
  reakthroughs-new-ways-to-find-drug-targets
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-frontier-lab-investment-breakfast@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T163000Z
 DTEND:20270112T193000Z
 SUMMARY:Frontier Lab Investment Breakfast (Amino Capital and Morrison Foers
  ter)
-DESCRIPTION:Tuesday\, January 12\, 8:30 AM to 11:30 AM PT.\n101 California\
- , 101 California St\, Suite 850\nSign up or ask on the page of Amino Capit
- al and Morrison Foerster. Details: https://newscience.ac/jpm-healthcare-co
- nference-2027/events#frontier-lab-investment-breakfast
+DESCRIPTION:Tuesday\, January 12\, 8:30 AM to 11:30 AM PT.\n101 California 
+ St\, Suite 850\nAdding this event does not reserve a place. Details: https
+ ://newscience.ac/jpm-healthcare-conference-2027/events#frontier-lab-invest
+ ment-breakfast
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#frontier-la
  b-investment-breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-health-breakfast-with-kindred-ventures@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T163000Z
 DTEND:20270112T180000Z
 SUMMARY:JPM Health Breakfast with Kindred Ventures (Kindred Ventures and He
  artbeat Health)
 DESCRIPTION:Tuesday\, January 12\, 8:30 AM to 10:00 AM PT.\nAsk for a place
- \, the host decides\nSign up or ask on the page of Kindred Ventures and He
- artbeat Health. Details: https://newscience.ac/jpm-healthcare-conference-2
- 027/events#jpm-health-breakfast-with-kindred-ventures
+ \, the host decides\nFree\nAdding this event does not reserve a place. Det
+ ails: https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-heal
+ th-breakfast-with-kindred-ventures
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-health-
  breakfast-with-kindred-ventures
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-quantum-impact-on-life-sciences@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T163000Z
 DTEND:20270112T183000Z
 SUMMARY:Quantum impact on life sciences (DLA Piper and Morgan Stanley Wealt
  h Management)
 DESCRIPTION:Tuesday\, January 12\, 8:30 AM to 10:30 AM PT.\nAsk for a place
- \, the host decides\nSign up or ask on the page of DLA Piper and Morgan St
- anley Wealth Management. Details: https://newscience.ac/jpm-healthcare-con
- ference-2027/events#quantum-impact-on-life-sciences
+ \, the host decides\nAdding this event does not reserve a place. Details: 
+ https://newscience.ac/jpm-healthcare-conference-2027/events#quantum-impact
+ -on-life-sciences
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#quantum-imp
  act-on-life-sciences
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-world-models-for-biology-breakfast@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T163000Z
 DTEND:20270112T183000Z
 SUMMARY:World Models for Biology Breakfast (Singular\, Basecamp Research\, 
  Spore.Bio and Outpost Bio)
 DESCRIPTION:Tuesday\, January 12\, 8:30 AM to 10:30 AM PT.\nAsk for a place
- \, the host decides\nSign up or ask on the page of Singular\, Basecamp Res
- earch\, Spore.Bio and Outpost Bio. Details: https://newscience.ac/jpm-heal
- thcare-conference-2027/events#world-models-for-biology-breakfast
+ \, the host decides\nFree\nAdding this event does not reserve a place. Det
+ ails: https://newscience.ac/jpm-healthcare-conference-2027/events#world-mo
+ dels-for-biology-breakfast
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#world-model
  s-for-biology-breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-investor-speed-dating@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T170000Z
 DTEND:20270112T200000Z
 SUMMARY:Investor Speed Dating (Catalyze and ScaleSpark)
 DESCRIPTION:Tuesday\, January 12\, 9:00 AM to 12:00 PM PT.\nHawthorn SF Nig
- htclub and Lounge\, 46 Geary St\nAsk for a place\, the host decides\nSign 
- up or ask on the page of Catalyze and ScaleSpark. Details: https://newscie
- nce.ac/jpm-healthcare-conference-2027/events#investor-speed-dating
+ htclub and Lounge\, 46 Geary St\nAsk for a place\, the host decides\nFree\
+ nAdding this event does not reserve a place. Details: https://newscience.a
+ c/jpm-healthcare-conference-2027/events#investor-speed-dating
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#investor-sp
  eed-dating
 TRANSP:TRANSPARENT
@@ -1240,69 +1293,69 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-robotics-ai-for-science-investment-breakfast@newscience.a
  c
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T170000Z
 DTEND:20270112T193000Z
 SUMMARY:Robotics & AI for Science Investment Breakfast (Amino Capital)
-DESCRIPTION:Tuesday\, January 12\, 9:00 AM to 11:30 AM PT.\nAsk for a place
- \, the host decides\nSign up or ask on the page of Amino Capital. Details:
-  https://newscience.ac/jpm-healthcare-conference-2027/events#robotics-ai-f
- or-science-investment-breakfast
+DESCRIPTION:Tuesday\, January 12\, 9:00 AM to 11:30 AM PT.\nFull\, or a wai
+ ting list\nFree\nAdding this event does not reserve a place. Details: http
+ s://newscience.ac/jpm-healthcare-conference-2027/events#robotics-ai-for-sc
+ ience-investment-breakfast
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#robotics-ai
  -for-science-investment-breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-innovatormd-global-summit-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T180000Z
 DTEND:20270113T030000Z
 SUMMARY:InnovatorMD Global Summit 2027 (InnovatorMD)
 DESCRIPTION:Tuesday\, January 12\, 10:00 AM to 7:00 PM PT.\n1633 Old Baysho
- re Hwy\nTicket needed\nSign up or ask on the page of InnovatorMD. Details:
-  https://newscience.ac/jpm-healthcare-conference-2027/events#innovatormd-g
- lobal-summit-2027
+ re Hwy\nTicket needed\nFrom $25.63\nAdding this event does not reserve a p
+ lace. Details: https://newscience.ac/jpm-healthcare-conference-2027/events
+ #innovatormd-global-summit-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#innovatormd
  -global-summit-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-a-conversation-with-fdas-chief-counsel@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T193000Z
 DTEND:20270112T220000Z
 SUMMARY:A Conversation With FDA's Chief Counsel (Sidley)
-DESCRIPTION:Tuesday\, January 12\, 11:30 AM to 2:00 PM PT.\nSign up or ask 
- on the page of Sidley. Details: https://newscience.ac/jpm-healthcare-confe
- rence-2027/events#a-conversation-with-fdas-chief-counsel
+DESCRIPTION:Tuesday\, January 12\, 11:30 AM to 2:00 PM PT.\nAdding this eve
+ nt does not reserve a place. Details: https://newscience.ac/jpm-healthcare
+ -conference-2027/events#a-conversation-with-fdas-chief-counsel
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#a-conversat
  ion-with-fdas-chief-counsel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-just-people-mingling@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T200000Z
 DTEND:20270113T013000Z
 SUMMARY:just people mingling (KdT Ventures)
 DESCRIPTION:Tuesday\, January 12\, 12:00 PM to 5:30 PM PT.\nAsk for a place
- \, the host decides\nSign up or ask on the page of KdT Ventures. Details: 
- https://newscience.ac/jpm-healthcare-conference-2027/events#just-people-mi
- ngling
+ \, the host decides\nFree\nAdding this event does not reserve a place. Det
+ ails: https://newscience.ac/jpm-healthcare-conference-2027/events#just-peo
+ ple-mingling
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#just-people
  -mingling
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-ceo-of-your-own-health@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T200000Z
 DTEND:20270112T230000Z
 SUMMARY:The CEO of Your Own Health (Women Tech Meetup)
 DESCRIPTION:Tuesday\, January 12\, 12:00 PM to 3:00 PM PT.\nBay Club San Fr
- ancisco\, 150 Greenwich St\nAsk for a place\, the host decides\nSign up or
-  ask on the page of Women Tech Meetup. Details: https://newscience.ac/jpm-
- healthcare-conference-2027/events#the-ceo-of-your-own-health
+ ancisco\, 150 Greenwich St\nAsk for a place\, the host decides\nFree\nAddi
+ ng this event does not reserve a place. Details: https://newscience.ac/jpm
+ -healthcare-conference-2027/events#the-ceo-of-your-own-health
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-ceo-of-
  your-own-health
 TRANSP:TRANSPARENT
@@ -1310,15 +1363,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-future-of-healthcare-innovation-prevention-and-strate
  gic@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T203000Z
 DTEND:20270112T223000Z
 SUMMARY:The future of healthcare: Innovation\, prevention\, and strategic g
  rowth (DLA Piper)
 DESCRIPTION:Tuesday\, January 12\, 12:30 PM to 2:30 PM PT.\nAsk for a place
- \, the host decides\nSign up or ask on the page of DLA Piper. Details: htt
- ps://newscience.ac/jpm-healthcare-conference-2027/events#the-future-of-hea
- lthcare-innovation-prevention-and-strategic
+ \, the host decides\nAdding this event does not reserve a place. Details: 
+ https://newscience.ac/jpm-healthcare-conference-2027/events#the-future-of-
+ healthcare-innovation-prevention-and-strategic
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-future-
  of-healthcare-innovation-prevention-and-strategic
 TRANSP:TRANSPARENT
@@ -1326,85 +1379,84 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-10th-future-health-summit-investment-in-the-age-of-ai@new
  science.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T210000Z
 DTEND:20270113T010000Z
 SUMMARY:10th Future & Health Summit: Investment in the Age of AI (Future an
  d Health)
 DESCRIPTION:Tuesday\, January 12\, 1:00 PM to 5:00 PM PT.\n360 Spear St sui
- te 300\nAsk for a place\, the host decides\nSign up or ask on the page of 
- Future and Health. Details: https://newscience.ac/jpm-healthcare-conferenc
- e-2027/events#10th-future-health-summit-investment-in-the-age-of-ai
+ te 300\nAsk for a place\, the host decides\nFree\nAdding this event does n
+ ot reserve a place. Details: https://newscience.ac/jpm-healthcare-conferen
+ ce-2027/events#10th-future-health-summit-investment-in-the-age-of-ai
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#10th-future
  -health-summit-investment-in-the-age-of-ai
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cpic-bridge-summit-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T210000Z
 DTEND:20270113T050000Z
 SUMMARY:CPIC-Bridge Summit 2027 (Tonacea)
-DESCRIPTION:Tuesday\, January 12\, 1:00 PM to 9:00 PM PT.\nTicket needed\nS
- ign up or ask on the page of Tonacea. Details: https://newscience.ac/jpm-h
- ealthcare-conference-2027/events#cpic-bridge-summit-2027
+DESCRIPTION:Tuesday\, January 12\, 1:00 PM to 9:00 PM PT.\nTicket needed\nF
+ rom $50\nAdding this event does not reserve a place. Details: https://news
+ cience.ac/jpm-healthcare-conference-2027/events#cpic-bridge-summit-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#cpic-bridge
  -summit-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-2027-afternoon-tea@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T210000Z
 DTEND:20270112T233000Z
 SUMMARY:JPM 2027 Afternoon Tea (Listed on Luma)
-DESCRIPTION:Tuesday\, January 12\, 1:00 PM to 3:30 PM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of Listed on Luma. Details:
-  https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-afte
- rnoon-tea
+DESCRIPTION:Tuesday\, January 12\, 1:00 PM to 3:30 PM PT.\nFull\, or a wait
+ ing list\nFree\nAdding this event does not reserve a place. Details: https
+ ://newscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-afternoon-
+ tea
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-af
  ternoon-tea
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-innovation-networking-lounge@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T210000Z
 DTEND:20270113T000000Z
 SUMMARY:JPM Innovation Networking Lounge (Catalyze and ScaleSpark)
 DESCRIPTION:Tuesday\, January 12\, 1:00 PM to 4:00 PM PT.\nHawthorn SF Nigh
- tclub and Lounge\, 46 Geary St\nAsk for a place\, the host decides\nSign u
- p or ask on the page of Catalyze and ScaleSpark. Details: https://newscien
- ce.ac/jpm-healthcare-conference-2027/events#jpm-innovation-networking-loun
- ge
+ tclub and Lounge\, 46 Geary St\nAsk for a place\, the host decides\nFree\n
+ Adding this event does not reserve a place. Details: https://newscience.ac
+ /jpm-healthcare-conference-2027/events#jpm-innovation-networking-lounge
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-innovat
  ion-networking-lounge
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-biotech-ai-coffee-with-cycore@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T213000Z
 DTEND:20270112T223000Z
 SUMMARY:Biotech & AI Coffee with Cycore (Cycore)
 DESCRIPTION:Tuesday\, January 12\, 1:30 PM to 2:30 PM PT.\nThe Grove Restau
- rant & Bar\, 690 Mission St\nAsk for a place\, the host decides\nSign up o
- r ask on the page of Cycore. Details: https://newscience.ac/jpm-healthcare
- -conference-2027/events#biotech-ai-coffee-with-cycore
+ rant & Bar\, 690 Mission St\nAsk for a place\, the host decides\nFree\nAdd
+ ing this event does not reserve a place. Details: https://newscience.ac/jp
+ m-healthcare-conference-2027/events#biotech-ai-coffee-with-cycore
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-ai-
  coffee-with-cycore
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-7th-global-ir-pitching-jpm-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T220000Z
 DTEND:20270113T010000Z
 SUMMARY:7th Global IR Pitching @ JPM 2027 (KoreaBIO\, Sidley and BioCentury
  )
-DESCRIPTION:Tuesday\, January 12\, 2:00 PM to 5:00 PM PT.\nSign up or ask o
- n the page of KoreaBIO\, Sidley and BioCentury. Details: https://newscienc
- e.ac/jpm-healthcare-conference-2027/events#7th-global-ir-pitching-jpm-2027
+DESCRIPTION:Tuesday\, January 12\, 2:00 PM to 5:00 PM PT.\nAdding this even
+ t does not reserve a place. Details: https://newscience.ac/jpm-healthcare-
+ conference-2027/events#7th-global-ir-pitching-jpm-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#7th-global-
  ir-pitching-jpm-2027
 TRANSP:TRANSPARENT
@@ -1412,58 +1464,58 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-beyond-the-deal-patents-and-trade-secrets-in-life-science
  -de@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270112T230000Z
 DTEND:20270113T010000Z
 SUMMARY:Beyond the Deal: patents and trade secrets in life science deals (M
  orrison Foerster)
-DESCRIPTION:Tuesday\, January 12\, 3:00 PM to 5:00 PM PT.\n101 California\,
-  101 California St\, Suite 850\nSign up or ask on the page of Morrison Foe
- rster. Details: https://newscience.ac/jpm-healthcare-conference-2027/event
- s#beyond-the-deal-patents-and-trade-secrets-in-life-science-de
+DESCRIPTION:Tuesday\, January 12\, 3:00 PM to 5:00 PM PT.\n101 California S
+ t\, Suite 850\nAdding this event does not reserve a place. Details: https:
+ //newscience.ac/jpm-healthcare-conference-2027/events#beyond-the-deal-pate
+ nts-and-trade-secrets-in-life-science-de
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#beyond-the-
  deal-patents-and-trade-secrets-in-life-science-de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-build-for-impact-startup-showcase-reception@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T020000Z
 SUMMARY:Build for Impact Startup Showcase + Reception (Bessel)
 DESCRIPTION:Tuesday\, January 12\, 4:00 PM to 6:00 PM PT.\nWharton San Fran
- cisco\, 2 Harrison St Fl 6\nAsk for a place\, the host decides\nSign up or
-  ask on the page of Bessel. Details: https://newscience.ac/jpm-healthcare-
- conference-2027/events#build-for-impact-startup-showcase-reception
+ cisco\, 2 Harrison St Fl 6\nAsk for a place\, the host decides\nFree\nAddi
+ ng this event does not reserve a place. Details: https://newscience.ac/jpm
+ -healthcare-conference-2027/events#build-for-impact-startup-showcase-recep
+ tion
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#build-for-i
  mpact-startup-showcase-reception
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-center-for-innovation-launch-jpm@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T023000Z
 SUMMARY:Center for Innovation Launch @ JPM (ACEP and EMIC)
 DESCRIPTION:Tuesday\, January 12\, 4:00 PM to 6:30 PM PT.\nToy Soldier\, 52
-  Belden Pl\nAsk for a place\, the host decides\nSign up or ask on the page
-  of ACEP and EMIC. Details: https://newscience.ac/jpm-healthcare-conferenc
- e-2027/events#center-for-innovation-launch-jpm
+  Belden Pl\nFull\, or a waiting list\nFree\nAdding this event does not res
+ erve a place. Details: https://newscience.ac/jpm-healthcare-conference-202
+ 7/events#center-for-innovation-launch-jpm
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#center-for-
  innovation-launch-jpm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-happy-hour-reception-at-jpm@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T023000Z
 SUMMARY:Happy Hour Reception at JPM (Sidley\, Innovation Endeavors and Prem
  ji)
-DESCRIPTION:Tuesday\, January 12\, 4:00 PM to 6:30 PM PT.\nSign up or ask o
- n the page of Sidley\, Innovation Endeavors and Premji. Details: https://n
- ewscience.ac/jpm-healthcare-conference-2027/events#happy-hour-reception-at
- -jpm
+DESCRIPTION:Tuesday\, January 12\, 4:00 PM to 6:30 PM PT.\nAdding this even
+ t does not reserve a place. Details: https://newscience.ac/jpm-healthcare-
+ conference-2027/events#happy-hour-reception-at-jpm
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#happy-hour-
  reception-at-jpm
 TRANSP:TRANSPARENT
@@ -1471,44 +1523,43 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthcare-investment-banking-corporate-development-mixer
  @newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T020000Z
 SUMMARY:Healthcare Investment Banking & Corporate Development Mixer (Open F
  uture Forum and RSM)
 DESCRIPTION:Tuesday\, January 12\, 4:00 PM to 6:00 PM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of Open Future Forum and RS
- M. Details: https://newscience.ac/jpm-healthcare-conference-2027/events#he
- althcare-investment-banking-corporate-development-mixer
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#healthcar
+ e-investment-banking-corporate-development-mixer
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#healthcare-
  investment-banking-corporate-development-mixer
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthcare-vc-mixer@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T020000Z
 SUMMARY:Healthcare VC Mixer (Open Future Forum and RSM)
 DESCRIPTION:Tuesday\, January 12\, 4:00 PM to 6:00 PM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of Open Future Forum and RS
- M. Details: https://newscience.ac/jpm-healthcare-conference-2027/events#he
- althcare-vc-mixer
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#healthcar
+ e-vc-mixer
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#healthcare-
  vc-mixer
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-biomed-summit@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T040000Z
 SUMMARY:The BioMed Summit (Life Science Entrepreneurs and the American Sout
  h Asian Network)
-DESCRIPTION:Tuesday\, January 12\, 4:00 PM to 8:00 PM PT.\nTicket needed\nS
- ign up or ask on the page of Life Science Entrepreneurs and the American S
- outh Asian Network. Details: https://newscience.ac/jpm-healthcare-conferen
- ce-2027/events#the-biomed-summit
+DESCRIPTION:Tuesday\, January 12\, 4:00 PM to 8:00 PM PT.\nTicket needed\n$
+ 30\nAdding this event does not reserve a place. Details: https://newscienc
+ e.ac/jpm-healthcare-conference-2027/events#the-biomed-summit
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-biomed-
  summit
 TRANSP:TRANSPARENT
@@ -1516,31 +1567,30 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-spotlight-a-celebration-of-mbc-biolabs-founders@newsc
  ience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T040000Z
 SUMMARY:The Spotlight: A Celebration of MBC BioLabs Founders (MBC BioLabs a
  nd Kilroy)
 DESCRIPTION:Tuesday\, January 12\, 4:00 PM to 8:00 PM PT.\nSign up with the
-  host\nSign up or ask on the page of MBC BioLabs and Kilroy. Details: http
- s://newscience.ac/jpm-healthcare-conference-2027/events#the-spotlight-a-ce
- lebration-of-mbc-biolabs-founders
+  host\nFree\nAdding this event does not reserve a place. Details: https://
+ newscience.ac/jpm-healthcare-conference-2027/events#the-spotlight-a-celebr
+ ation-of-mbc-biolabs-founders
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-spotlig
  ht-a-celebration-of-mbc-biolabs-founders
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-2nd-biodefense-summit-reception@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T060000Z
 SUMMARY:2nd Biodefense Summit + Reception (Ferocity Capital and Capital Fac
  tory)
 DESCRIPTION:Tuesday\, January 12\, 5:00 PM to 10:00 PM PT.\nExploratorium\,
-  Pier 15 Embarcadero at\, Green St\nAsk for a place\, the host decides\nSi
- gn up or ask on the page of Ferocity Capital and Capital Factory. Details:
-  https://newscience.ac/jpm-healthcare-conference-2027/events#2nd-biodefens
- e-summit-reception
+  Pier 15 Embarcadero at\, Green St\nAsk for a place\, the host decides\nFr
+ ee\nAdding this event does not reserve a place. Details: https://newscienc
+ e.ac/jpm-healthcare-conference-2027/events#2nd-biodefense-summit-reception
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#2nd-biodefe
  nse-summit-reception
 TRANSP:TRANSPARENT
@@ -1548,89 +1598,87 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-apollo-house-ai-prevention-the-next-health-moonshots@news
  cience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T043000Z
 SUMMARY:Apollo House: AI\, Prevention & the Next Health Moonshots (StartUp 
  Health and First Citizens Innovation Banking)
 DESCRIPTION:Tuesday\, January 12\, 5:00 PM to 8:30 PM PT.\n532 Market St\nA
- sk for a place\, the host decides\nSign up or ask on the page of StartUp H
- ealth and First Citizens Innovation Banking. Details: https://newscience.a
- c/jpm-healthcare-conference-2027/events#apollo-house-ai-prevention-the-nex
- t-health-moonshots
+ sk for a place\, the host decides\nFree\nAdding this event does not reserv
+ e a place. Details: https://newscience.ac/jpm-healthcare-conference-2027/e
+ vents#apollo-house-ai-prevention-the-next-health-moonshots
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#apollo-hous
  e-ai-prevention-the-next-health-moonshots
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-dla-piper-reception@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T040000Z
 SUMMARY:DLA Piper reception (DLA Piper)
 DESCRIPTION:Tuesday\, January 12\, 5:00 PM to 8:00 PM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of DLA Piper. Details: http
- s://newscience.ac/jpm-healthcare-conference-2027/events#dla-piper-receptio
- n
+ , the host decides\nAdding this event does not reserve a place. Details: h
+ ttps://newscience.ac/jpm-healthcare-conference-2027/events#dla-piper-recep
+ tion
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#dla-piper-r
  eception
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-health-tech-breakthrough-summit@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T050000Z
 SUMMARY:Health Tech Breakthrough Summit (Funding Breakthrough Lab)
 DESCRIPTION:Tuesday\, January 12\, 5:00 PM to 9:00 PM PT.\nCRI (Coordinated
-  Resources Inc. of San Francisco)\, 585 Howard St\nTicket needed\nSign up 
- or ask on the page of Funding Breakthrough Lab. Details: https://newscienc
- e.ac/jpm-healthcare-conference-2027/events#health-tech-breakthrough-summit
+  Resources Inc. of San Francisco)\, 585 Howard St\nTicket needed\nFrom $25
+ \nAdding this event does not reserve a place. Details: https://newscience.
+ ac/jpm-healthcare-conference-2027/events#health-tech-breakthrough-summit
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#health-tech
  -breakthrough-summit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthtech-week-startup-pitch-competition@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T040000Z
 SUMMARY:HealthTech Week Startup Pitch Competition (HealthTech Week and MedS
  tartr)
-DESCRIPTION:Tuesday\, January 12\, 5:00 PM to 8:00 PM PT.\nTicket needed\nS
- ign up or ask on the page of HealthTech Week and MedStartr. Details: https
- ://newscience.ac/jpm-healthcare-conference-2027/events#healthtech-week-sta
- rtup-pitch-competition
+DESCRIPTION:Tuesday\, January 12\, 5:00 PM to 8:00 PM PT.\nTicket needed\n$
+ 50\nAdding this event does not reserve a place. Details: https://newscienc
+ e.ac/jpm-healthcare-conference-2027/events#healthtech-week-startup-pitch-c
+ ompetition
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#healthtech-
  week-startup-pitch-competition
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-2027-after-hours-conversations-on-ai@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T050000Z
 SUMMARY:JPM 2027 After Hours: Conversations on AI (Innovaccer\, WestBridge 
  Capital and Mastek)
 DESCRIPTION:Tuesday\, January 12\, 5:00 PM to 9:00 PM PT.\nThe Green Room\,
-  401 Van Ness Ave\nAsk for a place\, the host decides\nSign up or ask on t
- he page of Innovaccer\, WestBridge Capital and Mastek. Details: https://ne
- wscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-after-hours-con
- versations-on-ai
+  401 Van Ness Ave\nAsk for a place\, the host decides\nFree\nAdding this e
+ vent does not reserve a place. Details: https://newscience.ac/jpm-healthca
+ re-conference-2027/events#jpm-2027-after-hours-conversations-on-ai
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-af
  ter-hours-conversations-on-ai
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-2027-amplify-funding-summit@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T033000Z
 SUMMARY:JPM 2027 Amplify Funding Summit (QNova\, NorCal SBDC and partners)
 DESCRIPTION:Tuesday\, January 12\, 5:00 PM to 7:30 PM PT.\nHilton San Franc
- isco Union Square\, 333 O'Farrell St\nTicket needed\nSign up or ask on the
-  page of QNova\, NorCal SBDC and partners. Details: https://newscience.ac/
- jpm-healthcare-conference-2027/events#jpm-2027-amplify-funding-summit
+ isco Union Square\, 333 O'Farrell St\nTicket needed\n$995\nAdding this eve
+ nt does not reserve a place. Details: https://newscience.ac/jpm-healthcare
+ -conference-2027/events#jpm-2027-amplify-funding-summit
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-am
  plify-funding-summit
 TRANSP:TRANSPARENT
@@ -1638,42 +1686,42 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-proof-over-promise-ai-driven-scientific-discovery@newscie
  nce.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T050000Z
 SUMMARY:Proof over Promise: AI-Driven Scientific Discovery (Mithrl)
 DESCRIPTION:Tuesday\, January 12\, 5:00 PM to 9:00 PM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of Mithrl. Details: https:/
- /newscience.ac/jpm-healthcare-conference-2027/events#proof-over-promise-ai
- -driven-scientific-discovery
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#proof-ove
+ r-promise-ai-driven-scientific-discovery
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#proof-over-
  promise-ai-driven-scientific-discovery
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-robots-on-the-surgical-team@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T030000Z
 SUMMARY:Robots on the surgical team (Mind the Bridge)
 DESCRIPTION:Tuesday\, January 12\, 5:00 PM to 7:00 PM PT.\nMind the Bridge\
- , 450 Townsend St\nAsk for a place\, the host decides\nSign up or ask on t
- he page of Mind the Bridge. Details: https://newscience.ac/jpm-healthcare-
- conference-2027/events#robots-on-the-surgical-team
+ , 450 Townsend St\nAsk for a place\, the host decides\nFree\nAdding this e
+ vent does not reserve a place. Details: https://newscience.ac/jpm-healthca
+ re-conference-2027/events#robots-on-the-surgical-team
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#robots-on-t
  he-surgical-team
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-future-of-entactogen-healthcare@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T040000Z
 SUMMARY:The Future of Entactogen Healthcare (Listed on Luma)
 DESCRIPTION:Tuesday\, January 12\, 5:00 PM to 8:00 PM PT.\n421 Tehama St\nA
- sk for a place\, the host decides\nSign up or ask on the page of Listed on
-  Luma. Details: https://newscience.ac/jpm-healthcare-conference-2027/event
- s#the-future-of-entactogen-healthcare
+ sk for a place\, the host decides\nFree\nAdding this event does not reserv
+ e a place. Details: https://newscience.ac/jpm-healthcare-conference-2027/e
+ vents#the-future-of-entactogen-healthcare
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-future-
  of-entactogen-healthcare
 TRANSP:TRANSPARENT
@@ -1681,99 +1729,130 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-self-driving-lab-when-ai-agents-meet-the-wet-lab@news
  cience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T043000Z
 SUMMARY:The Self-Driving Lab: When AI Agents Meet the Wet Lab (BioPioneers\
  , Bonneville Labs and Focus Innovation Studio)
 DESCRIPTION:Tuesday\, January 12\, 5:00 PM to 8:30 PM PT.\nFOCUS Innovation
-  Studio\, 181 2nd St\nAsk for a place\, the host decides\nSign up or ask o
- n the page of BioPioneers\, Bonneville Labs and Focus Innovation Studio. D
- etails: https://newscience.ac/jpm-healthcare-conference-2027/events#the-se
- lf-driving-lab-when-ai-agents-meet-the-wet-lab
+  Studio\, 181 2nd St\nAsk for a place\, the host decides\nFree\nAdding thi
+ s event does not reserve a place. Details: https://newscience.ac/jpm-healt
+ hcare-conference-2027/events#the-self-driving-lab-when-ai-agents-meet-the-
+ wet-lab
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-self-dr
  iving-lab-when-ai-agents-meet-the-wet-lab
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-x-drug-discovery-happy-hour@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T013000Z
 DTEND:20270113T033000Z
 SUMMARY:AI x Drug Discovery Happy Hour (Longitude Labs)
 DESCRIPTION:Tuesday\, January 12\, 5:30 PM to 7:30 PM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of Longitude Labs. Details:
-  https://newscience.ac/jpm-healthcare-conference-2027/events#ai-x-drug-dis
- covery-happy-hour
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#ai-x-drug
+ -discovery-happy-hour
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#ai-x-drug-d
  iscovery-happy-hour
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-beyond-the-bottleneck-regulatory-ai@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270113T013000Z
+DTEND:20270113T043000Z
+SUMMARY:Beyond the Bottleneck: What Separates Real Regulatory AI from the C
+ rowd (Sanai)
+DESCRIPTION:Tuesday\, January 12\, 5:30 PM to 8:30 PM PT.\nTicket needed\n$
+ 20\nAdding this event does not reserve a place. Details: https://newscienc
+ e.ac/jpm-healthcare-conference-2027/events#beyond-the-bottleneck-regulator
+ y-ai
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#beyond-the-
+ bottleneck-regulatory-ai
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-happy-hour-with-arete@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T013000Z
 DTEND:20270113T030000Z
 SUMMARY:Happy Hour with Arete (Arete)
 DESCRIPTION:Tuesday\, January 12\, 5:30 PM to 7:00 PM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of Arete. Details: https://
- newscience.ac/jpm-healthcare-conference-2027/events#happy-hour-with-arete
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#happy-hou
+ r-with-arete
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#happy-hour-
  with-arete
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-multiplayer-ai-for-healthcare@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T013000Z
 DTEND:20270113T040000Z
 SUMMARY:Multiplayer AI for Healthcare (PromptQL)
 DESCRIPTION:Tuesday\, January 12\, 5:30 PM to 8:00 PM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of PromptQL. Details: https
- ://newscience.ac/jpm-healthcare-conference-2027/events#multiplayer-ai-for-
- healthcare
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#multiplay
+ er-ai-for-healthcare
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#multiplayer
  -ai-for-healthcare
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-oxonians-in-health-life-sciences@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T013000Z
 DTEND:20270113T043000Z
 SUMMARY:Oxonians in Health & Life Sciences (ONE-SF)
 DESCRIPTION:Tuesday\, January 12\, 5:30 PM to 8:30 PM PT.\nSign up with the
-  host\nSign up or ask on the page of ONE-SF. Details: https://newscience.a
- c/jpm-healthcare-conference-2027/events#oxonians-in-health-life-sciences
+  host\nFree\nAdding this event does not reserve a place. Details: https://
+ newscience.ac/jpm-healthcare-conference-2027/events#oxonians-in-health-lif
+ e-sciences
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#oxonians-in
  -health-life-sciences
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-the-next-frontier-in-womens-brain-health@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270113T013000Z
+DTEND:20270113T040000Z
+SUMMARY:The Next Frontier in Women's Brain Health (MelanInScience)
+DESCRIPTION:Tuesday\, January 12\, 5:30 PM to 8:00 PM PT.\nFrontier Tower\,
+  995 Market St\nSign up with the host\nFree\nAdding this event does not re
+ serve a place. Details: https://newscience.ac/jpm-healthcare-conference-20
+ 27/events#the-next-frontier-in-womens-brain-health
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-next-fr
+ ontier-in-womens-brain-health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-biotech-networks-speed-networking@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T050000Z
 SUMMARY:Biotech Networks Speed Networking (Biotech Networks)
 DESCRIPTION:Tuesday\, January 12\, 6:00 PM to 9:00 PM PT.\nMission Rock Res
- ort\, 817 Terry A Francois Boulevard\nTicket needed\nSign up or ask on the
-  page of Biotech Networks. Details: https://newscience.ac/jpm-healthcare-c
- onference-2027/events#biotech-networks-speed-networking
+ ort\, 817 Terry A Francois Boulevard\nTicket needed\nFrom $45\nAdding this
+  event does not reserve a place. Details: https://newscience.ac/jpm-health
+ care-conference-2027/events#biotech-networks-speed-networking
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-net
  works-speed-networking
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-dartmouth-jp-morgan@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T043000Z
 SUMMARY:Dartmouth @ JP Morgan (Dartmouth Health and Geisel School of Medici
  ne)
 DESCRIPTION:Tuesday\, January 12\, 6:00 PM to 8:30 PM PT.\nBeacon Grand Hot
- el\, 450 Powell Street\nSign up with the host\nSign up or ask on the page 
- of Dartmouth Health and Geisel School of Medicine. Details: https://newsci
- ence.ac/jpm-healthcare-conference-2027/events#dartmouth-jp-morgan
+ el\, 450 Powell Street\nSign up with the host\nFree\nAdding this event doe
+ s not reserve a place. Details: https://newscience.ac/jpm-healthcare-confe
+ rence-2027/events#dartmouth-jp-morgan
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#dartmouth-j
  p-morgan
 TRANSP:TRANSPARENT
@@ -1781,115 +1860,100 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-kpmg-healthcare-and-life-sciences-cocktail-reception@news
  cience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T043000Z
 SUMMARY:KPMG Healthcare and Life Sciences Cocktail Reception (KPMG)
 DESCRIPTION:Tuesday\, January 12\, 6:00 PM to 8:30 PM PT.\nHotel Adagio\, 5
- 50 Geary Street\nSign up or ask on the page of KPMG. Details: https://news
- cience.ac/jpm-healthcare-conference-2027/events#kpmg-healthcare-and-life-s
- ciences-cocktail-reception
+ 50 Geary Street\nAdding this event does not reserve a place. Details: http
+ s://newscience.ac/jpm-healthcare-conference-2027/events#kpmg-healthcare-an
+ d-life-sciences-cocktail-reception
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#kpmg-health
  care-and-life-sciences-cocktail-reception
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-live-lab-protege-x-evidation@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T050000Z
 SUMMARY:Live Lab: Protege x Evidation (Protege and Evidation)
 DESCRIPTION:Tuesday\, January 12\, 6:00 PM to 9:00 PM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of Protege and Evidation. D
- etails: https://newscience.ac/jpm-healthcare-conference-2027/events#live-l
- ab-protege-x-evidation
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#live-lab-
+ protege-x-evidation
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#live-lab-pr
  otege-x-evidation
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jpm-week-2027-the-next-frontier-in-womens-brain-health@newscience.ac
-DTSTAMP:20261228T000000Z
-DTSTART:20270113T020000Z
-DTEND:20270113T033000Z
-SUMMARY:The Next Frontier in Women's Brain Health (MelanInScience)
-DESCRIPTION:Tuesday\, January 12\, 6:00 PM to 7:30 PM PT.\nFrontier Tower\,
-  995 Market St\nSign up with the host\nSign up or ask on the page of Melan
- InScience. Details: https://newscience.ac/jpm-healthcare-conference-2027/e
- vents#the-next-frontier-in-womens-brain-health
-URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-next-fr
- ontier-in-womens-brain-health
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jpm-week-2027-the-programmable-brain-jpm-healthcare-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T050000Z
 SUMMARY:The Programmable Brain @ JPM Healthcare 2027 (Exin Therapeutics and
   Morrison Foerster)
 DESCRIPTION:Tuesday\, January 12\, 6:00 PM to 9:00 PM PT.\nMarines' Memoria
- l Club & Hotel\, 609 Sutter St\nAsk for a place\, the host decides\nSign u
- p or ask on the page of Exin Therapeutics and Morrison Foerster. Details: 
- https://newscience.ac/jpm-healthcare-conference-2027/events#the-programmab
- le-brain-jpm-healthcare-2027
+ l Club & Hotel\, 609 Sutter St\nFull\, or a waiting list\nFree\nAdding thi
+ s event does not reserve a place. Details: https://newscience.ac/jpm-healt
+ hcare-conference-2027/events#the-programmable-brain-jpm-healthcare-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-program
  mable-brain-jpm-healthcare-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-u-s-healthcare-playbook@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T040000Z
 SUMMARY:The U.S. Healthcare Playbook (Deel Startup Club)
 DESCRIPTION:Tuesday\, January 12\, 6:00 PM to 8:00 PM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of Deel Startup Club. Detai
- ls: https://newscience.ac/jpm-healthcare-conference-2027/events#the-u-s-he
- althcare-playbook
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#the-u-s-h
+ ealthcare-playbook
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-u-s-hea
  lthcare-playbook
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-tsinghua-alumni-jpm-2027-get-together@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T043000Z
 SUMMARY:Tsinghua Alumni JPM 2027 Get-Together (Silicon Valley Tsinghua Alum
  ni Association)
-DESCRIPTION:Tuesday\, January 12\, 6:00 PM to 8:30 PM PT.\nTicket needed\nS
- ign up or ask on the page of Silicon Valley Tsinghua Alumni Association. D
- etails: https://newscience.ac/jpm-healthcare-conference-2027/events#tsingh
- ua-alumni-jpm-2027-get-together
+DESCRIPTION:Tuesday\, January 12\, 6:00 PM to 8:30 PM PT.\nTicket needed\nF
+ rom $15\nAdding this event does not reserve a place. Details: https://news
+ cience.ac/jpm-healthcare-conference-2027/events#tsinghua-alumni-jpm-2027-g
+ et-together
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#tsinghua-al
  umni-jpm-2027-get-together
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-safe-agents-for-patients@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T023000Z
 DTEND:20270113T053000Z
 SUMMARY:Safe Agents for Patients (Basion)
 DESCRIPTION:Tuesday\, January 12\, 6:30 PM to 9:30 PM PT.\nAsk for a place\
- , the host decides\nSign up or ask on the page of Basion. Details: https:/
- /newscience.ac/jpm-healthcare-conference-2027/events#safe-agents-for-patie
- nts
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#safe-agen
+ ts-for-patients
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#safe-agents
  -for-patients
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-neurotech-new-years-jpm-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T030000Z
 DTEND:20270113T060000Z
 SUMMARY:Neurotech New Year's @ JPM 2027 (Neurotech Futures)
 DESCRIPTION:Tuesday\, January 12\, 7:00 PM to 10:00 PM PT.\nAsk for a place
- \, the host decides\nSign up or ask on the page of Neurotech Futures. Deta
- ils: https://newscience.ac/jpm-healthcare-conference-2027/events#neurotech
- -new-years-jpm-2027
+ \, the host decides\nFree\nAdding this event does not reserve a place. Det
+ ails: https://newscience.ac/jpm-healthcare-conference-2027/events#neurotec
+ h-new-years-jpm-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#neurotech-n
  ew-years-jpm-2027
 TRANSP:TRANSPARENT
@@ -1897,15 +1961,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-annual-cocktail-reception-at-the-minna-gallery@newscience
  .ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T040000Z
 DTEND:20270113T070000Z
 SUMMARY:Annual Cocktail Reception at the Minna Gallery (RSM and Oppenheimer
  )
 DESCRIPTION:Tuesday\, January 12\, 8:00 PM to 11:00 PM PT.\nMinna Gallery\,
-  111 Minna St\nSign up or ask on the page of RSM and Oppenheimer. Details:
-  https://newscience.ac/jpm-healthcare-conference-2027/events#annual-cockta
- il-reception-at-the-minna-gallery
+  111 Minna St\nAdding this event does not reserve a place. Details: https:
+ //newscience.ac/jpm-healthcare-conference-2027/events#annual-cocktail-rece
+ ption-at-the-minna-gallery
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#annual-cock
  tail-reception-at-the-minna-gallery
 TRANSP:TRANSPARENT
@@ -1913,71 +1977,70 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-and-biotech-innovation-healthcare-of-the-future@newsci
  ence.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:AI and biotech innovation: healthcare of the future (Economist Ente
  rprise)
-DESCRIPTION:Tuesday\, January 12. The host gives no time.\nSign up or ask o
- n the page of Economist Enterprise. Details: https://newscience.ac/jpm-hea
- lthcare-conference-2027/events#ai-and-biotech-innovation-healthcare-of-the
- -future
+DESCRIPTION:Tuesday\, January 12. The host gives no time.\nAdding this even
+ t does not reserve a place. Details: https://newscience.ac/jpm-healthcare-
+ conference-2027/events#ai-and-biotech-innovation-healthcare-of-the-future
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#ai-and-biot
  ech-innovation-healthcare-of-the-future
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-breakfast-panel-discussion@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Breakfast Panel Discussion (CRA)
 DESCRIPTION:Tuesday\, January 12. The host gives no time.\nAsk for a place\
- , the host decides\nSign up or ask on the page of CRA. Details: https://ne
- wscience.ac/jpm-healthcare-conference-2027/events#breakfast-panel-discussi
- on
+ , the host decides\nAdding this event does not reserve a place. Details: h
+ ttps://newscience.ac/jpm-healthcare-conference-2027/events#breakfast-panel
+ -discussion
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#breakfast-p
  anel-discussion
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cocktails-and-conversation-above-the-city@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Cocktails and Conversation Above the City (Winston Taylor and FTI C
  onsulting)
 DESCRIPTION:Tuesday\, January 12. The host gives no time.\nAsk for a place\
- , the host decides\nSign up or ask on the page of Winston Taylor and FTI C
- onsulting. Details: https://newscience.ac/jpm-healthcare-conference-2027/e
- vents#cocktails-and-conversation-above-the-city
+ , the host decides\nAdding this event does not reserve a place. Details: h
+ ttps://newscience.ac/jpm-healthcare-conference-2027/events#cocktails-and-c
+ onversation-above-the-city
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#cocktails-a
  nd-conversation-above-the-city
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-mcdermotts-annual-reception-at-spin@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:McDermott's annual reception at SPIN (McDermott Will & Schulte)
 DESCRIPTION:Tuesday\, January 12. The host gives no time.\nSPIN\, 690 Folso
- m St #100\nSign up with the host\nSign up or ask on the page of McDermott 
- Will & Schulte. Details: https://newscience.ac/jpm-healthcare-conference-2
- 027/events#mcdermotts-annual-reception-at-spin
+ m St #100\nSign up with the host\nAdding this event does not reserve a pla
+ ce. Details: https://newscience.ac/jpm-healthcare-conference-2027/events#m
+ cdermotts-annual-reception-at-spin
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#mcdermotts-
  annual-reception-at-spin
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-mintz-cocktail-reception@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Mintz Cocktail Reception (Mintz)
-DESCRIPTION:Tuesday\, January 12. The host gives no time.\nSign up or ask o
- n the page of Mintz. Details: https://newscience.ac/jpm-healthcare-confere
- nce-2027/events#mintz-cocktail-reception
+DESCRIPTION:Tuesday\, January 12. The host gives no time.\nAdding this even
+ t does not reserve a place. Details: https://newscience.ac/jpm-healthcare-
+ conference-2027/events#mintz-cocktail-reception
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#mintz-cockt
  ail-reception
 TRANSP:TRANSPARENT
@@ -1985,15 +2048,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-health-advantage-investing-in-healthier-economies@new
  science.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:The health advantage: investing in healthier economies (Economist E
  nterprise)
-DESCRIPTION:Tuesday\, January 12. The host gives no time.\nSign up or ask o
- n the page of Economist Enterprise. Details: https://newscience.ac/jpm-hea
- lthcare-conference-2027/events#the-health-advantage-investing-in-healthier
- -economies
+DESCRIPTION:Tuesday\, January 12. The host gives no time.\nAdding this even
+ t does not reserve a place. Details: https://newscience.ac/jpm-healthcare-
+ conference-2027/events#the-health-advantage-investing-in-healthier-economi
+ es
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-health-
  advantage-investing-in-healthier-economies
 TRANSP:TRANSPARENT
@@ -2001,15 +2064,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-metabolic-challenge-rethinking-the-future-of-chronic-
  dis@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:The metabolic challenge: rethinking the future of chronic disease (
  Economist Enterprise)
-DESCRIPTION:Tuesday\, January 12. The host gives no time.\nSign up or ask o
- n the page of Economist Enterprise. Details: https://newscience.ac/jpm-hea
- lthcare-conference-2027/events#the-metabolic-challenge-rethinking-the-futu
- re-of-chronic-dis
+DESCRIPTION:Tuesday\, January 12. The host gives no time.\nAdding this even
+ t does not reserve a place. Details: https://newscience.ac/jpm-healthcare-
+ conference-2027/events#the-metabolic-challenge-rethinking-the-future-of-ch
+ ronic-dis
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-metabol
  ic-challenge-rethinking-the-future-of-chronic-dis
 TRANSP:TRANSPARENT
@@ -2017,28 +2080,28 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-valuation-paradox-scaling-healthcare-investments@news
  cience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:The valuation paradox: scaling healthcare investments (Economist En
  terprise)
 DESCRIPTION:Tuesday\, January 12. The host gives no time.\nAsk for a place\
- , the host decides\nSign up or ask on the page of Economist Enterprise. De
- tails: https://newscience.ac/jpm-healthcare-conference-2027/events#the-val
- uation-paradox-scaling-healthcare-investments
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#the-valua
+ tion-paradox-scaling-healthcare-investments
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-valuati
  on-paradox-scaling-healthcare-investments
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-women-in-life-sciences-networking-reception@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Women in Life Sciences Networking Reception (Mintz)
-DESCRIPTION:Tuesday\, January 12. The host gives no time.\nSign up or ask o
- n the page of Mintz. Details: https://newscience.ac/jpm-healthcare-confere
- nce-2027/events#women-in-life-sciences-networking-reception
+DESCRIPTION:Tuesday\, January 12. The host gives no time.\nAdding this even
+ t does not reserve a place. Details: https://newscience.ac/jpm-healthcare-
+ conference-2027/events#women-in-life-sciences-networking-reception
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#women-in-li
  fe-sciences-networking-reception
 TRANSP:TRANSPARENT
@@ -2046,89 +2109,88 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-drug-discovery-precision-medicine-french-breakfast-pit
  ch@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T150000Z
 DTEND:20270113T170000Z
 SUMMARY:AI\, Drug Discovery & Precision Medicine: French Breakfast Pitch Se
  ssion (Cathay Innovation)
 DESCRIPTION:Wednesday\, January 13\, 7:00 AM to 9:00 AM PT.\nCathay Innovat
- ion\, 101 Mission St\nAsk for a place\, the host decides\nSign up or ask o
- n the page of Cathay Innovation. Details: https://newscience.ac/jpm-health
- care-conference-2027/events#ai-drug-discovery-precision-medicine-french-br
- eakfast-pitch
+ ion\, 101 Mission St\nAsk for a place\, the host decides\nFree\nAdding thi
+ s event does not reserve a place. Details: https://newscience.ac/jpm-healt
+ hcare-conference-2027/events#ai-drug-discovery-precision-medicine-french-b
+ reakfast-pitch
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#ai-drug-dis
  covery-precision-medicine-french-breakfast-pitch
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-outrun-the-jpm-chaos-run-walk@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T153000Z
 DTEND:20270113T173000Z
 SUMMARY:Outrun the JPM Chaos: Run & Walk (Stifel Bank and MBC BioLabs)
 DESCRIPTION:Wednesday\, January 13\, 7:30 AM to 9:30 AM PT.\n52 Post St\nSi
- gn up with the host\nSign up or ask on the page of Stifel Bank and MBC Bio
- Labs. Details: https://newscience.ac/jpm-healthcare-conference-2027/events
- #outrun-the-jpm-chaos-run-walk
+ gn up with the host\nFree\nAdding this event does not reserve a place. Det
+ ails: https://newscience.ac/jpm-healthcare-conference-2027/events#outrun-t
+ he-jpm-chaos-run-walk
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#outrun-the-
  jpm-chaos-run-walk
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cabs-investor-forum-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T160000Z
 DTEND:20270113T230000Z
 SUMMARY:CABS Investor Forum 2027 (Chinese-American Bio/Pharmaceutical Socie
  ty and Sidley)
 DESCRIPTION:Wednesday\, January 13\, 8:00 AM to 3:00 PM PT.\n101 California
-  St\, 101 California Street\nSign up with the host\nSign up or ask on the 
- page of Chinese-American Bio/Pharmaceutical Society and Sidley. Details: h
- ttps://newscience.ac/jpm-healthcare-conference-2027/events#cabs-investor-f
- orum-2027
+  Street\nSign up with the host\nFree\nAdding this event does not reserve a
+  place. Details: https://newscience.ac/jpm-healthcare-conference-2027/even
+ ts#cabs-investor-forum-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#cabs-invest
  or-forum-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-from-incubator-to-independent-lab@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T160000Z
 DTEND:20270113T190000Z
 SUMMARY:From Incubator to Independent Lab (Wasteless Bio and Innovation Pro
  perties Group)
 DESCRIPTION:Wednesday\, January 13\, 8:00 AM to 11:00 AM PT.\n181 2nd St\nA
- sk for a place\, the host decides\nSign up or ask on the page of Wasteless
-  Bio and Innovation Properties Group. Details: https://newscience.ac/jpm-h
- ealthcare-conference-2027/events#from-incubator-to-independent-lab
+ sk for a place\, the host decides\nFree\nAdding this event does not reserv
+ e a place. Details: https://newscience.ac/jpm-healthcare-conference-2027/e
+ vents#from-incubator-to-independent-lab
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#from-incuba
  tor-to-independent-lab
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-8th-annual-life-sciences-symposium@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T163000Z
 DTEND:20270114T020000Z
 SUMMARY:8th Annual Life Sciences Symposium (KPMG and Goodwin)
 DESCRIPTION:Wednesday\, January 13\, 8:30 AM to 6:00 PM PT.\nInterContinent
- al Hotel\, 888 Howard Street\nSign up or ask on the page of KPMG and Goodw
- in. Details: https://newscience.ac/jpm-healthcare-conference-2027/events#8
- th-annual-life-sciences-symposium
+ al Hotel\, 888 Howard Street\nAdding this event does not reserve a place. 
+ Details: https://newscience.ac/jpm-healthcare-conference-2027/events#8th-a
+ nnual-life-sciences-symposium
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#8th-annual-
  life-sciences-symposium
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ef-friends-jpm-breakfast-basecamp@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T163000Z
 DTEND:20270113T180000Z
 SUMMARY:EF & Friends: JPM Breakfast + Basecamp (Entrepreneurs First)
 DESCRIPTION:Wednesday\, January 13\, 8:30 AM to 10:00 AM PT.\nAsk for a pla
- ce\, the host decides\nSign up or ask on the page of Entrepreneurs First. 
- Details: https://newscience.ac/jpm-healthcare-conference-2027/events#ef-fr
- iends-jpm-breakfast-basecamp
+ ce\, the host decides\nFree\nAdding this event does not reserve a place. D
+ etails: https://newscience.ac/jpm-healthcare-conference-2027/events#ef-fri
+ ends-jpm-breakfast-basecamp
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#ef-friends-
  jpm-breakfast-basecamp
 TRANSP:TRANSPARENT
@@ -2136,89 +2198,89 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-silicon-valley-applied-longevity-translation-symposium@ne
  wscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T163000Z
 DTEND:20270114T013000Z
 SUMMARY:Silicon Valley Applied Longevity Translation Symposium (R42 Institu
  te and Stanford faculty)
 DESCRIPTION:Wednesday\, January 13\, 8:30 AM to 5:30 PM PT.\nThe Stanford F
- aculty Club\, 439 Lagunita Dr\, Stanford\, CA 94305\nTicket needed\nSign u
- p or ask on the page of R42 Institute and Stanford faculty. Details: https
- ://newscience.ac/jpm-healthcare-conference-2027/events#silicon-valley-appl
- ied-longevity-translation-symposium
+ aculty Club\, 439 Lagunita Dr\, Stanford\, CA 94305\nTicket needed\nFrom $
+ 399\nAdding this event does not reserve a place. Details: https://newscien
+ ce.ac/jpm-healthcare-conference-2027/events#silicon-valley-applied-longevi
+ ty-translation-symposium
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#silicon-val
  ley-applied-longevity-translation-symposium
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-techbio-breakfast-with-kindred-ventures@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T163000Z
 DTEND:20270113T180000Z
 SUMMARY:TechBio Breakfast with Kindred Ventures (Kindred Ventures)
 DESCRIPTION:Wednesday\, January 13\, 8:30 AM to 10:00 AM PT.\nAsk for a pla
- ce\, the host decides\nSign up or ask on the page of Kindred Ventures. Det
- ails: https://newscience.ac/jpm-healthcare-conference-2027/events#techbio-
- breakfast-with-kindred-ventures
+ ce\, the host decides\nFree\nAdding this event does not reserve a place. D
+ etails: https://newscience.ac/jpm-healthcare-conference-2027/events#techbi
+ o-breakfast-with-kindred-ventures
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#techbio-bre
  akfast-with-kindred-ventures
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-from-scientist-and-engineer-to-founder@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T170000Z
 DTEND:20270113T193000Z
 SUMMARY:From Scientist and Engineer to Founder (Pamir Ventures and Norton R
  ose Fulbright)
 DESCRIPTION:Wednesday\, January 13\, 9:00 AM to 11:30 AM PT.\nNorton Rose F
  ulbright\, One Embarcadero Center\, Ste 1050\nAsk for a place\, the host d
- ecides\nSign up or ask on the page of Pamir Ventures and Norton Rose Fulbr
- ight. Details: https://newscience.ac/jpm-healthcare-conference-2027/events
- #from-scientist-and-engineer-to-founder
+ ecides\nFree\nAdding this event does not reserve a place. Details: https:/
+ /newscience.ac/jpm-healthcare-conference-2027/events#from-scientist-and-en
+ gineer-to-founder
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#from-scient
  ist-and-engineer-to-founder
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthtech-summit-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270116
 SUMMARY:HealthTech Summit 2027 (HealthTech Week)
-DESCRIPTION:Wednesday\, January 13 to Friday\, January 15\, 9:00 AM to 6:00
-  PM PT.\nWar Memorial Veterans Building\, 401 Van Ness Ave\nTicket needed\
- nSign up or ask on the page of HealthTech Week. Details: https://newscienc
- e.ac/jpm-healthcare-conference-2027/events#healthtech-summit-2027
+DESCRIPTION:Wednesday\, January 13 to Friday\, January 15. Check daily hour
+ s with the host.\nWar Memorial Veterans Building\, 401 Van Ness Ave\nTicke
+ t needed\nFrom $125\nAdding this event does not reserve a place. Details: 
+ https://newscience.ac/jpm-healthcare-conference-2027/events#healthtech-sum
+ mit-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#healthtech-
  summit-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-physical-ai-meets-bio-health@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T170000Z
 DTEND:20270113T193000Z
 SUMMARY:Physical AI Meets Bio & Health (SOSV and First Citizens Bank)
-DESCRIPTION:Wednesday\, January 13\, 9:00 AM to 11:30 AM PT.\nAsk for a pla
- ce\, the host decides\nSign up or ask on the page of SOSV and First Citize
- ns Bank. Details: https://newscience.ac/jpm-healthcare-conference-2027/eve
- nts#physical-ai-meets-bio-health
+DESCRIPTION:Wednesday\, January 13\, 9:00 AM to 11:30 AM PT.\nFull\, or a w
+ aiting list\nFree\nAdding this event does not reserve a place. Details: ht
+ tps://newscience.ac/jpm-healthcare-conference-2027/events#physical-ai-meet
+ s-bio-health
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#physical-ai
  -meets-bio-health
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-life-sciences-startup-pitchfest@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T173000Z
 DTEND:20270113T193000Z
 SUMMARY:Life Sciences Startup PitchFest (GenScript and NVIDIA)
 DESCRIPTION:Wednesday\, January 13\, 9:30 AM to 11:30 AM PT.\nSan Francisco
-  Marriott Marquis\, 780 Mission St\nAsk for a place\, the host decides\nSi
- gn up or ask on the page of GenScript and NVIDIA. Details: https://newscie
- nce.ac/jpm-healthcare-conference-2027/events#life-sciences-startup-pitchfe
- st
+  Marriott Marquis\, 780 Mission St\nFull\, or a waiting list\nFree\nAdding
+  this event does not reserve a place. Details: https://newscience.ac/jpm-h
+ ealthcare-conference-2027/events#life-sciences-startup-pitchfest
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#life-scienc
  es-startup-pitchfest
 TRANSP:TRANSPARENT
@@ -2226,348 +2288,350 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-founders-guild-x-norton-rose-fulbright-brunch@newscience.
  ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T180000Z
 DTEND:20270113T200000Z
 SUMMARY:Founders Guild x Norton Rose Fulbright Brunch (The Founders Guild a
  nd Norton Rose Fulbright)
 DESCRIPTION:Wednesday\, January 13\, 10:00 AM to 12:00 PM PT.\nAsk for a pl
- ace\, the host decides\nSign up or ask on the page of The Founders Guild a
- nd Norton Rose Fulbright. Details: https://newscience.ac/jpm-healthcare-co
- nference-2027/events#founders-guild-x-norton-rose-fulbright-brunch
+ ace\, the host decides\nFree\nAdding this event does not reserve a place. 
+ Details: https://newscience.ac/jpm-healthcare-conference-2027/events#found
+ ers-guild-x-norton-rose-fulbright-brunch
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#founders-gu
  ild-x-norton-rose-fulbright-brunch
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cambridge-x-london-life-sciences-showcase@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T191500Z
 DTEND:20270113T233000Z
 SUMMARY:Cambridge x London Life Sciences Showcase (o2h co-Discovery)
-DESCRIPTION:Wednesday\, January 13\, 11:15 AM to 3:30 PM PT.\n111 Minna St\
- , 111 Minna Street\nSign up with the host\nSign up or ask on the page of o
- 2h co-Discovery. Details: https://newscience.ac/jpm-healthcare-conference-
- 2027/events#cambridge-x-london-life-sciences-showcase
+DESCRIPTION:Wednesday\, January 13\, 11:15 AM to 3:30 PM PT.\n111 Minna Str
+ eet\nSign up with the host\nFree\nAdding this event does not reserve a pla
+ ce. Details: https://newscience.ac/jpm-healthcare-conference-2027/events#c
+ ambridge-x-london-life-sciences-showcase
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#cambridge-x
  -london-life-sciences-showcase
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-grant-engine-jpm-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T200000Z
 DTEND:20270114T010000Z
 SUMMARY:Grant Engine @ JPM 2027 (Grant Engine)
 DESCRIPTION:Wednesday\, January 13\, 12:00 PM to 5:00 PM PT.\nMetropolitan 
- Club\, 640 Sutter St\nAsk for a place\, the host decides\nSign up or ask o
- n the page of Grant Engine. Details: https://newscience.ac/jpm-healthcare-
- conference-2027/events#grant-engine-jpm-2027
+ Club\, 640 Sutter St\nAsk for a place\, the host decides\nFree\nAdding thi
+ s event does not reserve a place. Details: https://newscience.ac/jpm-healt
+ hcare-conference-2027/events#grant-engine-jpm-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#grant-engin
  e-jpm-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-silicon-valley-healthtech-forum@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T200000Z
 DTEND:20270114T010000Z
 SUMMARY:Silicon Valley Healthtech Forum (Angel Launch)
 DESCRIPTION:Wednesday\, January 13\, 12:00 PM to 5:00 PM PT.\nSign up with 
- the host\nSign up or ask on the page of Angel Launch. Details: https://new
- science.ac/jpm-healthcare-conference-2027/events#silicon-valley-healthtech
- -forum
+ the host\nFree\nAdding this event does not reserve a place. Details: https
+ ://newscience.ac/jpm-healthcare-conference-2027/events#silicon-valley-heal
+ thtech-forum
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#silicon-val
  ley-healthtech-forum
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-from-clinical-research-to-public-policy@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T203000Z
 DTEND:20270113T230000Z
 SUMMARY:From Clinical Research to Public Policy (Listed on Luma)
 DESCRIPTION:Wednesday\, January 13\, 12:30 PM to 3:00 PM PT.\nAsk for a pla
- ce\, the host decides\nSign up or ask on the page of Listed on Luma. Detai
- ls: https://newscience.ac/jpm-healthcare-conference-2027/events#from-clini
- cal-research-to-public-policy
+ ce\, the host decides\nFree\nAdding this event does not reserve a place. D
+ etails: https://newscience.ac/jpm-healthcare-conference-2027/events#from-c
+ linical-research-to-public-policy
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#from-clinic
  al-research-to-public-policy
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-native-clinical-development-summit@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T220000Z
 DTEND:20270114T040000Z
 SUMMARY:AI Native Clinical Development Summit (HopeAI)
 DESCRIPTION:Wednesday\, January 13\, 2:00 PM to 8:00 PM PT.\nThe Marker Uni
- on Square San Francisco\, 501 Geary St\nTicket needed\nSign up or ask on t
- he page of HopeAI. Details: https://newscience.ac/jpm-healthcare-conferenc
- e-2027/events#ai-native-clinical-development-summit
+ on Square San Francisco\, 501 Geary St\nTicket needed\nFrom $99\nAdding th
+ is event does not reserve a place. Details: https://newscience.ac/jpm-heal
+ thcare-conference-2027/events#ai-native-clinical-development-summit
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#ai-native-c
  linical-development-summit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-data-factories-today-and-tomorrow@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T220000Z
 DTEND:20270114T010000Z
 SUMMARY:Data Factories Today and Tomorrow (Compound and Benchling)
 DESCRIPTION:Wednesday\, January 13\, 2:00 PM to 5:00 PM PT.\nAsk for a plac
- e\, the host decides\nSign up or ask on the page of Compound and Benchling
- . Details: https://newscience.ac/jpm-healthcare-conference-2027/events#dat
- a-factories-today-and-tomorrow
+ e\, the host decides\nFree\nAdding this event does not reserve a place. De
+ tails: https://newscience.ac/jpm-healthcare-conference-2027/events#data-fa
+ ctories-today-and-tomorrow
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#data-factor
  ies-today-and-tomorrow
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-proof-of-concept-pizza-with-lexi-ventures@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T233000Z
 DTEND:20270114T010000Z
 SUMMARY:Proof of Concept: Pizza with Lexi Ventures (Lexi Ventures)
 DESCRIPTION:Wednesday\, January 13\, 3:30 PM to 5:00 PM PT.\nCalifornia Piz
- za Kitchen\, 53 3rd St\nAsk for a place\, the host decides\nSign up or ask
-  on the page of Lexi Ventures. Details: https://newscience.ac/jpm-healthca
- re-conference-2027/events#proof-of-concept-pizza-with-lexi-ventures
+ za Kitchen\, 53 3rd St\nFull\, or a waiting list\nFree\nAdding this event 
+ does not reserve a place. Details: https://newscience.ac/jpm-healthcare-co
+ nference-2027/events#proof-of-concept-pizza-with-lexi-ventures
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#proof-of-co
  ncept-pizza-with-lexi-ventures
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-2027-clinical-ai-data-forum@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T000000Z
 DTEND:20270114T050000Z
 SUMMARY:JPM 2027 Clinical AI & Data Forum (JDIX and Q2BI)
 DESCRIPTION:Wednesday\, January 13\, 4:00 PM to 9:00 PM PT.\nTicket needed\
- nSign up or ask on the page of JDIX and Q2BI. Details: https://newscience.
- ac/jpm-healthcare-conference-2027/events#jpm-2027-clinical-ai-data-forum
+ n$99\nAdding this event does not reserve a place. Details: https://newscie
+ nce.ac/jpm-healthcare-conference-2027/events#jpm-2027-clinical-ai-data-for
+ um
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-cl
  inical-ai-data-forum
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-x-bio-reception-jpm@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T030000Z
 SUMMARY:AI x Bio Reception @ JPM (Gradient)
 DESCRIPTION:Wednesday\, January 13\, 5:00 PM to 7:00 PM PT.\nAsk for a plac
- e\, the host decides\nSign up or ask on the page of Gradient. Details: htt
- ps://newscience.ac/jpm-healthcare-conference-2027/events#ai-x-bio-receptio
- n-jpm
+ e\, the host decides\nFree\nAdding this event does not reserve a place. De
+ tails: https://newscience.ac/jpm-healthcare-conference-2027/events#ai-x-bi
+ o-reception-jpm
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#ai-x-bio-re
  ception-jpm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cdd-vault-happy-hour@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T040000Z
 SUMMARY:CDD Vault Happy Hour (Collaborative Drug Discovery and Lilly TuneLa
  b)
 DESCRIPTION:Wednesday\, January 13\, 5:00 PM to 8:00 PM PT.\nAsk for a plac
- e\, the host decides\nSign up or ask on the page of Collaborative Drug Dis
- covery and Lilly TuneLab. Details: https://newscience.ac/jpm-healthcare-co
- nference-2027/events#cdd-vault-happy-hour
+ e\, the host decides\nFree\nAdding this event does not reserve a place. De
+ tails: https://newscience.ac/jpm-healthcare-conference-2027/events#cdd-vau
+ lt-happy-hour
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#cdd-vault-h
  appy-hour
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-europes-next-wave-of-healthcare-innovation@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T040000Z
 SUMMARY:Europe's Next Wave of Healthcare Innovation (WakeUp Capital)
-DESCRIPTION:Wednesday\, January 13\, 5:00 PM to 8:00 PM PT.\nAsk for a plac
- e\, the host decides\nSign up or ask on the page of WakeUp Capital. Detail
- s: https://newscience.ac/jpm-healthcare-conference-2027/events#europes-nex
- t-wave-of-healthcare-innovation
+DESCRIPTION:Wednesday\, January 13\, 5:00 PM to 8:00 PM PT.\nSign up with t
+ he host\nFree\nAdding this event does not reserve a place. Details: https:
+ //newscience.ac/jpm-healthcare-conference-2027/events#europes-next-wave-of
+ -healthcare-innovation
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#europes-nex
  t-wave-of-healthcare-innovation
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-founders-funders-mixer@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T040000Z
 SUMMARY:Founders + Funders Mixer (Endless Frontier Labs)
 DESCRIPTION:Wednesday\, January 13\, 5:00 PM to 8:00 PM PT.\nAsk for a plac
- e\, the host decides\nSign up or ask on the page of Endless Frontier Labs.
-  Details: https://newscience.ac/jpm-healthcare-conference-2027/events#foun
- ders-funders-mixer
+ e\, the host decides\nFree\nAdding this event does not reserve a place. De
+ tails: https://newscience.ac/jpm-healthcare-conference-2027/events#founder
+ s-funders-mixer
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#founders-fu
  nders-mixer
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-from-ai-discovery-to-drug-candidate@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T030000Z
 SUMMARY:From AI Discovery to Drug Candidate (True Ventures)
 DESCRIPTION:Wednesday\, January 13\, 5:00 PM to 7:00 PM PT.\nAsk for a plac
- e\, the host decides\nSign up or ask on the page of True Ventures. Details
- : https://newscience.ac/jpm-healthcare-conference-2027/events#from-ai-disc
- overy-to-drug-candidate
+ e\, the host decides\nFree\nAdding this event does not reserve a place. De
+ tails: https://newscience.ac/jpm-healthcare-conference-2027/events#from-ai
+ -discovery-to-drug-candidate
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#from-ai-dis
  covery-to-drug-candidate
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-italy-on-the-move@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T040000Z
 SUMMARY:Italy On The Move (Italian Trade Agency)
 DESCRIPTION:Wednesday\, January 13\, 5:00 PM to 8:00 PM PT.\nINNOVIT – It
- alian Innovation and Culture Hub\, 710 Sansome St\nSign up with the host\n
- Sign up or ask on the page of Italian Trade Agency. Details: https://newsc
- ience.ac/jpm-healthcare-conference-2027/events#italy-on-the-move
+ alian Innovation and Culture Hub\, 710 Sansome St\nFull\, or a waiting lis
+ t\nFree\nAdding this event does not reserve a place. Details: https://news
+ cience.ac/jpm-healthcare-conference-2027/events#italy-on-the-move
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#italy-on-th
  e-move
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-seed2table-pitch-dinner@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T060000Z
 SUMMARY:Seed2Table: Pitch & Dinner (Seed2Table)
 DESCRIPTION:Wednesday\, January 13\, 5:00 PM to 10:00 PM PT.\nAsk for a pla
- ce\, the host decides\nSign up or ask on the page of Seed2Table. Details: 
- https://newscience.ac/jpm-healthcare-conference-2027/events#seed2table-pit
- ch-dinner
+ ce\, the host decides\nFree\nAdding this event does not reserve a place. D
+ etails: https://newscience.ac/jpm-healthcare-conference-2027/events#seed2t
+ able-pitch-dinner
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#seed2table-
  pitch-dinner
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-state-of-clinical-ai-2027-launch@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T013000Z
 DTEND:20270114T043000Z
 SUMMARY:State of Clinical AI 2027 Launch (ARISE Network and Stanford)
 DESCRIPTION:Wednesday\, January 13\, 5:30 PM to 8:30 PM PT.\nAsk for a plac
- e\, the host decides\nSign up or ask on the page of ARISE Network and Stan
- ford. Details: https://newscience.ac/jpm-healthcare-conference-2027/events
- #state-of-clinical-ai-2027-launch
+ e\, the host decides\nFree\nAdding this event does not reserve a place. De
+ tails: https://newscience.ac/jpm-healthcare-conference-2027/events#state-o
+ f-clinical-ai-2027-launch
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#state-of-cl
  inical-ai-2027-launch
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-agent-resolutions-a-healthtech-happy-hour@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T050000Z
 SUMMARY:Agent Resolutions: A HealthTech Happy Hour (SuperDial)
 DESCRIPTION:Wednesday\, January 13\, 6:00 PM to 9:00 PM PT.\nAsk for a plac
- e\, the host decides\nSign up or ask on the page of SuperDial. Details: ht
- tps://newscience.ac/jpm-healthcare-conference-2027/events#agent-resolution
- s-a-healthtech-happy-hour
+ e\, the host decides\nFree\nAdding this event does not reserve a place. De
+ tails: https://newscience.ac/jpm-healthcare-conference-2027/events#agent-r
+ esolutions-a-healthtech-happy-hour
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#agent-resol
  utions-a-healthtech-happy-hour
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-founder-vc-mixer@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T040000Z
 SUMMARY:Founder & VC Mixer (Entre)
 DESCRIPTION:Wednesday\, January 13\, 6:00 PM to 8:00 PM PT.\nAsk for a plac
- e\, the host decides\nSign up or ask on the page of Entre. Details: https:
- //newscience.ac/jpm-healthcare-conference-2027/events#founder-vc-mixer
+ e\, the host decides\nFree\nAdding this event does not reserve a place. De
+ tails: https://newscience.ac/jpm-healthcare-conference-2027/events#founder
+ -vc-mixer
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#founder-vc-
  mixer
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-health-tech-x-open-source-ai@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T050000Z
 SUMMARY:Health Tech x Open Source AI (Visible Builders)
 DESCRIPTION:Wednesday\, January 13\, 6:00 PM to 9:00 PM PT.\nAsk for a plac
- e\, the host decides\nSign up or ask on the page of Visible Builders. Deta
- ils: https://newscience.ac/jpm-healthcare-conference-2027/events#health-te
- ch-x-open-source-ai
+ e\, the host decides\nFree\nAdding this event does not reserve a place. De
+ tails: https://newscience.ac/jpm-healthcare-conference-2027/events#health-
+ tech-x-open-source-ai
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#health-tech
  -x-open-source-ai
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-korea-night-jpm-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T060000Z
 SUMMARY:Korea Night @ JPM 2027 (KoreaBIO and partners)
-DESCRIPTION:Wednesday\, January 13\, 6:00 PM to 10:00 PM PT.\nSign up or as
- k on the page of KoreaBIO and partners. Details: https://newscience.ac/jpm
- -healthcare-conference-2027/events#korea-night-jpm-2027
+DESCRIPTION:Wednesday\, January 13\, 6:00 PM to 10:00 PM PT.\nAdding this e
+ vent does not reserve a place. Details: https://newscience.ac/jpm-healthca
+ re-conference-2027/events#korea-night-jpm-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#korea-night
  -jpm-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-mofo-in-the-mix@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T050000Z
 SUMMARY:MoFo in the Mix (Morrison Foerster)
 DESCRIPTION:Wednesday\, January 13\, 6:00 PM to 9:00 PM PT.\nPabu Izakaya\n
- Sign up or ask on the page of Morrison Foerster. Details: https://newscien
- ce.ac/jpm-healthcare-conference-2027/events#mofo-in-the-mix
+ Adding this event does not reserve a place. Details: https://newscience.ac
+ /jpm-healthcare-conference-2027/events#mofo-in-the-mix
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#mofo-in-the
  -mix
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-southeast-asia-health-innovation-night@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T043000Z
 SUMMARY:Southeast Asia Health Innovation Night (RISE)
 DESCRIPTION:Wednesday\, January 13\, 6:00 PM to 8:30 PM PT.\nParc 55 San Fr
  ancisco - a Hilton Hotel\, 55 Cyril Magnin St\nAsk for a place\, the host 
- decides\nSign up or ask on the page of RISE. Details: https://newscience.a
- c/jpm-healthcare-conference-2027/events#southeast-asia-health-innovation-n
- ight
+ decides\nFree\nAdding this event does not reserve a place. Details: https:
+ //newscience.ac/jpm-healthcare-conference-2027/events#southeast-asia-healt
+ h-innovation-night
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#southeast-a
  sia-health-innovation-night
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-ai-native-pharma@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T060000Z
 SUMMARY:The AI-Native Pharma (NVIDIA\, Visium and Genioo)
 DESCRIPTION:Wednesday\, January 13\, 6:00 PM to 10:00 PM PT.\nAsk for a pla
- ce\, the host decides\nSign up or ask on the page of NVIDIA\, Visium and G
- enioo. Details: https://newscience.ac/jpm-healthcare-conference-2027/event
- s#the-ai-native-pharma
+ ce\, the host decides\nFree\nAdding this event does not reserve a place. D
+ etails: https://newscience.ac/jpm-healthcare-conference-2027/events#the-ai
+ -native-pharma
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-ai-nati
  ve-pharma
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-nucleate-jpm27-reception@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T023000Z
 DTEND:20270114T070000Z
 SUMMARY:Nucleate JPM'27 Reception (Nucleate and Modal)
 DESCRIPTION:Wednesday\, January 13\, 6:30 PM to 11:00 PM PT.\nExploratorium
  \, Pier 15 Embarcadero at\, Green St\nAsk for a place\, the host decides\n
- Sign up or ask on the page of Nucleate and Modal. Details: https://newscie
+ Free\nAdding this event does not reserve a place. Details: https://newscie
  nce.ac/jpm-healthcare-conference-2027/events#nucleate-jpm27-reception
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#nucleate-jp
  m27-reception
@@ -2575,230 +2639,230 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-gala-by-grand-rounds-health-command@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T040000Z
 DTEND:20270114T080000Z
 SUMMARY:The Gala by Grand Rounds & Health Command (Grand Rounds and Health 
  Command)
 DESCRIPTION:Wednesday\, January 13\, 8:00 PM to 12:00 AM PT.\nAsk for a pla
- ce\, the host decides\nSign up or ask on the page of Grand Rounds and Heal
- th Command. Details: https://newscience.ac/jpm-healthcare-conference-2027/
- events#the-gala-by-grand-rounds-health-command
+ ce\, the host decides\nFree\nAdding this event does not reserve a place. D
+ etails: https://newscience.ac/jpm-healthcare-conference-2027/events#the-ga
+ la-by-grand-rounds-health-command
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-gala-by
  -grand-rounds-health-command
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-vc-mixer-jpm-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T043000Z
 DTEND:20270114T060000Z
 SUMMARY:VC Mixer @ JPM 2027 (SeaX Ventures)
 DESCRIPTION:Wednesday\, January 13\, 8:30 PM to 10:00 PM PT.\nAsk for a pla
- ce\, the host decides\nSign up or ask on the page of SeaX Ventures. Detail
- s: https://newscience.ac/jpm-healthcare-conference-2027/events#vc-mixer-jp
- m-2027
+ ce\, the host decides\nFree\nAdding this event does not reserve a place. D
+ etails: https://newscience.ac/jpm-healthcare-conference-2027/events#vc-mix
+ er-jpm-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#vc-mixer-jp
  m-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-22nd-annual-non-dilutive-funding-summit@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:22nd Annual Non-Dilutive Funding Summit (FreeMind Group)
 DESCRIPTION:Wednesday\, January 13. The host gives no time.\nMarines' Memor
- ial Club\, 609 Sutter St\nSign up with the host\nSign up or ask on the pag
- e of FreeMind Group. Details: https://newscience.ac/jpm-healthcare-confere
- nce-2027/events#22nd-annual-non-dilutive-funding-summit
+ ial Club\, 609 Sutter St\nSign up with the host\nFree\nAdding this event d
+ oes not reserve a place. Details: https://newscience.ac/jpm-healthcare-con
+ ference-2027/events#22nd-annual-non-dilutive-funding-summit
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#22nd-annual
  -non-dilutive-funding-summit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-genscript-biotech-global-forum-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:GenScript Biotech Global Forum 2027 (GenScript)
 DESCRIPTION:Wednesday\, January 13. The host gives no time.\nSan Francisco 
- Marriott Marquis\, 780 Mission St\nSign up with the host\nSign up or ask o
- n the page of GenScript. Details: https://newscience.ac/jpm-healthcare-con
- ference-2027/events#genscript-biotech-global-forum-2027
+ Marriott Marquis\, 780 Mission St\nSign up with the host\nAdding this even
+ t does not reserve a place. Details: https://newscience.ac/jpm-healthcare-
+ conference-2027/events#genscript-biotech-global-forum-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#genscript-b
  iotech-global-forum-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-sunrise-run@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T150000Z
 DTEND:20270114T160000Z
 SUMMARY:JPM Sunrise Run (Lume Health)
 DESCRIPTION:Thursday\, January 14\, 7:00 AM to 8:00 AM PT.\nBay Front Park\
- nSign up with the host\nSign up or ask on the page of Lume Health. Details
- : https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-sunrise-
- run
+ nSign up with the host\nFree\nAdding this event does not reserve a place. 
+ Details: https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-s
+ unrise-run
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-sunrise
  -run
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-advancing-innovation-in-military-medicine@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T160000Z
 DTEND:20270114T210000Z
 SUMMARY:Advancing Innovation in Military Medicine (QNova LifeSciences)
 DESCRIPTION:Thursday\, January 14\, 8:00 AM to 1:00 PM PT.\nHilton San Fran
- cisco Union Square\, 333 O'Farrell St\nSign up or ask on the page of QNova
-  LifeSciences. Details: https://newscience.ac/jpm-healthcare-conference-20
- 27/events#advancing-innovation-in-military-medicine
+ cisco Union Square\, 333 O'Farrell St\nAdding this event does not reserve 
+ a place. Details: https://newscience.ac/jpm-healthcare-conference-2027/eve
+ nts#advancing-innovation-in-military-medicine
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#advancing-i
  nnovation-in-military-medicine
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ageless-summit-2027@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T160000Z
 DTEND:20270115T070000Z
 SUMMARY:Ageless Summit 2027 (Silicon Zombies)
 DESCRIPTION:Thursday\, January 14\, 8:00 AM to 11:00 PM PT.\nShack15\, 1\, 
- Ferry Building\, Ste 201\nTicket needed\nSign up or ask on the page of Sil
- icon Zombies. Details: https://newscience.ac/jpm-healthcare-conference-202
- 7/events#ageless-summit-2027
+ Ferry Building\, Ste 201\nTicket needed\nFrom $375\nAdding this event does
+  not reserve a place. Details: https://newscience.ac/jpm-healthcare-confer
+ ence-2027/events#ageless-summit-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#ageless-sum
  mit-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-primer-ventures-2027-annual-meeting@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T170000Z
 DTEND:20270114T230000Z
 SUMMARY:Primer Ventures 2027 Annual Meeting (Primer Ventures and Morrison F
  oerster)
 DESCRIPTION:Thursday\, January 14\, 9:00 AM to 3:00 PM PT.\nThe Forum\, 425
-  Market St\nSign up or ask on the page of Primer Ventures and Morrison Foe
- rster. Details: https://newscience.ac/jpm-healthcare-conference-2027/event
- s#primer-ventures-2027-annual-meeting
+  Market St\nAdding this event does not reserve a place. Details: https://n
+ ewscience.ac/jpm-healthcare-conference-2027/events#primer-ventures-2027-an
+ nual-meeting
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#primer-vent
  ures-2027-annual-meeting
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-journey-of-health-data@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T170000Z
 DTEND:20270114T190000Z
 SUMMARY:The Journey of Health Data (Listed on Luma)
 DESCRIPTION:Thursday\, January 14\, 9:00 AM to 11:00 AM PT.\n100 Edgewood A
- ve\nAsk for a place\, the host decides\nSign up or ask on the page of List
- ed on Luma. Details: https://newscience.ac/jpm-healthcare-conference-2027/
- events#the-journey-of-health-data
+ ve\nAsk for a place\, the host decides\nFree\nAdding this event does not r
+ eserve a place. Details: https://newscience.ac/jpm-healthcare-conference-2
+ 027/events#the-journey-of-health-data
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-journey
  -of-health-data
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-womens-health-inflection-point@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T203000Z
 DTEND:20270114T223000Z
 SUMMARY:The Women's Health Inflection Point (Carnegie Mellon University Tec
  h & Entrepreneurship)
 DESCRIPTION:Thursday\, January 14\, 12:30 PM to 2:30 PM PT.\nAsk for a plac
- e\, the host decides\nSign up or ask on the page of Carnegie Mellon Univer
- sity Tech & Entrepreneurship. Details: https://newscience.ac/jpm-healthcar
- e-conference-2027/events#the-womens-health-inflection-point
+ e\, the host decides\nFree\nAdding this event does not reserve a place. De
+ tails: https://newscience.ac/jpm-healthcare-conference-2027/events#the-wom
+ ens-health-inflection-point
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-womens-
  health-inflection-point
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-heartbeat-of-healthcare-in-the-ai-age@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T210000Z
 DTEND:20270115T010000Z
 SUMMARY:The Heartbeat of Healthcare in the AI Age (Fig Studio)
 DESCRIPTION:Thursday\, January 14\, 1:00 PM to 5:00 PM PT.\nAsk for a place
- \, the host decides\nSign up or ask on the page of Fig Studio. Details: ht
- tps://newscience.ac/jpm-healthcare-conference-2027/events#the-heartbeat-of
- -healthcare-in-the-ai-age
+ \, the host decides\nFree\nAdding this event does not reserve a place. Det
+ ails: https://newscience.ac/jpm-healthcare-conference-2027/events#the-hear
+ tbeat-of-healthcare-in-the-ai-age
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-heartbe
  at-of-healthcare-in-the-ai-age
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-wrap-up-healthtech-climb-co-work@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270114T230000Z
 DTEND:20270115T030000Z
 SUMMARY:JPM Wrap-Up: Healthtech Climb & Co-Work (Stripe HealthTech Communit
  y and Xmartlabs)
 DESCRIPTION:Thursday\, January 14\, 3:00 PM to 7:00 PM PT.\nAsk for a place
- \, the host decides\nSign up or ask on the page of Stripe HealthTech Commu
- nity and Xmartlabs. Details: https://newscience.ac/jpm-healthcare-conferen
- ce-2027/events#jpm-wrap-up-healthtech-climb-co-work
+ \, the host decides\nFree\nAdding this event does not reserve a place. Det
+ ails: https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-wrap
+ -up-healthtech-climb-co-work
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-wrap-up
  -healthtech-climb-co-work
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-health-omics-innovation-lab-mixer@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270115T003000Z
 DTEND:20270115T040000Z
 SUMMARY:Health Omics Innovation Lab & Mixer (MelanInScience and AWS)
 DESCRIPTION:Thursday\, January 14\, 4:30 PM to 8:00 PM PT.\nAWS Builder Lof
- t\, First Market Tower\, 525 Market St Entrance\nSign up with the host\nSi
- gn up or ask on the page of MelanInScience and AWS. Details: https://newsc
- ience.ac/jpm-healthcare-conference-2027/events#health-omics-innovation-lab
- -mixer
+ t\, First Market Tower\, 525 Market St Entrance\nSign up with the host\nFr
+ ee\nAdding this event does not reserve a place. Details: https://newscienc
+ e.ac/jpm-healthcare-conference-2027/events#health-omics-innovation-lab-mix
+ er
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#health-omic
  s-innovation-lab-mixer
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-seed-to-series-a-growth-playbook@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270115T003000Z
 DTEND:20270115T033000Z
 SUMMARY:The Seed to Series A Growth Playbook (Press Club)
 DESCRIPTION:Thursday\, January 14\, 4:30 PM to 7:30 PM PT.\nAsk for a place
- \, the host decides\nSign up or ask on the page of Press Club. Details: ht
- tps://newscience.ac/jpm-healthcare-conference-2027/events#the-seed-to-seri
- es-a-growth-playbook
+ \, the host decides\nFree\nAdding this event does not reserve a place. Det
+ ails: https://newscience.ac/jpm-healthcare-conference-2027/events#the-seed
+ -to-series-a-growth-playbook
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-seed-to
  -series-a-growth-playbook
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-builders-backers-biotech@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270115T010000Z
 DTEND:20270115T030000Z
 SUMMARY:Builders\, Backers & Biotech (BioPioneers)
 DESCRIPTION:Thursday\, January 14\, 5:00 PM to 7:00 PM PT.\nAsk for a place
- \, the host decides\nSign up or ask on the page of BioPioneers. Details: h
- ttps://newscience.ac/jpm-healthcare-conference-2027/events#builders-backer
- s-biotech
+ \, the host decides\nFree\nAdding this event does not reserve a place. Det
+ ails: https://newscience.ac/jpm-healthcare-conference-2027/events#builders
+ -backers-biotech
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#builders-ba
  ckers-biotech
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-fund-or-fold-how-vcs-decide@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270115T010000Z
 DTEND:20270115T040000Z
 SUMMARY:Fund or Fold: How VCs Decide (G2C Ventures\, Jones Day and Third Co
  ast Foundry)
 DESCRIPTION:Thursday\, January 14\, 5:00 PM to 8:00 PM PT.\nAsk for a place
- \, the host decides\nSign up or ask on the page of G2C Ventures\, Jones Da
- y and Third Coast Foundry. Details: https://newscience.ac/jpm-healthcare-c
- onference-2027/events#fund-or-fold-how-vcs-decide
+ \, the host decides\nFree\nAdding this event does not reserve a place. Det
+ ails: https://newscience.ac/jpm-healthcare-conference-2027/events#fund-or-
+ fold-how-vcs-decide
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#fund-or-fol
  d-how-vcs-decide
 TRANSP:TRANSPARENT
@@ -2806,17 +2870,30 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-signal-or-noise-which-life-science-data-is-worth-paying-f
  or@newscience.ac
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270115T013000Z
 DTEND:20270115T040000Z
 SUMMARY:Signal or Noise? Which life science data is worth paying for? (Avin
  asi Labs and SoMa ProtoLab)
 DESCRIPTION:Thursday\, January 14\, 5:30 PM to 8:00 PM PT.\n1070 Bryant St\
- nTicket needed\nSign up or ask on the page of Avinasi Labs and SoMa ProtoL
- ab. Details: https://newscience.ac/jpm-healthcare-conference-2027/events#s
- ignal-or-noise-which-life-science-data-is-worth-paying-for
+ nTicket needed\nFrom $15\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#signal-or
+ -noise-which-life-science-data-is-worth-paying-for
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#signal-or-n
  oise-which-life-science-data-is-worth-paying-for
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-theophany-jpm-afterlight@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270115T040000Z
+DTEND:20270115T100000Z
+SUMMARY:Theophany: JPM Afterlight (Haus)
+DESCRIPTION:Thursday\, January 14\, 8:00 PM to 2:00 AM PT.\nTicket needed\n
+ From $35\nAdding this event does not reserve a place. Details: https://new
+ science.ac/jpm-healthcare-conference-2027/events#theophany-jpm-afterlight
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#theophany-j
+ pm-afterlight
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

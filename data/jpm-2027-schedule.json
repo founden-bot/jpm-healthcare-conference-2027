@@ -1,7 +1,7 @@
 {
  "source": "NewScience",
  "page": "https://newscience.ac/jpm-healthcare-conference-2027",
- "read_on": "2026-12-28",
+ "read_on": "2026-12-29",
  "conference": {
   "id": "jpm-healthcare-2027",
   "name": "J.P. Morgan Healthcare Conference 2027",
@@ -14,7 +14,479 @@
   "city": "San Francisco",
   "venue": "Westin St. Francis hotel"
  },
- "count": 109,
+ "count": 129,
+ "same_start": [
+  {
+   "starts_at": "2027-01-11T15:30:00.000Z",
+   "companies": [
+    "caredx",
+    "livanova",
+    "revvity",
+    "sanofi",
+    "transmedics"
+   ],
+   "jpm_agenda": {
+    "count": 5,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=a-m8Wvj.EReXRFj.NzUhFyn.nUS2ScX.uZGpLrD#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=caredx,livanova,revvity,sanofi,transmedics",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=caredx,livanova,revvity,sanofi,transmedics"
+   }
+  },
+  {
+   "starts_at": "2027-01-11T16:00:00.000Z",
+   "companies": [
+    "advancell",
+    "roche"
+   ],
+   "jpm_agenda": {
+    "count": 2,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=PLxSxHk.Ey7n_ir#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=advancell,roche",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=advancell,roche"
+   }
+  },
+  {
+   "starts_at": "2027-01-11T16:15:00.000Z",
+   "companies": [
+    "inspire-medical-systems",
+    "novartis",
+    "sarepta-therapeutics",
+    "telix-pharmaceuticals",
+    "vertex-pharmaceuticals"
+   ],
+   "jpm_agenda": {
+    "count": 5,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=c1YDMe4.kyiwgqd.3NUiWPE.u8cmkNp._TaOQ9x#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=inspire-medical-systems,novartis,sarepta-therapeutics,telix-pharmaceuticals,vertex-pharmaceuticals",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=inspire-medical-systems,novartis,sarepta-therapeutics,telix-pharmaceuticals,vertex-pharmaceuticals"
+   }
+  },
+  {
+   "starts_at": "2027-01-11T17:00:00.000Z",
+   "companies": [
+    "10x-genomics",
+    "bd",
+    "johnson-johnson",
+    "ptc-therapeutics"
+   ],
+   "jpm_agenda": {
+    "count": 4,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=ohKbH9M.XmV_9hW.qoMgG-J.WQ3bFM-#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=10x-genomics,bd,johnson-johnson,ptc-therapeutics",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=10x-genomics,bd,johnson-johnson,ptc-therapeutics"
+   }
+  },
+  {
+   "starts_at": "2027-01-11T17:45:00.000Z",
+   "companies": [
+    "innovage",
+    "resmed",
+    "west-pharmaceutical-services"
+   ],
+   "jpm_agenda": {
+    "count": 3,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=5zHRyka.HaEhJkH.o2dGCU6#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=innovage,resmed,west-pharmaceutical-services",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=innovage,resmed,west-pharmaceutical-services"
+   }
+  },
+  {
+   "starts_at": "2027-01-11T18:30:00.000Z",
+   "companies": [
+    "illumina",
+    "insulet",
+    "tempus-ai"
+   ],
+   "jpm_agenda": {
+    "count": 3,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=W8JOx3V.kesg6wn.D-w29GY#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=illumina,insulet,tempus-ai",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=illumina,insulet,tempus-ai"
+   }
+  },
+  {
+   "starts_at": "2027-01-11T19:15:00.000Z",
+   "companies": [
+    "alkermes",
+    "gilead-sciences"
+   ],
+   "jpm_agenda": {
+    "count": 2,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=bbuj-7I.xdDW6V3#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=alkermes,gilead-sciences",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=alkermes,gilead-sciences"
+   }
+  },
+  {
+   "starts_at": "2027-01-11T21:30:00.000Z",
+   "companies": [
+    "biogen",
+    "design-therapeutics",
+    "edwards-lifesciences",
+    "incyte",
+    "sab-bio"
+   ],
+   "jpm_agenda": {
+    "count": 5,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=JFQcmWy.CohXamo.pnDdy6B.hL9qwPu.z02SX5M#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=biogen,design-therapeutics,edwards-lifesciences,incyte,sab-bio",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=biogen,design-therapeutics,edwards-lifesciences,incyte,sab-bio"
+   }
+  },
+  {
+   "starts_at": "2027-01-11T22:15:00.000Z",
+   "companies": [
+    "definium-therapeutics",
+    "madrigal-pharmaceuticals",
+    "moderna",
+    "regeneron",
+    "replimune"
+   ],
+   "jpm_agenda": {
+    "count": 5,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=mrAC3dz.pRDrO3v.eJYCkDP.5BM9Lh-.gXzLE21#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=definium-therapeutics,madrigal-pharmaceuticals,moderna,regeneron,replimune",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=definium-therapeutics,madrigal-pharmaceuticals,moderna,regeneron,replimune"
+   }
+  },
+  {
+   "starts_at": "2027-01-11T23:00:00.000Z",
+   "companies": [
+    "baxter",
+    "united-therapeutics"
+   ],
+   "jpm_agenda": {
+    "count": 2,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=BQpaEp1.O-ryOEl#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=baxter,united-therapeutics",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=baxter,united-therapeutics"
+   }
+  },
+  {
+   "starts_at": "2027-01-12T00:30:00.000Z",
+   "companies": [
+    "jazz-pharmaceuticals",
+    "neogenomics",
+    "omada-health"
+   ],
+   "jpm_agenda": {
+    "count": 3,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=j4eCKKE.sgxAQXJ.owS9CPP#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=jazz-pharmaceuticals,neogenomics,omada-health",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=jazz-pharmaceuticals,neogenomics,omada-health"
+   }
+  },
+  {
+   "starts_at": "2027-01-12T15:30:00.000Z",
+   "companies": [
+    "ascentage-pharma",
+    "beone-medicines",
+    "gsk",
+    "waters",
+    "zimmer-biomet"
+   ],
+   "jpm_agenda": {
+    "count": 5,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=GeA8dU2.RtupiUT.55r7wRj.GAGwlAI.lXmhdNz#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=ascentage-pharma,beone-medicines,gsk,waters,zimmer-biomet",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=ascentage-pharma,beone-medicines,gsk,waters,zimmer-biomet"
+   }
+  },
+  {
+   "starts_at": "2027-01-12T17:00:00.000Z",
+   "companies": [
+    "alcon",
+    "chugai",
+    "mckesson",
+    "vera-therapeutics"
+   ],
+   "jpm_agenda": {
+    "count": 4,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=SXg95J6.RwKvhT0.WsIMdKN.2G9LCUm#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=alcon,chugai,mckesson,vera-therapeutics",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=alcon,chugai,mckesson,vera-therapeutics"
+   }
+  },
+  {
+   "starts_at": "2027-01-12T17:45:00.000Z",
+   "companies": [
+    "acadia-pharmaceuticals",
+    "medline",
+    "royalty-pharma",
+    "thermo-fisher-scientific"
+   ],
+   "jpm_agenda": {
+    "count": 4,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=C45tjuL.Oxn_eIF.MET7yzd._isJsKI#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=acadia-pharmaceuticals,medline,royalty-pharma,thermo-fisher-scientific",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=acadia-pharmaceuticals,medline,royalty-pharma,thermo-fisher-scientific"
+   }
+  },
+  {
+   "starts_at": "2027-01-12T21:30:00.000Z",
+   "companies": [
+    "absci",
+    "adarx-pharmaceuticals",
+    "ge-healthcare",
+    "goodrx",
+    "ingersoll-rand"
+   ],
+   "jpm_agenda": {
+    "count": 5,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=_6WmKwJ.gICiIWu.kKhcYMf.9hA0ME1.wep74Fe#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=absci,adarx-pharmaceuticals,ge-healthcare,goodrx,ingersoll-rand",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=absci,adarx-pharmaceuticals,ge-healthcare,goodrx,ingersoll-rand"
+   }
+  },
+  {
+   "starts_at": "2027-01-12T22:15:00.000Z",
+   "companies": [
+    "haemonetics",
+    "mbx-biosciences",
+    "septerna",
+    "takeda-pharmaceutical"
+   ],
+   "jpm_agenda": {
+    "count": 4,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=D4bCu2V.G3NeekJ.TN5vZF4.vLsfwnj#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=haemonetics,mbx-biosciences,septerna,takeda-pharmaceutical",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=haemonetics,mbx-biosciences,septerna,takeda-pharmaceutical"
+   }
+  },
+  {
+   "starts_at": "2027-01-12T23:00:00.000Z",
+   "companies": [
+    "glaukos",
+    "icu-medical",
+    "labcorp",
+    "viatris"
+   ],
+   "jpm_agenda": {
+    "count": 4,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=sIWwK_9.1UzbAiw.1CA12I0.0f1WHM4#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=glaukos,icu-medical,labcorp,viatris",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=glaukos,icu-medical,labcorp,viatris"
+   }
+  },
+  {
+   "starts_at": "2027-01-13T00:30:00.000Z",
+   "companies": [
+    "first-tracks-biotherapeutics",
+    "mettler-toledo-international",
+    "nanoscope-therapeutics"
+   ],
+   "jpm_agenda": {
+    "count": 3,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=pTKSKw8.LIzlL1T.5jaEEg7#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=first-tracks-biotherapeutics,mettler-toledo-international,nanoscope-therapeutics",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=first-tracks-biotherapeutics,mettler-toledo-international,nanoscope-therapeutics"
+   }
+  },
+  {
+   "starts_at": "2027-01-13T15:30:00.000Z",
+   "companies": [
+    "ceribell",
+    "gmr-solutions"
+   ],
+   "jpm_agenda": {
+    "count": 2,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=DG37C_G.iqS_U-K#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=ceribell,gmr-solutions",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=ceribell,gmr-solutions"
+   }
+  },
+  {
+   "starts_at": "2027-01-13T16:15:00.000Z",
+   "companies": [
+    "atricure",
+    "regenxbio",
+    "waystar"
+   ],
+   "jpm_agenda": {
+    "count": 3,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=0mAs8Wg.7KKBQya.0IsMw9B#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=atricure,regenxbio,waystar",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=atricure,regenxbio,waystar"
+   }
+  },
+  {
+   "starts_at": "2027-01-13T17:00:00.000Z",
+   "companies": [
+    "generate-biomedicines",
+    "legend-biotech"
+   ],
+   "jpm_agenda": {
+    "count": 2,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=oLoH1L8.TaJVFrn#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=generate-biomedicines,legend-biotech",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=generate-biomedicines,legend-biotech"
+   }
+  },
+  {
+   "starts_at": "2027-01-13T17:45:00.000Z",
+   "companies": [
+    "freenome",
+    "sellas-life-sciences"
+   ],
+   "jpm_agenda": {
+    "count": 2,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=qgFk0VF.jNhGs1M#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=freenome,sellas-life-sciences",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=freenome,sellas-life-sciences"
+   }
+  },
+  {
+   "starts_at": "2027-01-13T19:15:00.000Z",
+   "companies": [
+    "beam-therapeutics",
+    "eyepoint",
+    "grail"
+   ],
+   "jpm_agenda": {
+    "count": 3,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=3r_Bn8w.zncecO5.P-LFJyV#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=beam-therapeutics,eyepoint,grail",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=beam-therapeutics,eyepoint,grail"
+   }
+  },
+  {
+   "starts_at": "2027-01-13T21:30:00.000Z",
+   "companies": [
+    "butterfly-network",
+    "lumexa-imaging"
+   ],
+   "jpm_agenda": {
+    "count": 2,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=VLGIL90.36QEUUo#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=butterfly-network,lumexa-imaging",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=butterfly-network,lumexa-imaging"
+   }
+  },
+  {
+   "starts_at": "2027-01-13T22:15:00.000Z",
+   "companies": [
+    "4d-molecular-therapeutics",
+    "billiontoone"
+   ],
+   "jpm_agenda": {
+    "count": 2,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=P2WrOZd.TfgOnX7#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=4d-molecular-therapeutics,billiontoone",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=4d-molecular-therapeutics,billiontoone"
+   }
+  },
+  {
+   "starts_at": "2027-01-13T23:00:00.000Z",
+   "companies": [
+    "alphatec",
+    "beta-bionics",
+    "claris-biotherapeutics",
+    "minimed",
+    "opus-genetics"
+   ],
+   "jpm_agenda": {
+    "count": 5,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=KzXI-Fy.UUzKY2t.n_fyYMy.oEgeWP8.4FGUevm#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=alphatec,beta-bionics,claris-biotherapeutics,minimed,opus-genetics",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=alphatec,beta-bionics,claris-biotherapeutics,minimed,opus-genetics"
+   }
+  },
+  {
+   "starts_at": "2027-01-14T00:30:00.000Z",
+   "companies": [
+    "arnatar-therapeutics",
+    "embecta",
+    "neogen"
+   ],
+   "jpm_agenda": {
+    "count": 3,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=RshB2fj.f5TAdbd.FINnVCP#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=arnatar-therapeutics,embecta,neogen",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=arnatar-therapeutics,embecta,neogen"
+   }
+  },
+  {
+   "starts_at": "2027-01-14T01:15:00.000Z",
+   "companies": [
+    "alpha-tau-medical",
+    "precigen"
+   ],
+   "jpm_agenda": {
+    "count": 2,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=zkcRXPM.jDAl8t-#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=alpha-tau-medical,precigen",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=alpha-tau-medical,precigen"
+   }
+  },
+  {
+   "starts_at": "2027-01-14T17:00:00.000Z",
+   "companies": [
+    "climb-bio",
+    "cytek-biosciences",
+    "verastem-oncology"
+   ],
+   "jpm_agenda": {
+    "count": 3,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=KQJa1fg.FZkaQ8j.gBhFK_U#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=climb-bio,cytek-biosciences,verastem-oncology",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=climb-bio,cytek-biosciences,verastem-oncology"
+   }
+  },
+  {
+   "starts_at": "2027-01-14T17:45:00.000Z",
+   "companies": [
+    "hemab-therapeutics",
+    "palisade-bio"
+   ],
+   "jpm_agenda": {
+    "count": 2,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=3vtZDSd.w7E3fBW#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=hemab-therapeutics,palisade-bio",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=hemab-therapeutics,palisade-bio"
+   }
+  },
+  {
+   "starts_at": "2027-01-14T18:30:00.000Z",
+   "companies": [
+    "avita-medical",
+    "senseonics"
+   ],
+   "jpm_agenda": {
+    "count": 2,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=l_3KNij.jqT0-hb#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=avita-medical,senseonics",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=avita-medical,senseonics"
+   }
+  },
+  {
+   "starts_at": "2027-01-14T20:00:00.000Z",
+   "companies": [
+    "azenta",
+    "candel-therapeutics",
+    "clover-health",
+    "immunitybio"
+   ],
+   "jpm_agenda": {
+    "count": 4,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=kFxSU0N.Arq7sbE.2ukab4m.Y91VJrL#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=azenta,candel-therapeutics,clover-health,immunitybio",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=azenta,candel-therapeutics,clover-health,immunitybio"
+   }
+  },
+  {
+   "starts_at": "2027-01-14T20:15:00.000Z",
+   "companies": [
+    "everest-medicines",
+    "jcr-pharmaceuticals"
+   ],
+   "jpm_agenda": {
+    "count": 2,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=z9mLQxv.lDOnJWN#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=everest-medicines,jcr-pharmaceuticals",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=everest-medicines,jcr-pharmaceuticals"
+   }
+  }
+ ],
  "presenters": [
   {
    "slug": "caredx",
@@ -32,8 +504,29 @@
    "quote": "CareDx's management is scheduled to present on Monday, January 11, 2027, at 7:30 a.m. Pacific Time (10:30 a.m Eastern Time).",
    "source_url": "https://finance.yahoo.com/healthcare/articles/caredx-participate-45th-annual-j-210100755.html",
    "announced_on": "2026-12-10",
+   "agenda_code": "a-m8Wvj",
    "starts_at": "2027-01-11T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/caredx"
+  },
+  {
+   "slug": "livanova",
+   "company": "LivaNova",
+   "ticker": "LIVN",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes nerve stimulators for epilepsy and machines for heart surgery",
+   "day": "2027-01-11",
+   "time_pt": "07:30",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "livanova.com",
+   "quote": "will present a general business update at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco on Monday, Jan. 11, 2027, at 7:30 a.m. Pacific Standard Time.",
+   "source_url": "https://finance.yahoo.com/healthcare/articles/livanova-present-j-p-morgan-140000080.html",
+   "announced_on": "2026-12-28",
+   "agenda_code": "EReXRFj",
+   "starts_at": "2027-01-11T15:30:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/livanova"
   },
   {
    "slug": "revvity",
@@ -51,6 +544,7 @@
    "quote": "Revvity, Inc. (NYSE: RVTY) will present at the 45th annual J.P. Morgan Healthcare Conference on Monday, January 11, 2027 at 7:30 a.m. PT.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/revvity-present-j-p-morgan-130000488.html",
    "announced_on": "2026-12-15",
+   "agenda_code": "NzUhFyn",
    "starts_at": "2027-01-11T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/revvity"
   },
@@ -70,8 +564,29 @@
    "quote": "Belén Garijo, Chief Executive Officer will present at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco, on Monday, January 11th, 2027 at 7:30am PST.",
    "source_url": "https://www.sanofi.com/en/investors/broker-conferences/j-p-morgan-2027-healthcare-conference",
    "announced_on": null,
+   "agenda_code": "nUS2ScX",
    "starts_at": "2027-01-11T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/sanofi"
+  },
+  {
+   "slug": "transmedics",
+   "company": "TransMedics",
+   "ticker": "TMDX",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes systems that keep donor organs alive outside the body",
+   "day": "2027-01-11",
+   "time_pt": "07:30",
+   "end_pt": null,
+   "format": "fireside chat",
+   "speaker": null,
+   "webcast": "investors.transmedics.com",
+   "quote": "The presentation will take place on Monday, January 11, 2027, at 7:30 a.m. PT / 10:30 a.m. ET",
+   "source_url": "https://www.prnewswire.com/news-releases/transmedics-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302975457.html",
+   "announced_on": "2026-12-28",
+   "agenda_code": "uZGpLrD",
+   "starts_at": "2027-01-11T15:30:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/transmedics"
   },
   {
    "slug": "advancell",
@@ -89,6 +604,7 @@
    "quote": "today announced that Philina Lee, Ph.D., Chief Executive Officer, will present at the 45th Annual J.P. Morgan Healthcare Conference on Monday, January 11, 2027, at 8:00 a.m. PT, at the Westin St. Francis in San Francisco.",
    "source_url": "https://www.biospace.com/press-releases/advancell-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-10",
+   "agenda_code": "PLxSxHk",
    "starts_at": "2027-01-11T16:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/advancell"
   },
@@ -108,8 +624,29 @@
    "quote": "J.P. Morgan 2027 Healthcare Conference Investors January 11, 2027 at 08:00 PST | San Francisco, US",
    "source_url": "https://www.roche.com/investors",
    "announced_on": null,
+   "agenda_code": "Ey7n_ir",
    "starts_at": "2027-01-11T16:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/roche"
+  },
+  {
+   "slug": "inspire-medical-systems",
+   "company": "Inspire Medical Systems",
+   "ticker": "INSP",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes an implant that treats sleep apnea",
+   "day": "2027-01-11",
+   "time_pt": "08:15",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "investors.inspiresleep.com",
+   "quote": "announced today that its management team will present at the 45th Annual J.P. Morgan Healthcare Conference on Monday, January 11, 2027. Advertisement Inspire is scheduled to present at 11:15 a.m. Eastern Time.",
+   "source_url": "https://www.manilatimes.net/2026/12/29/tmt-newswire/globenewswire/inspire-medical-systems-inc-to-present-at-the-45th-annual-jp-morgan-healthcare-conference/2498377",
+   "announced_on": "2026-12-28",
+   "agenda_code": "c1YDMe4",
+   "starts_at": "2027-01-11T16:15:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/inspire-medical-systems"
   },
   {
    "slug": "novartis",
@@ -127,6 +664,7 @@
    "quote": "Novartis CEO, Vas Narasimhan, will present the company growth strategy at 8:15am PST on Monday, January 11.",
    "source_url": "https://www.novartis.com/events/jp-morgan-healthcare-conference-2027",
    "announced_on": null,
+   "agenda_code": "kyiwgqd",
    "starts_at": "2027-01-11T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/novartis"
   },
@@ -146,6 +684,7 @@
    "quote": "will present at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco, Calif. on Monday, Jan. 11, 2027, at 11:15 a.m. ET / 8:15 a.m. PT",
    "source_url": "https://www.biospace.com/press-releases/sarepta-therapeutics-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-17",
+   "agenda_code": "3NUiWPE",
    "starts_at": "2027-01-11T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/sarepta-therapeutics"
   },
@@ -165,6 +704,7 @@
    "quote": "Telix's presentation will take place on Monday, January 11 at 8:15 a.m. PST / 11:15 a.m. EST (3:15 a.m. AEDT on January 12).",
    "source_url": "https://www.prnewswire.com/apac/news-releases/telix-to-present-at-2027-jp-morgan-healthcare-conference-302972615.html",
    "announced_on": "2026-12-22",
+   "agenda_code": "u8cmkNp",
    "starts_at": "2027-01-11T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/telix-pharmaceuticals"
   },
@@ -184,8 +724,49 @@
    "quote": "today announced that Dr. Reshma Kewalramani, Chief Executive Officer and President, will present at the J.P. Morgan 2027 Healthcare Conference on Monday, January 11, 2027, at 11:15 a.m. ET/8:15 a.m. PT.",
    "source_url": "https://finviz.com/news/433339/vertex-to-present-at-the-jp-morgan-2027-healthcare-conference-on-january-11",
    "announced_on": "2026-12-14",
+   "agenda_code": "_TaOQ9x",
    "starts_at": "2027-01-11T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/vertex-pharmaceuticals"
+  },
+  {
+   "slug": "10x-genomics",
+   "company": "10x Genomics",
+   "ticker": "TXG",
+   "listing": null,
+   "field": "tools_services",
+   "does": "makes instruments that read the genes of single cells",
+   "day": "2027-01-11",
+   "time_pt": "09:00",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "investors.10xgenomics.com",
+   "quote": "Annual J.P. Morgan Healthcare Conference on Monday, January 11, at 9:00 a.m. Pacific Time.",
+   "source_url": "https://www.prnewswire.com/news-releases/10x-genomics-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302975394.html",
+   "announced_on": "2026-12-28",
+   "agenda_code": "ohKbH9M",
+   "starts_at": "2027-01-11T17:00:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/10x-genomics"
+  },
+  {
+   "slug": "bd",
+   "company": "BD",
+   "ticker": "BDX",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes syringes, infusion systems and other medical supplies",
+   "day": "2027-01-11",
+   "time_pt": "09:00",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "investors.bd.com",
+   "quote": "today announced that it will present at the J.P. Morgan 2027 Healthcare Conference on Monday, January 11, 2027, at 12:00 p.m. Eastern Time.",
+   "source_url": "https://www.prnewswire.com/news-releases/bd-to-present-at-the-jp-morgan-2027-healthcare-conference-302973125.html",
+   "announced_on": "2026-12-28",
+   "agenda_code": "XmV_9hW",
+   "starts_at": "2027-01-11T17:00:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/bd"
   },
   {
    "slug": "johnson-johnson",
@@ -203,6 +784,7 @@
    "quote": "Johnson & Johnson (NYSE: JNJ) will present at the 45th Annual J.P. Morgan Healthcare Conference on Monday, January 11th, 2027. Management will participate in a Fireside Chat at 12:00 p.m. Eastern Time.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-participate-45th-annual-210500230.html",
    "announced_on": "2026-12-09",
+   "agenda_code": "qoMgG-J",
    "starts_at": "2027-01-11T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/johnson-johnson"
   },
@@ -222,6 +804,7 @@
    "quote": "PTC Therapeutics, Inc. (NASDAQ: PTCT ) today announced that CEO Matthew B. Klein, M.D., will present at the 45 th Annual J.P. Morgan Healthcare Conference on Monday, Jan. 11, 2027, at 9 a.m. PST / 12 p.m. EST.",
    "source_url": "https://www.prnewswire.com/news-releases/ptc-therapeutics-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302970108.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "WQ3bFM-",
    "starts_at": "2027-01-11T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/ptc-therapeutics"
   },
@@ -241,8 +824,29 @@
    "quote": "The presentation will take place on Monday, January 11, 2027, at 9:30 am PT in the Mission Bay room on the 32 nd floor of The Westin St. Francis.",
    "source_url": "https://www.biospace.com/press-releases/catalym-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-17",
+   "agenda_code": "SJblIqB",
    "starts_at": "2027-01-11T17:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/catalym"
+  },
+  {
+   "slug": "innovage",
+   "company": "InnovAge",
+   "ticker": "INNV",
+   "listing": null,
+   "field": "care_insurance",
+   "does": "runs all-in-one care programs that keep frail older people at home",
+   "day": "2027-01-11",
+   "time_pt": "09:45",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": "Patrick Blair, CEO",
+   "webcast": null,
+   "quote": "today announced that CEO Patrick Blair will present at the 45th Annual J.P. Morgan Healthcare Conference on Monday, Jan. 11, 2027, at 9:45 a.m. (PT) / 12:45 p.m. (ET).",
+   "source_url": "https://www.manilatimes.net/2026/12/28/tmt-newswire/globenewswire/innovage-announces-participation-at-the-45th-annual-jp-morgan-healthcare-conference/2498191",
+   "announced_on": "2026-12-28",
+   "agenda_code": "5zHRyka",
+   "starts_at": "2027-01-11T17:45:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/innovage"
   },
   {
    "slug": "resmed",
@@ -260,6 +864,7 @@
    "quote": "will present at the 45th Annual J.P. Morgan Healthcare Conference on Monday, January 11, 2027, beginning at approximately 9:45 a.m. (Pacific Standard Time) in San Francisco, CA.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/resmed-announces-participation-45th-annual-210500868.html",
    "announced_on": "2026-12-14",
+   "agenda_code": "HaEhJkH",
    "starts_at": "2027-01-11T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/resmed"
   },
@@ -279,6 +884,7 @@
    "quote": "today announced that it will present at the JP Morgan Global Healthcare Conference on Monday, January 11, 2027, at 9:45 a.m. PST in San Francisco, California.",
    "source_url": "https://www.prnewswire.com/news-releases/west-to-participate-in-upcoming-investor-conference-302971126.html",
    "announced_on": "2026-12-18",
+   "agenda_code": "o2dGCU6",
    "starts_at": "2027-01-11T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/west-pharmaceutical-services"
   },
@@ -298,6 +904,7 @@
    "quote": "today announced that Jake Becraft, PhD, Co-founder and Chief Executive Officer, will present at the 45th Annual J.P. Morgan Healthcare Conference on Monday, January 11, 2027, at 10:00 am PT in San Francisco.",
    "source_url": "https://www.biospace.com/press-releases/strand-therapeutics-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": null,
+   "agenda_code": "CSmauvb",
    "starts_at": "2027-01-11T18:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/strand-therapeutics"
   },
@@ -317,6 +924,7 @@
    "quote": "45 th Annual J.P. Morgan Healthcare Conference on January 11, 2027 The presentation is scheduled for 10:30 am PT (01:30 pm ET), with a Q&A session to follow at approximately 10:50 am PT (01:50 pm ET).",
    "source_url": "https://www.prnewswire.com/news-releases/illumina-to-webcast-upcoming-investor-conference-302966980.html",
    "announced_on": "2026-12-14",
+   "agenda_code": "W8JOx3V",
    "starts_at": "2027-01-11T18:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/illumina"
   },
@@ -336,8 +944,49 @@
    "quote": "today announced that management will present at the J.P. Morgan 2027 Healthcare Conference in San Francisco on Monday, January 11, 2027, at 10:30 a.m. (Pacific Time).",
    "source_url": "https://www.biospace.com/press-releases/insulet-to-participate-in-the-j-p-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-14",
+   "agenda_code": "kesg6wn",
    "starts_at": "2027-01-11T18:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/insulet"
+  },
+  {
+   "slug": "tempus-ai",
+   "company": "Tempus AI",
+   "ticker": "TEM",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "sells genetic tests and uses AI on patient data to guide treatment",
+   "day": "2027-01-11",
+   "time_pt": "10:30",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": "Eric Lefkofsky, founder and CEO",
+   "webcast": "investors.tempus.com",
+   "quote": "Tempus Founder and CEO Eric Lefkofsky is scheduled to present and participate in a Q&A session on Monday, January 11, at 10:30 a.m. Pacific Time / 1:30 p.m. Eastern Time.",
+   "source_url": "https://investors.tempus.com/news/news-details/2026/Tempus-to-Present-at-the-2027-J-P--Morgan-Healthcare-Conference/default.aspx",
+   "announced_on": "2026-12-28",
+   "agenda_code": "D-w29GY",
+   "starts_at": "2027-01-11T18:30:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/tempus-ai"
+  },
+  {
+   "slug": "alkermes",
+   "company": "Alkermes",
+   "ticker": "ALKS",
+   "listing": null,
+   "field": "medicines",
+   "does": "makes medicines for schizophrenia, addiction and narcolepsy",
+   "day": "2027-01-11",
+   "time_pt": "11:15",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": "Blair Jackson, CEO",
+   "webcast": "alkermes.com",
+   "quote": "The presentation will take place on Monday, Jan. 11, 2027 at 11:15 a.m. PST (2:15 p.m. EST/7:15 p.m. GMT).",
+   "source_url": "https://www.biospace.com/press-releases/alkermes-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
+   "announced_on": "2026-12-28",
+   "agenda_code": "bbuj-7I",
+   "starts_at": "2027-01-11T19:15:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/alkermes"
   },
   {
    "slug": "gilead-sciences",
@@ -355,6 +1004,7 @@
    "quote": "J.P. Morgan 2027 Healthcare Conference on Monday, January 11, 2027 beginning at 11:15 AM Pacific Time",
    "source_url": "https://www.biospace.com/press-releases/gilead-sciences-to-present-at-upcoming-j-p-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-22",
+   "agenda_code": "xdDW6V3",
    "starts_at": "2027-01-11T19:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/gilead-sciences"
   },
@@ -374,6 +1024,7 @@
    "quote": "The webcast will be live on Monday, January 11, 2027, at 4:30 p.m. ET / 1:30 p.m. PT.",
    "source_url": "https://www.biopharmawatch.com/news/BIIB/biogen-present-jp-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-15",
+   "agenda_code": "JFQcmWy",
    "starts_at": "2027-01-11T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/biogen"
   },
@@ -393,6 +1044,7 @@
    "quote": "today announced that Pratik Shah, Ph.D., chairperson and chief executive officer, will present at the 45 th Annual J.P. Morgan Healthcare Conference on Monday, January 11, 2027, at 1:30 p.m. PT in San Francisco.",
    "source_url": "https://www.biospace.com/press-releases/design-therapeutics-to-present-at-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-08",
+   "agenda_code": "CohXamo",
    "starts_at": "2027-01-11T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/design-therapeutics"
   },
@@ -412,6 +1064,7 @@
    "quote": "Bernard Zovighian, chief executive officer, is scheduled to present at 1:30 p.m. PT on Monday, Jan 11.",
    "source_url": "https://finviz.com/news/434613/edwards-lifesciences-to-present-at-the-jp-morgan-healthcare-conference",
    "announced_on": "2026-12-17",
+   "agenda_code": "pnDdy6B",
    "starts_at": "2027-01-11T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/edwards-lifesciences"
   },
@@ -431,6 +1084,7 @@
    "quote": "announced today that it will present at the 45 th Annual J.P. Morgan Healthcare Conference on Monday, January 11, 2027 at 1:30 p.m. PT (4:30 p.m. ET).",
    "source_url": "https://finviz.com/news/435907/incyte-to-present-at-upcoming-investor-conference",
    "announced_on": "2026-12-22",
+   "agenda_code": "hL9qwPu",
    "starts_at": "2027-01-11T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/incyte"
   },
@@ -451,6 +1105,7 @@
    "source_url": "https://investingnews.com/sab-bio-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference/",
    "announced_on": "2026-12-08",
    "last_year_as": "SAB Biotherapeutics",
+   "agenda_code": "z02SX5M",
    "starts_at": "2027-01-11T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/sab-bio"
   },
@@ -471,6 +1126,7 @@
    "source_url": "https://www.biospace.com/press-releases/definium-therapeutics-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-15",
    "last_year_as": "Mind Medicine",
+   "agenda_code": "mrAC3dz",
    "starts_at": "2027-01-11T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/definium-therapeutics"
   },
@@ -490,6 +1146,7 @@
    "quote": "today announced that the company will participate in the J.P. Morgan 2027 Healthcare Conference on Monday, January 11, 2027, at 2:15 P.M. PST (5:15 P.M. ET).",
    "source_url": "https://finance.yahoo.com/healthcare/articles/madrigal-pharmaceuticals-present-j-p-130000238.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "pRDrO3v",
    "starts_at": "2027-01-11T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/madrigal-pharmaceuticals"
   },
@@ -509,6 +1166,7 @@
    "quote": "Moderna, Inc. (Nasdaq:MRNA), today announced it will present at the 45 th annual J.P. Morgan Healthcare Conference on Monday, January 11th at 5:15 p.m. ET / 2:15 p.m. PT.",
    "source_url": "https://www.biospace.com/press-releases/moderna-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-10",
+   "agenda_code": "eJYCkDP",
    "starts_at": "2027-01-11T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/moderna"
   },
@@ -528,8 +1186,30 @@
    "quote": "will webcast its presentation at the 45th Annual J.P. Morgan Healthcare Conference on Monday, January 11, 2027. The presentation is scheduled for 2:15 p.m. Pacific Time (5:15 p.m. Eastern Time)",
    "source_url": "https://finance.yahoo.com/healthcare/articles/regeneron-announces-presentation-45th-annual-210500254.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "5BM9Lh-",
    "starts_at": "2027-01-11T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/regeneron"
+  },
+  {
+   "slug": "replimune",
+   "company": "Replimune",
+   "ticker": "REPL",
+   "listing": null,
+   "field": "medicines",
+   "does": "develops viruses that attack tumors",
+   "day": "2027-01-11",
+   "time_pt": "14:15",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "replimune.com",
+   "quote": "Annual J.P. Morgan Healthcare Conference on Monday, January 11 at 5:15 PM ET.",
+   "source_url": "https://www.biospace.com/press-releases/replimune-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
+   "announced_on": "2026-12-28",
+   "last_year_as": "Replimune Group",
+   "agenda_code": "gXzLE21",
+   "starts_at": "2027-01-11T22:15:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/replimune"
   },
   {
    "slug": "baxter",
@@ -547,8 +1227,29 @@
    "quote": "J.P. Morgan Healthcare Conference January 11, 2027 3:00 PM PST",
    "source_url": "https://investor.baxter.com/investors/events-and-news/events/event-details/2027/JP-Morgan-Healthcare-Conference-2027-SYKVuZZS4H/default.aspx",
    "announced_on": null,
+   "agenda_code": "BQpaEp1",
    "starts_at": "2027-01-11T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/baxter"
+  },
+  {
+   "slug": "united-therapeutics",
+   "company": "United Therapeutics",
+   "ticker": "UTHR",
+   "listing": null,
+   "field": "medicines",
+   "does": "makes medicines for high blood pressure in the lungs and develops transplant organs",
+   "day": "2027-01-11",
+   "time_pt": "15:00",
+   "end_pt": "15:40",
+   "format": "presentation",
+   "speaker": "Michael Benkowitz, President and COO",
+   "webcast": "ir.unither.com",
+   "quote": "will provide a company overview and update on Monday, January 11, 2027, from 3:00 p.m. to 3:40 p.m., PST,",
+   "source_url": "https://www.biospace.com/press-releases/united-therapeutics-corporation-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
+   "announced_on": "2026-12-28",
+   "agenda_code": "O-ryOEl",
+   "starts_at": "2027-01-11T23:00:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/united-therapeutics"
   },
   {
    "slug": "tango-therapeutics",
@@ -566,6 +1267,7 @@
    "quote": "today announced that Malte Peters, M.D., President and Chief Executive Officer of Tango Therapeutics, is scheduled to deliver a corporate presentation at the 45 th Annual J.P. Morgan Healthcare Conference on Monday, January 11, 2027 at 3:45pm PST/6:45pm EST.",
    "source_url": "https://www.biospace.com/press-releases/tango-therapeutics-to-present-at-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-15",
+   "agenda_code": "0CNxyCO",
    "starts_at": "2027-01-11T23:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/tango-therapeutics"
   },
@@ -585,6 +1287,7 @@
    "quote": "is scheduled to deliver a corporate presentation at the 45th Annual J.P. Morgan Healthcare Conference on Monday, January 11, 2027 at 4:00 pm PST/7:00 pm EST.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/marengo-therapeutics-present-45th-annual-120000853.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "oGVEolW",
    "starts_at": "2027-01-12T00:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/marengo-therapeutics"
   },
@@ -604,8 +1307,29 @@
    "quote": "Renee Gala, president and chief executive officer of Jazz Pharmaceuticals, will provide an overview of the company's strategy and a business update on Monday, January 11, 2027, at 7:30 p.m. ET.",
    "source_url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302973065.html",
    "announced_on": "2026-12-21",
+   "agenda_code": "j4eCKKE",
    "starts_at": "2027-01-12T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/jazz-pharmaceuticals"
+  },
+  {
+   "slug": "neogenomics",
+   "company": "NeoGenomics",
+   "ticker": "NEO",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "runs laboratory tests that guide cancer treatment",
+   "day": "2027-01-11",
+   "time_pt": "16:30",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "ir.neogenomics.com",
+   "quote": "NeoGenomics’ management is scheduled to present and participate in a Q&A session on Monday, January 11, 2027, at 4:30 pm PT / 7:30 pm ET.",
+   "source_url": "https://www.biopharmawatch.com/news/NEO/neogenomics-jpm-healthcare-conference-participation",
+   "announced_on": "2026-12-28",
+   "agenda_code": "sgxAQXJ",
+   "starts_at": "2027-01-12T00:30:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/neogenomics"
   },
   {
    "slug": "omada-health",
@@ -623,6 +1347,7 @@
    "quote": "today announced that members of senior management will participate in the 45th Annual J.P. Morgan Healthcare Conference, taking place in San Francisco, including a presentation on Monday, Jan. 11, 2027 at 4:30 p.m. PST.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/omada-health-participate-j-p-140000853.html",
    "announced_on": "2026-12-16",
+   "agenda_code": "owS9CPP",
    "starts_at": "2027-01-12T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/omada-health"
   },
@@ -642,6 +1367,7 @@
    "quote": "45 th Annual J.P. Morgan Healthcare Conference Event: Corporate Presentation Date: Monday, January 11, 2027 Presentation Time: 5:15 p.m. PST",
    "source_url": "https://www.biospace.com/press-releases/avenzo-therapeutics-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-10",
+   "agenda_code": "8k55pFf",
    "starts_at": "2027-01-12T01:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/avenzo-therapeutics"
   },
@@ -661,6 +1387,7 @@
    "quote": "today announced that Iain Kilty, Sitryx’s Chief Executive Officer, will deliver a corporate presentation at the upcoming 45th Annual J.P. Morgan Healthcare Conference, on Monday, January 11, 2027, at 5:30 p.m. PT.",
    "source_url": "https://www.biospace.com/press-releases/sitryx-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-17",
+   "agenda_code": "Iql4gkr",
    "starts_at": "2027-01-12T01:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/sitryx"
   },
@@ -680,6 +1407,7 @@
    "quote": "January 11, 2027 45th JP Morgan Healthcare Conference P.Boulud, A. Fichet By Webcast & 1:1",
    "source_url": "https://www.biomerieux.com/corp/en/investors/calendar---contact.html",
    "announced_on": null,
+   "agenda_code": "XD2hxhI",
    "starts_at": null,
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/biomerieux"
   },
@@ -699,6 +1427,7 @@
    "quote": "Date: Tuesday, January 12, 2027 Time: 7:30 a.m. PT / 10:30 a.m. ET",
    "source_url": "https://finance.yahoo.com/healthcare/articles/ascentage-pharma-present-45th-annual-212100993.html",
    "announced_on": "2026-12-22",
+   "agenda_code": "GeA8dU2",
    "starts_at": "2027-01-12T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/ascentage-pharma"
   },
@@ -718,6 +1447,7 @@
    "quote": "today announced it will participate in the 45th Annual J.P. Morgan Healthcare Conference on Tuesday, January 12, 2027 with a presentation at 7:30 am PST.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/beone-medicines-present-45th-annual-110000739.html",
    "announced_on": "2026-12-22",
+   "agenda_code": "RtupiUT",
    "starts_at": "2027-01-12T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/beone-medicines"
   },
@@ -737,8 +1467,49 @@
    "quote": "Luke Miels, Chief Executive Officer, will attend the J.P. Morgan 2027 Healthcare Conference in San Francisco and participate in a fireside chat on Tuesday, 12 January 2027 at 7:30 AM PST (3:30 PM GMT).",
    "source_url": "https://www.gsk.com/en-gb/investors/speeches-and-presentations/",
    "announced_on": null,
+   "agenda_code": "55r7wRj",
    "starts_at": "2027-01-12T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/gsk"
+  },
+  {
+   "slug": "waters",
+   "company": "Waters",
+   "ticker": "WAT",
+   "listing": null,
+   "field": "tools_services",
+   "does": "makes laboratory instruments that analyze substances",
+   "day": "2027-01-12",
+   "time_pt": "07:30",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": "Udit Batra, President and CEO",
+   "webcast": "ir.waters.com",
+   "quote": "announced that Udit Batra, Ph.D., Waters President and Chief Executive Officer, will present at the J.P. Morgan 2027 Healthcare Conference on Tuesday, January 12, 2027, at 7:30 AM Pacific Time (10:30 AM Eastern Time).",
+   "source_url": "https://finance.yahoo.com/healthcare/articles/waters-corporation-present-j-p-210500535.html",
+   "announced_on": "2026-12-28",
+   "agenda_code": "GAGwlAI",
+   "starts_at": "2027-01-12T15:30:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/waters"
+  },
+  {
+   "slug": "zimmer-biomet",
+   "company": "Zimmer Biomet",
+   "ticker": "ZBH",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes artificial joints and surgical robots",
+   "day": "2027-01-12",
+   "time_pt": "07:30",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "investor.zimmerbiomet.com",
+   "quote": "today announced that members of the Zimmer Biomet management team will be presenting at the 45th Annual J.P. Morgan Healthcare Conference on Tuesday, January 12, 2027, at 7:30 a.m. PT (10:30 a.m. ET).",
+   "source_url": "https://www.prnewswire.com/news-releases/zimmer-biomet-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302975341.html",
+   "announced_on": "2026-12-28",
+   "agenda_code": "lXmhdNz",
+   "starts_at": "2027-01-12T15:30:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/zimmer-biomet"
   },
   {
    "slug": "angelini-pharma",
@@ -756,6 +1527,7 @@
    "quote": "will attend and present at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco, California, on Tuesday, January 12, 2027, at 8:00 a.m. PST.",
    "source_url": "https://www.manilatimes.net/2026/12/23/tmt-newswire/globenewswire/angelini-pharma-to-present-at-the-45th-annual-jp-morgan-healthcare-conference/2496646",
    "announced_on": "2026-12-23",
+   "agenda_code": "R9V9ZlF",
    "starts_at": "2027-01-12T16:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/angelini-pharma"
   },
@@ -775,8 +1547,29 @@
    "quote": "will present at the 45th Annual J.P. Morgan Healthcare Conference at 8:15 a.m. to 8:55 a.m. PST on Tuesday, Jan. 12, 2027.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/agilent-present-45th-annual-j-211500339.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "s55gTsh",
    "starts_at": "2027-01-12T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/agilent-technologies"
+  },
+  {
+   "slug": "alcon",
+   "company": "Alcon",
+   "ticker": "ALC",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes products for eye surgery and contact lenses",
+   "day": "2027-01-12",
+   "time_pt": "09:00",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": "David Endicott, CEO",
+   "webcast": "investor.alcon.com",
+   "quote": "CEO David Endicott will present at the 2027 J.P. Morgan Healthcare Conference on Tuesday, January 12, 2027, at 9:00 a.m. PST.",
+   "source_url": "https://www.biospace.com/press-releases/alcon-to-present-at-2027-annual-j-p-morgan-healthcare-conference",
+   "announced_on": "2026-12-28",
+   "agenda_code": "SXg95J6",
+   "starts_at": "2027-01-12T17:00:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/alcon"
   },
   {
    "slug": "chugai",
@@ -794,6 +1587,7 @@
    "quote": "45th Annual J.P. Morgan Healthcare Conference Jan 13, 2027 02:00 (JST)",
    "source_url": "https://www.chugai-pharm.co.jp/english/ir/reports_downloads/event/",
    "announced_on": null,
+   "agenda_code": "RwKvhT0",
    "starts_at": "2027-01-12T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/chugai"
   },
@@ -813,6 +1607,7 @@
    "quote": "45th Annual J.P. Morgan Healthcare Conference January 12, 2027 9:00 AM PT",
    "source_url": "https://investor.mckesson.com/events-and-presentations/event-details/2027/45th-Annual-JP-Morgan-Healthcare-Conference-2027-ES1gVu0UnM/default.aspx",
    "announced_on": null,
+   "agenda_code": "WsIMdKN",
    "starts_at": "2027-01-12T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/mckesson"
   },
@@ -832,6 +1627,7 @@
    "quote": "Date: Tuesday, January 12, 2027 Time: 9:00 AM PT",
    "source_url": "https://www.biospace.com/press-releases/vera-therapeutics-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-22",
+   "agenda_code": "2G9LCUm",
    "starts_at": "2027-01-12T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/vera-therapeutics"
   },
@@ -851,6 +1647,7 @@
    "quote": "Catherine Owen Adams, Chief Executive Officer, will represent the company during a session scheduled on Tuesday, January 12, 2027, at 9:45 a.m. Pacific Time / 12:45 p.m. Eastern Time.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/acadia-pharmaceuticals-present-45th-annual-210500433.html",
    "announced_on": "2026-12-22",
+   "agenda_code": "C45tjuL",
    "starts_at": "2027-01-12T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/acadia-pharmaceuticals"
   },
@@ -870,6 +1667,7 @@
    "quote": "today announced that Jim Boyle, chief executive officer, and Mike Drazin, chief financial officer, are scheduled to present at the J.P. Morgan 2027 Healthcare Conference in San Francisco on Tuesday, January 12, 2027, at 9:45am Pacific Standard Time (PST).",
    "source_url": "https://finviz.com/news/435742/medline-announces-participation-in-the-jp-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-21",
+   "agenda_code": "Oxn_eIF",
    "starts_at": "2027-01-12T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/medline"
   },
@@ -889,8 +1687,29 @@
    "quote": "Royalty Pharma at the 45th Annual J.P. Morgan Healthcare Conference 01/12/27 at 9:45am pst",
    "source_url": "https://www.royaltypharma.com/investors/events/",
    "announced_on": null,
+   "agenda_code": "MET7yzd",
    "starts_at": "2027-01-12T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/royalty-pharma"
+  },
+  {
+   "slug": "thermo-fisher-scientific",
+   "company": "Thermo Fisher Scientific",
+   "ticker": "TMO",
+   "listing": null,
+   "field": "tools_services",
+   "does": "supplies laboratories with instruments, materials and services",
+   "day": "2027-01-12",
+   "time_pt": "09:45",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": "Marc N. Casper, Chairman and CEO",
+   "webcast": "thermofisher.com",
+   "quote": "announced that Marc N. Casper, chairman and chief executive officer, will present at the J.P. Morgan 2027 Healthcare Conference on Tuesday, January 12, 2027, at 12:45 p.m. (ET).",
+   "source_url": "https://www.biospace.com/press-releases/thermo-fisher-scientific-to-present-at-the-j-p-morgan-2027-healthcare-conference",
+   "announced_on": "2026-12-28",
+   "agenda_code": "_isJsKI",
+   "starts_at": "2027-01-12T17:45:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/thermo-fisher-scientific"
   },
   {
    "slug": "secretome-therapeutics",
@@ -908,6 +1727,7 @@
    "quote": "Secretome Therapeutics' presentation is scheduled for Tuesday, January 12, 2027, from 10:00 AM to 10:25 AM Pacific Time, at The Westin St. Francis in San Francisco.",
    "source_url": "https://www.biospace.com/press-releases/secretome-therapeutics-to-present-at-the-2027-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-10",
+   "agenda_code": "ssb8FXa",
    "starts_at": "2027-01-12T18:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/secretome-therapeutics"
   },
@@ -927,6 +1747,7 @@
    "quote": "Danaher Corporation (NYSE: DHR ) announced that its President and Chief Executive Officer, Julie Sawyer Montgomery, will be presenting at the J.P. Morgan Healthcare Conference in San Francisco, California on Tuesday, January 12, 2027 at 10:30 a.m. PT.",
    "source_url": "https://www.prnewswire.com/news-releases/danaher-to-present-at-jp-morgan-healthcare-conference-302972000.html",
    "announced_on": "2026-12-21",
+   "agenda_code": "NRANwyD",
    "starts_at": "2027-01-12T18:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/danaher"
   },
@@ -946,6 +1767,7 @@
    "quote": "Fred Lowery, Chief Executive Officer, and Emmanuel Caprais, Chief Financial Officer, will present at J.P. Morgan's Healthcare Investor Conference on Tuesday, January 12, 2027, at 11:15 a.m. PST / 2:15 p.m. EST, at The Westin St. Francis hotel in San Francisco.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/henry-schein-participate-j-p-113000734.html",
    "announced_on": "2026-12-15",
+   "agenda_code": "1WIdjSK",
    "starts_at": "2027-01-12T19:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/henry-schein"
   },
@@ -965,6 +1787,7 @@
    "quote": "Absci management is scheduled to present on Tuesday, January 12th at 1:30 p.m. Pacific Time (4:30 p.m. Eastern Time).",
    "source_url": "https://finance.yahoo.com/healthcare/articles/absci-participate-j-p-morgan-130000530.html",
    "announced_on": "2026-12-21",
+   "agenda_code": "_6WmKwJ",
    "starts_at": "2027-01-12T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/absci"
   },
@@ -984,8 +1807,29 @@
    "quote": "today announced that Zhen Li, Ph.D., President and Chief Executive Officer, will present at the J.P. Morgan 2027 Healthcare Conference in San Francisco, CA on Tuesday, January 12, at 1:30 p.m. PT.",
    "source_url": "https://www.biospace.com/press-releases/adarx-pharmaceuticals-to-present-at-the-j-p-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-21",
+   "agenda_code": "gICiIWu",
    "starts_at": "2027-01-12T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/adarx-pharmaceuticals"
+  },
+  {
+   "slug": "ge-healthcare",
+   "company": "GE HealthCare",
+   "ticker": "GEHC",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes scanners and other medical imaging equipment",
+   "day": "2027-01-12",
+   "time_pt": "13:30",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "investor.gehealthcare.com",
+   "quote": "is announcing that members of its management team will present at the J.P. Morgan 2027 Healthcare Conference in San Francisco, CA on January 12, 2027, at 1:30 p.m. PT/4:30 p.m. ET/3:30 p.m. CT.",
+   "source_url": "https://www.biospace.com/press-releases/ge-healthcare-management-to-present-at-the-j-p-morgan-2027-healthcare-conference",
+   "announced_on": "2026-12-28",
+   "agenda_code": "kKhcYMf",
+   "starts_at": "2027-01-12T21:30:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/ge-healthcare"
   },
   {
    "slug": "goodrx",
@@ -1003,6 +1847,7 @@
    "quote": "will participate in a fireside chat at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco, CA on Tuesday, January 12, 2027 at 1:30 p.m. Pacific Time (4:30 p.m. Eastern Time).",
    "source_url": "https://finance.yahoo.com/healthcare/articles/goodrx-participate-45th-annual-j-210500028.html",
    "announced_on": "2026-12-15",
+   "agenda_code": "9hA0ME1",
    "starts_at": "2027-01-12T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/goodrx"
   },
@@ -1022,6 +1867,7 @@
    "quote": "will present at the J.P. Morgan 2027 Healthcare Conference on Tuesday, January 12, 2027, at 1:30 p.m. Pacific Time.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/ingersoll-rand-present-j-p-133000917.html",
    "announced_on": "2026-12-21",
+   "agenda_code": "wep74Fe",
    "starts_at": "2027-01-12T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/ingersoll-rand"
   },
@@ -1041,6 +1887,7 @@
    "quote": "Haemonetics Corporation (NYSE: HAE ) announced that Chris Simon, President and CEO, will present at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco on Tuesday, January 12, 2027 at 2:15 pm Pacific Time.",
    "source_url": "https://www.prnewswire.com/news-releases/haemonetics-to-present-at-45th-annual-jp-morgan-healthcare-conference-302974069.html",
    "announced_on": "2026-12-23",
+   "agenda_code": "D4bCu2V",
    "starts_at": "2027-01-12T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/haemonetics"
   },
@@ -1060,6 +1907,7 @@
    "quote": "Date: Tuesday, January 12, 2027 Format: Company presentation and 1x1 meetings Time: 2:15 p.m. PT / 5:15 p.m. ET",
    "source_url": "https://finviz.com/news/433525/mbx-biosciences-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-on-january-12",
    "announced_on": "2026-12-15",
+   "agenda_code": "G3NeekJ",
    "starts_at": "2027-01-12T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/mbx-biosciences"
   },
@@ -1079,6 +1927,7 @@
    "quote": "today announced that Jeffrey Finer, M.D., Ph.D., chief executive officer and co-founder of Septerna, will present at the 45th Annual J.P. Morgan Healthcare Conference on Tuesday, January 12, 2027, at 2:15 p.m. PT in San Francisco.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/septerna-present-45th-annual-j-210100936.html",
    "announced_on": "2026-12-22",
+   "agenda_code": "TN5vZF4",
    "starts_at": "2027-01-12T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/septerna"
   },
@@ -1098,6 +1947,7 @@
    "quote": "45th Annual J.P. Morgan Healthcare Conference (2:15 – 2:55pm PST on January 12, 2027)",
    "source_url": "https://www.takeda.com/investors/events/",
    "announced_on": null,
+   "agenda_code": "vLsfwnj",
    "starts_at": "2027-01-12T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/takeda-pharmaceutical"
   },
@@ -1117,6 +1967,7 @@
    "quote": "today announced that its management is scheduled to participate in the 45th Annual J.P. Morgan Healthcare Conference on Tuesday, January 12, 2027, at 3:00 p.m. PT in San Francisco, CA.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/glaukos-announces-participation-j-p-120000533.html",
    "announced_on": "2026-12-15",
+   "agenda_code": "sIWwK_9",
    "starts_at": "2027-01-12T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/glaukos"
   },
@@ -1136,6 +1987,7 @@
    "quote": "today announced that management will participate in the J.P. Morgan 2027 Healthcare Conference in San Francisco on Tuesday, January 12, 2027. The presentation will begin at 3:00 p.m. PT (6:00 p.m. ET)",
    "source_url": "https://finance.yahoo.com/healthcare/articles/icu-medical-participate-45th-annual-133000934.html",
    "announced_on": "2026-12-23",
+   "agenda_code": "1UzbAiw",
    "starts_at": "2027-01-12T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/icu-medical"
   },
@@ -1155,6 +2007,7 @@
    "quote": "announced today that the company will participate in a fireside chat at the 45th Annual J.P. Morgan Healthcare Conference on Tuesday, Jan. 12 at 3 p.m. PST.",
    "source_url": "https://www.prnewswire.com/news-releases/labcorp-to-speak-at-the-45th-annual-jp-morgan-healthcare-conference-302973692.html",
    "announced_on": "2026-12-23",
+   "agenda_code": "1CA12I0",
    "starts_at": "2027-01-12T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/labcorp"
   },
@@ -1174,6 +2027,7 @@
    "quote": "the Company will present at the 45 th Annual J.P. Morgan Healthcare Conference on Tuesday, Jan. 12, 2027. The Company's presentation and fireside chat will begin at 3 p.m. PT / 6 p.m. ET.",
    "source_url": "https://www.prnewswire.com/news-releases/viatris-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302969968.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "0f1WHM4",
    "starts_at": "2027-01-12T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/viatris"
   },
@@ -1193,6 +2047,7 @@
    "quote": "Ypsomed CEO Simon Michel will present on Tuesday, 12 January 2027, at 3:45 pm local time , at the Westin St. Francis Hotel.",
    "source_url": "https://www.ypsomed.com/en/investors/financial-calendar/financial-calendar-detail-page/45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": null,
+   "agenda_code": "qI_kqzz",
    "starts_at": "2027-01-12T23:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/ypsomed"
   },
@@ -1212,6 +2067,7 @@
    "quote": "today announced that Daniel Faga, president and chief executive officer, will present at the 45th Annual J.P. Morgan Healthcare Conference on Tuesday, Jan. 12, 2027 at 4:30pm PT / 7:30pm ET.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/first-tracks-biotherapeutics-present-45th-211500471.html",
    "announced_on": "2026-12-22",
+   "agenda_code": "pTKSKw8",
    "starts_at": "2027-01-13T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/first-tracks-biotherapeutics"
   },
@@ -1231,6 +2087,7 @@
    "quote": "45th Annual J.P. Morgan Healthcare Conference January 12, 2027 4:30 PM PT",
    "source_url": "https://investor.mt.com/events-and-presentations/event-details/2027/45th-Annual-JP-Morgan-Healthcare-Conference--2027-1m6grUVI2j/default.aspx",
    "announced_on": null,
+   "agenda_code": "LIzlL1T",
    "starts_at": "2027-01-13T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/mettler-toledo-international"
   },
@@ -1250,6 +2107,7 @@
    "quote": "Date & Time: Tuesday, January 12, 2027, 4:30 PM PT",
    "source_url": "https://finance.yahoo.com/healthcare/articles/nanoscope-therapeutics-present-45th-annual-120400024.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "5jaEEg7",
    "starts_at": "2027-01-13T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/nanoscope-therapeutics"
   },
@@ -1269,8 +2127,29 @@
    "quote": "today announced that it will present at the 2027 J.P. Morgan Healthcare Conference in San Francisco, California on Tuesday, Jan. 12, at 5:15 p.m. PST.",
    "source_url": "https://finviz.com/news/434649/alignment-healthcare-to-present-at-the-2027-jp-morgan-healthcare-conference",
    "announced_on": "2026-12-17",
+   "agenda_code": "hWPp4Cn",
    "starts_at": "2027-01-13T01:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/alignment-healthcare"
+  },
+  {
+   "slug": "ceribell",
+   "company": "Ceribell",
+   "ticker": "CBLL",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes a bedside brain monitor that detects seizures",
+   "day": "2027-01-13",
+   "time_pt": "07:30",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": "Jane Chao, co-founder and CEO",
+   "webcast": "investors.ceribell.com",
+   "quote": "The presentation will take place on Wednesday, January 13, 2027, at 7:30 am Pacific Standard Time / 10:30 am Eastern Standard Time.",
+   "source_url": "https://www.biospace.com/press-releases/ceribell-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference",
+   "announced_on": "2026-12-28",
+   "agenda_code": "DG37C_G",
+   "starts_at": "2027-01-13T15:30:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/ceribell"
   },
   {
    "slug": "gmr-solutions",
@@ -1289,6 +2168,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/gmr-solutions-inc-present-45th-213000014.html",
    "announced_on": "2026-12-21",
    "last_year_as": "Global Medical Response",
+   "agenda_code": "iqS_U-K",
    "starts_at": "2027-01-13T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/gmr-solutions"
   },
@@ -1308,6 +2188,7 @@
    "quote": "AtriCure's management is scheduled to present on Wednesday, January 13, 2027, at 8:15 a.m. Pacific Standard Time.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/atricure-participate-j-p-morgan-130000922.html",
    "announced_on": "2026-12-16",
+   "agenda_code": "0mAs8Wg",
    "starts_at": "2027-01-13T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/atricure"
   },
@@ -1327,8 +2208,29 @@
    "quote": "Date and Time: Wednesday, January 13, 2027 at 8:15 a.m. PT",
    "source_url": "https://www.prnewswire.com/news-releases/regenxbio-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302970197.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "7KKBQya",
    "starts_at": "2027-01-13T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/regenxbio"
+  },
+  {
+   "slug": "waystar",
+   "company": "Waystar",
+   "ticker": "WAY",
+   "listing": null,
+   "field": "care_insurance",
+   "does": "makes software for healthcare payments",
+   "day": "2027-01-13",
+   "time_pt": "08:15",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": "Matt Hawkins, CEO",
+   "webcast": "investors.waystar.com",
+   "quote": "today announced that Chief Executive Officer Matt Hawkins will present at the 45th Annual J.P. Morgan Healthcare Conference on Wednesday, January 13, 2027, at 8:15 a.m. PT.",
+   "source_url": "https://www.prnewswire.com/news-releases/waystar-to-present-at-45th-annual-jp-morgan-healthcare-conference-302975401.html",
+   "announced_on": "2026-12-28",
+   "agenda_code": "0IsMw9B",
+   "starts_at": "2027-01-13T16:15:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/waystar"
   },
   {
    "slug": "generate-biomedicines",
@@ -1346,6 +2248,7 @@
    "quote": "will present at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco on Wednesday, Jan. 13, 2027, at 9 a.m., PT.",
    "source_url": "https://www.manilatimes.net/2026/12/16/tmt-newswire/globenewswire/generate-biomedicines-to-present-at-the-45th-annual-jp-morgan-healthcare-conference/2490981",
    "announced_on": "2026-12-15",
+   "agenda_code": "oLoH1L8",
    "starts_at": "2027-01-13T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/generate-biomedicines"
   },
@@ -1365,6 +2268,7 @@
    "quote": "will provide the latest company updates at the 45th annual J.P. Morgan Healthcare Conference in San Francisco, CA, on Wednesday, January 13, 2027, at 9:00 a.m. PT.",
    "source_url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/legend-biotech-to-present-at-the-45th-annual-jp-morgan-healthcare-conference/2496181",
    "announced_on": "2026-12-22",
+   "agenda_code": "TaJVFrn",
    "starts_at": "2027-01-13T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/legend-biotech"
   },
@@ -1384,6 +2288,7 @@
    "quote": "Management will host a presentation from 9:45 to 10:25 am Pacific Time on Wednesday, Jan. 13, 2027.",
    "source_url": "https://www.biospace.com/press-releases/freenome-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-17",
+   "agenda_code": "qgFk0VF",
    "starts_at": "2027-01-13T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/freenome"
   },
@@ -1403,6 +2308,7 @@
    "quote": "Date: Wednesday, January 13, 2027 Time: 9:45 a.m. PT / 12:45 p.m. ET",
    "source_url": "https://finance.yahoo.com/healthcare/articles/sellas-life-sciences-present-45th-133500721.html",
    "announced_on": "2026-12-07",
+   "agenda_code": "jNhGs1M",
    "starts_at": "2027-01-13T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/sellas-life-sciences"
   },
@@ -1422,6 +2328,7 @@
    "quote": "The presentation will take place at The Westin St. Francis Hotel at 11:00am Pacific Time on Wednesday, January 13, 2027.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/element-biosciences-present-45th-annual-150000771.html",
    "announced_on": "2026-12-16",
+   "agenda_code": "UOapKFr",
    "starts_at": "2027-01-13T19:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/element-biosciences"
   },
@@ -1441,6 +2348,7 @@
    "quote": "today announced that John Evans, chief executive officer of Beam, will present at the 45th Annual J.P. Morgan Healthcare Conference on Wednesday, January 13, 2027, at 11:15 a.m. PT in San Francisco.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/beam-therapeutics-present-45th-annual-120000294.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "3r_Bn8w",
    "starts_at": "2027-01-13T19:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/beam-therapeutics"
   },
@@ -1460,6 +2368,7 @@
    "quote": "today announced that Jay S. Duker, M.D., President and Chief Executive Officer of EyePoint will present at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco on Wednesday, January 13, 2027 at 11:15 a.m. PT / 2:15 p.m. ET.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/eyepoint-present-45th-annual-j-120000401.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "zncecO5",
    "starts_at": "2027-01-13T19:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/eyepoint"
   },
@@ -1479,6 +2388,7 @@
    "quote": "GRAIL, Inc. (Nasdaq: GRAL ), a healthcare company whose mission is to detect cancer early when it can be cured, today announced that company management will present at the J.P. Morgan 2027 Healthcare Conference in San Francisco on Wednesday, Jan. 13 at 11:15 a.m. PT.",
    "source_url": "https://www.prnewswire.com/news-releases/grail-to-present-at-the-jp-morgan-2027-healthcare-conference-302971155.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "P-LFJyV",
    "starts_at": "2027-01-13T19:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/grail"
   },
@@ -1498,8 +2408,29 @@
    "quote": "Joseph DeVivo, President, Chief Executive Officer & Chairman; John Doherty, Executive Vice President & Chief Financial Officer; and Megan Carlson, Senior Vice President – Accounting & Finance, Chief Accounting Officer will host investor meetings and the Company will present on Wednesday, January 13, 2027 at 1:30 PM PST.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/butterfly-network-present-45th-annual-130000935.html",
    "announced_on": "2026-12-16",
+   "agenda_code": "VLGIL90",
    "starts_at": "2027-01-13T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/butterfly-network"
+  },
+  {
+   "slug": "lumexa-imaging",
+   "company": "Lumexa Imaging",
+   "ticker": "LMRI",
+   "listing": null,
+   "field": "care_insurance",
+   "does": "runs outpatient centers for medical scans in the US",
+   "day": "2027-01-13",
+   "time_pt": "13:30",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": "Caitlin Zulla, CEO and Tony Martin, CFO",
+   "webcast": "ir.lumexaimaging.com",
+   "quote": "announced today that Caitlin Zulla, CEO, and Tony Martin, CFO, will participate in the J.P. Morgan 2027 Healthcare Conference, being held in San Francisco, California, including a presentation at 1:30 pm PST on Wednesday, January 13, 2027.",
+   "source_url": "https://www.biospace.com/press-releases/lumexa-imaging-announces-participation-in-j-p-morgan-2027-healthcare-conference",
+   "announced_on": "2026-12-28",
+   "agenda_code": "36QEUUo",
+   "starts_at": "2027-01-13T21:30:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/lumexa-imaging"
   },
   {
    "slug": "4d-molecular-therapeutics",
@@ -1517,6 +2448,7 @@
    "quote": "45 th Annual J.P. Morgan Healthcare Conference : Wednesday, January 13, 2027; presentation at 2:15 p.m. PT",
    "source_url": "https://www.biospace.com/press-releases/4dmt-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-15",
+   "agenda_code": "P2WrOZd",
    "starts_at": "2027-01-13T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/4d-molecular-therapeutics"
   },
@@ -1536,6 +2468,7 @@
    "quote": "Management will present from 2:15pm to 2:55pm Pacific Time on Wednesday, January 13, 2027.",
    "source_url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/billiontoone-to-participate-in-the-45th-annual-jp-morgan-healthcare-conference/2496197",
    "announced_on": "2026-12-22",
+   "agenda_code": "TfgOnX7",
    "starts_at": "2027-01-13T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/billiontoone"
   },
@@ -1556,6 +2489,7 @@
    "source_url": "https://www.financialcontent.com/article/bizwire-2026-12-23-atec-to-participate-in-the-jp-morgan-45th-annual-healthcare-conference",
    "announced_on": "2026-12-23",
    "last_year_as": "Alphatec",
+   "agenda_code": "KzXI-Fy",
    "starts_at": "2027-01-13T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/alphatec"
   },
@@ -1575,6 +2509,7 @@
    "quote": "today announced that management will present at the 45th Annual J.P. Morgan Healthcare Conference on Wednesday, January 13, 2027, at 3:00 p.m. (Pacific Time).",
    "source_url": "https://finance.yahoo.com/healthcare/articles/beta-bionics-present-45th-annual-211100352.html",
    "announced_on": "2026-12-16",
+   "agenda_code": "UUzKY2t",
    "starts_at": "2027-01-13T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/beta-bionics"
   },
@@ -1594,6 +2529,7 @@
    "quote": "Date: Wednesday, January 13, 2027 Time: 3:00-3:25 p.m. PT",
    "source_url": "https://www.biospace.com/press-releases/claris-biotherapeutics-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-07",
+   "agenda_code": "n_fyYMy",
    "starts_at": "2027-01-13T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/claris-biotherapeutics"
   },
@@ -1613,6 +2549,7 @@
    "quote": "Que Dallara, Chief Executive Officer, will make a formal presentation on the company on Wednesday, January 13, 2027, at 3:00 p.m. PST.",
    "source_url": "https://www.prnewswire.com/news-releases/minimed-to-participate-in-jp-morgan-2027-healthcare-conference-302968637.html",
    "announced_on": "2026-12-16",
+   "agenda_code": "oEgeWP8",
    "starts_at": "2027-01-13T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/minimed"
   },
@@ -1632,6 +2569,7 @@
    "quote": "George Magrath, M.D., Chief Executive Officer, will present at the J.P. Morgan 2027 Healthcare Conference on Wednesday, January 13, 2027 at 3:00 p.m. PT.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/opus-genetics-present-j-p-120000051.html",
    "announced_on": "2026-12-08",
+   "agenda_code": "4FGUevm",
    "starts_at": "2027-01-13T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/opus-genetics"
   },
@@ -1651,6 +2589,7 @@
    "quote": "today announced that Emily M. Leproust, Ph.D., CEO and co-founder of Twist Bioscience, will present at the J.P. Morgan 2027 Healthcare Conference on Wednesday, January 13, 2027 at 3:45 pm Pacific Time in San Francisco.",
    "source_url": "https://finviz.com/news/434669/twist-bioscience-to-present-at-jp-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-17",
+   "agenda_code": "haHlIEk",
    "starts_at": "2027-01-13T23:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/twist-bioscience"
   },
@@ -1670,6 +2609,7 @@
    "quote": "The company presentation is scheduled for Wednesday, January 13, 2027, at 4:30 p.m. Pacific Time.",
    "source_url": "https://www.biospace.com/press-releases/arnatar-therapeutics-to-present-emerging-clinical-data-supporting-its-first-in-class-act-up1-protein-upregulation-platform-at-the-45th-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-09",
+   "agenda_code": "RshB2fj",
    "starts_at": "2027-01-14T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/arnatar-therapeutics"
   },
@@ -1689,6 +2629,7 @@
    "quote": "today announced that management will present at the J.P. Morgan Healthcare Conference in San Francisco on Wednesday, January 13, 2027, at 4:30 p.m. PT / 7:30 p.m. ET.",
    "source_url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/embecta-to-participate-at-the-jp-morgan-2027-healthcare-conference/2494015",
    "announced_on": "2026-12-17",
+   "agenda_code": "f5TAdbd",
    "starts_at": "2027-01-14T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/embecta"
   },
@@ -1708,6 +2649,7 @@
    "quote": "Mike Nassif, Neogen’s President and CEO, will present on Wednesday, January 13, 2027, at 4:30 p.m. Pacific time (7:30 p.m. Eastern time).",
    "source_url": "https://finviz.com/news/434241/neogen-to-participate-in-45th-annual-jp-morgan-healthcare-conference",
    "announced_on": "2026-12-16",
+   "agenda_code": "FINnVCP",
    "starts_at": "2027-01-14T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/neogen"
   },
@@ -1727,6 +2669,7 @@
    "quote": "Date: January 13, 2027 Time: 5:15PM PT – 5:55PM PT",
    "source_url": "https://www.biospace.com/press-releases/alpha-tau-to-present-at-the-j-p-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-15",
+   "agenda_code": "zkcRXPM",
    "starts_at": "2027-01-14T01:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/alpha-tau-medical"
   },
@@ -1746,6 +2689,7 @@
    "quote": "Dr. Sabzevari's company presentation is scheduled for Wednesday, January 13, 2027 at 5:15 PM PT.",
    "source_url": "https://www.prnewswire.com/news-releases/precigen-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302972355.html",
    "announced_on": "2026-12-21",
+   "agenda_code": "jDAl8t-",
    "starts_at": "2027-01-14T01:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/precigen"
   },
@@ -1765,6 +2709,7 @@
    "quote": "January 13, 2027 | San Francisco, USA J.P. Morgan 2027 Healthcare Conference January 11 – 13, 2027",
    "source_url": "https://www.fresenius.com/financial-calendar",
    "announced_on": null,
+   "agenda_code": "PnsNN1U",
    "starts_at": null,
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/fresenius"
   },
@@ -1784,6 +2729,7 @@
    "quote": "Jan 13, 2027 JP Morgan Global Healthcare Conference San Francisco",
    "source_url": "https://www.medacta.com/EN/financial-calendar",
    "announced_on": null,
+   "agenda_code": "oTXbzjV",
    "starts_at": null,
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/medacta-group"
   },
@@ -1803,8 +2749,29 @@
    "quote": "will present at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco on Thursday, January 14, 2027, at 8:15 am PT.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/kura-oncology-present-45th-annual-213400448.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "VrHmm-X",
    "starts_at": "2027-01-14T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/kura-oncology"
+  },
+  {
+   "slug": "climb-bio",
+   "company": "Climb Bio",
+   "ticker": "CLYM",
+   "listing": null,
+   "field": "medicines",
+   "does": "develops antibodies for immune diseases, including those of the kidney",
+   "day": "2027-01-14",
+   "time_pt": "09:00",
+   "end_pt": "09:40",
+   "format": "presentation",
+   "speaker": null,
+   "webcast": null,
+   "quote": "Annual J.P. Morgan Healthcare Conference Format: Presentation Date: Thursday, January 14 Time: 9:00 – 9:40 a.m. PST",
+   "source_url": "https://www.biospace.com/press-releases/climb-bio-to-present-at-45th-annual-j-p-morgan-healthcare-conference",
+   "announced_on": "2026-12-28",
+   "agenda_code": "KQJa1fg",
+   "starts_at": "2027-01-14T17:00:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/climb-bio"
   },
   {
    "slug": "cytek-biosciences",
@@ -1822,6 +2789,7 @@
    "quote": "CEO Wenbin Jiang and CFO William McCombe are scheduled to present on Thursday, January 14th, 2027, at 9:00 a.m. Pacific Time / 12:00 p.m. Eastern Time.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/cytek-biosciences-present-45th-annual-213000604.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "FZkaQ8j",
    "starts_at": "2027-01-14T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/cytek-biosciences"
   },
@@ -1841,6 +2809,7 @@
    "quote": "will present at the 45th Annual J.P. Morgan Healthcare Conference on Thursday, January 14, 2027, at 9:00 am PT in San Francisco, CA.",
    "source_url": "https://finance.yahoo.com/healthcare/articles/verastem-oncology-present-45th-annual-123000468.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "gBhFK_U",
    "starts_at": "2027-01-14T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/verastem-oncology"
   },
@@ -1861,6 +2830,7 @@
    "source_url": "https://www.biospace.com/press-releases/hemab-therapeutics-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-22",
    "last_year_as": "Hemab",
+   "agenda_code": "3vtZDSd",
    "starts_at": "2027-01-14T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/hemab-therapeutics"
   },
@@ -1880,6 +2850,7 @@
    "quote": "Date: Thursday, January 14, 2027 Time: 9:45–10:25 a.m. PT / 12:45–1:25 p.m. ET",
    "source_url": "https://www.biospace.com/press-releases/palisade-bio-to-present-pali-2108-clinical-progress-and-2027-priorities-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-17",
+   "agenda_code": "w7E3fBW",
    "starts_at": "2027-01-14T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/palisade-bio"
   },
@@ -1899,6 +2870,7 @@
    "quote": "today announced that Cary Vance, President and Chief Executive Officer, will present at the 45th Annual J.P. Morgan Healthcare Conference on Thursday, January 14, 2027, at 10.30 a.m. U.S. Pacific Time (Friday, January 15, 2027, at 5:30 a.m. Australian Eastern Daylight Time).",
    "source_url": "https://finance.yahoo.com/healthcare/articles/avita-medical-present-45th-annual-124500676.html",
    "announced_on": "2026-12-22",
+   "agenda_code": "l_3KNij",
    "starts_at": "2027-01-14T18:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/avita-medical"
   },
@@ -1918,6 +2890,7 @@
    "quote": "today announced that management will present at the J.P. Morgan 2027 Healthcare Conference in San Francisco on Thursday, January 14, 2027, at 10:30 a.m. (Pacific Time).",
    "source_url": "https://finance.yahoo.com/healthcare/articles/senseonics-holdings-inc-participate-j-210500227.html",
    "announced_on": "2026-12-17",
+   "agenda_code": "jqT0-hb",
    "starts_at": "2027-01-14T18:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/senseonics"
   },
@@ -1937,6 +2910,7 @@
    "quote": "will present at the 45th Annual J.P. Morgan Healthcare Conference on Thursday, January 14, 2027 at 11:15am PT in San Francisco.",
    "source_url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/ardelyx-to-present-at-the-45th-annual-jp-morgan-healthcare-conference/2496138",
    "announced_on": "2026-12-22",
+   "agenda_code": "u6a-Jif",
    "starts_at": "2027-01-14T19:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/ardelyx"
   },
@@ -1956,6 +2930,7 @@
    "quote": "45th Annual J.P. Morgan Healthcare Conference Presentation Date: Thursday, January 14, 2027 Presentation Time: 11:30am PT (2:30pm ET)",
    "source_url": "https://finance.yahoo.com/healthcare/articles/pharmaessentia-present-45th-annual-j-130000893.html",
    "announced_on": "2026-12-14",
+   "agenda_code": "i7x8vFG",
    "starts_at": "2027-01-14T19:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/pharmaessentia"
   },
@@ -1975,6 +2950,7 @@
    "quote": "Azenta, Inc. (Nasdaq: AZTA ) today announced Dr. Martin Madaus, Interim President and Chief Executive Officer, will present at the J.P. Morgan 2027 Healthcare Conference on Thursday, January 14, 2027, beginning at 12:00 pm Pacific Time.",
    "source_url": "https://www.prnewswire.com/news-releases/azenta-to-present-at-jp-morgan-2027-healthcare-conference-302972400.html",
    "announced_on": "2026-12-22",
+   "agenda_code": "kFxSU0N",
    "starts_at": "2027-01-14T20:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/azenta"
   },
@@ -1994,6 +2970,7 @@
    "quote": "Date / Time: Thursday, January 14, 2027, at 12:00 PM PST",
    "source_url": "https://finance.yahoo.com/healthcare/articles/candel-therapeutics-present-45th-annual-130500986.html",
    "announced_on": "2026-12-16",
+   "agenda_code": "Arq7sbE",
    "starts_at": "2027-01-14T20:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/candel-therapeutics"
   },
@@ -2013,6 +2990,7 @@
    "quote": "Chief Executive Officer, Andrew Toy, will present at the J.P. Morgan 2027 Healthcare Conference on Thursday, January 14, 2027, at 3:00 p.m. Eastern Time.",
    "source_url": "https://finviz.com/news/434409/clover-health-to-participate-in-upcoming-investor-conferences",
    "announced_on": "2026-12-16",
+   "agenda_code": "2ukab4m",
    "starts_at": "2027-01-14T20:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/clover-health"
   },
@@ -2032,6 +3010,7 @@
    "quote": "Date and Time: Thursday, January 14, 2027, 12:00-12:40 p.m. (PST)",
    "source_url": "https://finance.yahoo.com/healthcare/articles/immunitybio-founder-dr-patrick-soon-123000014.html",
    "announced_on": "2026-12-22",
+   "agenda_code": "Y91VJrL",
    "starts_at": "2027-01-14T20:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/immunitybio"
   },
@@ -2051,6 +3030,7 @@
    "quote": "Date: Thursday, January 14, 2027 Time: 12:15 p.m. PT",
    "source_url": "https://www.prnewswire.com/news-releases/everest-medicines-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302973595.html",
    "announced_on": "2026-12-22",
+   "agenda_code": "z9mLQxv",
    "starts_at": "2027-01-14T20:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/everest-medicines"
   },
@@ -2070,6 +3050,7 @@
    "quote": "Date: Thursday, January 14, 2027 Time: 12:15 p.m. PST",
    "source_url": "https://finance.yahoo.com/healthcare/articles/jcr-pharmaceuticals-present-45th-annual-143000451.html",
    "announced_on": "2026-12-22",
+   "agenda_code": "lDOnJWN",
    "starts_at": "2027-01-14T20:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/jcr-pharmaceuticals"
   },
@@ -2089,6 +3070,7 @@
    "quote": "LOTTE Biologics has been selected as an official presenting company at this year's conference and will deliver a presentation in the Asia-Pacific (APAC) Track at 2:15 p.m. on January 14 (local time).",
    "source_url": "https://www.prnewswire.com/news-releases/lotte-biologics-to-participate-in-the-2027-jp-morgan-healthcare-conference-302970147.html",
    "announced_on": "2026-12-16",
+   "agenda_code": "XlT4pqB",
    "starts_at": "2027-01-14T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/lotte-biologics"
   }
