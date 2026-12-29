@@ -505,6 +505,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/caredx-participate-45th-annual-j-210100755.html",
    "announced_on": "2026-12-10",
    "agenda_code": "a-m8Wvj",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/caredx"
   },
@@ -525,6 +526,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/livanova-present-j-p-morgan-140000080.html",
    "announced_on": "2026-12-28",
    "agenda_code": "EReXRFj",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/livanova"
   },
@@ -545,6 +547,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/revvity-present-j-p-morgan-130000488.html",
    "announced_on": "2026-12-15",
    "agenda_code": "NzUhFyn",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/revvity"
   },
@@ -565,6 +568,233 @@
    "source_url": "https://www.sanofi.com/en/investors/broker-conferences/j-p-morgan-2027-healthcare-conference",
    "announced_on": null,
    "agenda_code": "nUS2ScX",
+   "drugs_in_trials": [
+    {
+     "disease": "influenza",
+     "id": "influenza",
+     "drugs": 7
+    },
+    {
+     "disease": "COVID-19",
+     "id": "covid-19",
+     "drugs": 5
+    },
+    {
+     "disease": "multiple myeloma",
+     "id": "multiple-myeloma",
+     "drugs": 5
+    },
+    {
+     "disease": "RSV",
+     "id": "rsv",
+     "drugs": 5
+    },
+    {
+     "disease": "atopic dermatitis (eczema)",
+     "id": "atopic-dermatitis",
+     "drugs": 4
+    },
+    {
+     "disease": "hidradenitis suppurativa",
+     "id": "hidradenitis-suppurativa",
+     "drugs": 4
+    },
+    {
+     "disease": "FSGS (focal segmental glomerulosclerosis)",
+     "id": "fsgs",
+     "drugs": 3
+    },
+    {
+     "disease": "lupus",
+     "id": "lupus",
+     "drugs": 3
+    },
+    {
+     "disease": "type 1 diabetes",
+     "id": "type-1-diabetes",
+     "drugs": 3
+    },
+    {
+     "disease": "ulcerative colitis",
+     "id": "ulcerative-colitis",
+     "drugs": 3
+    },
+    {
+     "disease": "rheumatoid arthritis",
+     "id": "rheumatoid-arthritis",
+     "drugs": 3
+    },
+    {
+     "disease": "multiple sclerosis",
+     "id": "multiple-sclerosis",
+     "drugs": 2
+    },
+    {
+     "disease": "COPD",
+     "id": "copd",
+     "drugs": 2
+    },
+    {
+     "disease": "asthma",
+     "id": "asthma",
+     "drugs": 2
+    },
+    {
+     "disease": "nasal polyps",
+     "id": "nasal-polyps",
+     "drugs": 2
+    },
+    {
+     "disease": "Crohn's disease",
+     "id": "crohns-disease",
+     "drugs": 2
+    },
+    {
+     "disease": "hemophilia A",
+     "id": "hemophilia-a",
+     "drugs": 2
+    },
+    {
+     "disease": "pneumococcal disease",
+     "id": "pneumococcal-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "kidney transplant rejection",
+     "id": "kidney-transplant-rejection",
+     "drugs": 1
+    },
+    {
+     "disease": "celiac disease",
+     "id": "celiac-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "eosinophilic esophagitis",
+     "id": "eosinophilic-esophagitis",
+     "drugs": 1
+    },
+    {
+     "disease": "prurigo nodularis",
+     "id": "prurigo-nodularis",
+     "drugs": 1
+    },
+    {
+     "disease": "graft-versus-host disease",
+     "id": "graft-versus-host-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "hepatitis B",
+     "id": "hepatitis-b",
+     "drugs": 1
+    },
+    {
+     "disease": "CIDP",
+     "id": "cidp",
+     "drugs": 1
+    },
+    {
+     "disease": "hemophilia B",
+     "id": "hemophilia-b",
+     "drugs": 1
+    },
+    {
+     "disease": "Fabry disease",
+     "id": "fabry-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "Gaucher disease",
+     "id": "gaucher-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "immune thrombocytopenia",
+     "id": "immune-thrombocytopenia",
+     "drugs": 1
+    },
+    {
+     "disease": "sickle cell disease",
+     "id": "sickle-cell-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "Graves' disease",
+     "id": "graves-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "Pompe disease",
+     "id": "pompe-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "acne",
+     "id": "acne",
+     "drugs": 1
+    },
+    {
+     "disease": "systemic mastocytosis",
+     "id": "systemic-mastocytosis",
+     "drugs": 1
+    },
+    {
+     "disease": "alpha-1 antitrypsin deficiency",
+     "id": "alpha-1-antitrypsin-deficiency",
+     "drugs": 1
+    },
+    {
+     "disease": "Alzheimer's disease",
+     "id": "alzheimers-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "chronic spontaneous urticaria",
+     "id": "chronic-spontaneous-urticaria",
+     "drugs": 1
+    },
+    {
+     "disease": "geographic atrophy",
+     "id": "geographic-atrophy",
+     "drugs": 1
+    },
+    {
+     "disease": "PKU (phenylketonuria)",
+     "id": "pku",
+     "drugs": 1
+    },
+    {
+     "disease": "myotonic dystrophy",
+     "id": "myotonic-dystrophy",
+     "drugs": 1
+    },
+    {
+     "disease": "esophageal cancer",
+     "id": "esophageal-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "stomach cancer",
+     "id": "stomach-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "Stargardt disease",
+     "id": "stargardt-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "retinitis pigmentosa",
+     "id": "retinitis-pigmentosa",
+     "drugs": 1
+    },
+    {
+     "disease": "Usher syndrome",
+     "id": "usher-syndrome",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/sanofi"
   },
@@ -585,6 +815,7 @@
    "source_url": "https://www.prnewswire.com/news-releases/transmedics-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302975457.html",
    "announced_on": "2026-12-28",
    "agenda_code": "uZGpLrD",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/transmedics"
   },
@@ -605,6 +836,13 @@
    "source_url": "https://www.biospace.com/press-releases/advancell-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-10",
    "agenda_code": "PLxSxHk",
+   "drugs_in_trials": [
+    {
+     "disease": "prostate cancer",
+     "id": "prostate-cancer",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T16:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/advancell"
   },
@@ -625,6 +863,313 @@
    "source_url": "https://www.roche.com/investors",
    "announced_on": null,
    "agenda_code": "Ey7n_ir",
+   "drugs_in_trials": [
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 14
+    },
+    {
+     "disease": "breast cancer",
+     "id": "breast-cancer",
+     "drugs": 11
+    },
+    {
+     "disease": "colorectal cancer",
+     "id": "colorectal-cancer",
+     "drugs": 10
+    },
+    {
+     "disease": "ovarian cancer",
+     "id": "ovarian-cancer",
+     "drugs": 9
+    },
+    {
+     "disease": "multiple myeloma",
+     "id": "multiple-myeloma",
+     "drugs": 8
+    },
+    {
+     "disease": "multiple sclerosis",
+     "id": "multiple-sclerosis",
+     "drugs": 6
+    },
+    {
+     "disease": "kidney cancer",
+     "id": "kidney-cancer",
+     "drugs": 6
+    },
+    {
+     "disease": "pancreatic cancer",
+     "id": "pancreatic-cancer",
+     "drugs": 6
+    },
+    {
+     "disease": "type 2 diabetes",
+     "id": "type-2-diabetes",
+     "drugs": 5
+    },
+    {
+     "disease": "lupus",
+     "id": "lupus",
+     "drugs": 5
+    },
+    {
+     "disease": "obesity",
+     "id": "obesity",
+     "drugs": 4
+    },
+    {
+     "disease": "Alzheimer's disease",
+     "id": "alzheimers-disease",
+     "drugs": 4
+    },
+    {
+     "disease": "melanoma",
+     "id": "melanoma",
+     "drugs": 4
+    },
+    {
+     "disease": "soft tissue sarcoma",
+     "id": "soft-tissue-sarcoma",
+     "drugs": 4
+    },
+    {
+     "disease": "diabetic macular edema",
+     "id": "diabetic-macular-edema",
+     "drugs": 4
+    },
+    {
+     "disease": "liver cancer",
+     "id": "liver-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "prostate cancer",
+     "id": "prostate-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "ulcerative colitis",
+     "id": "ulcerative-colitis",
+     "drugs": 3
+    },
+    {
+     "disease": "lupus nephritis",
+     "id": "lupus-nephritis",
+     "drugs": 3
+    },
+    {
+     "disease": "esophageal cancer",
+     "id": "esophageal-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "follicular lymphoma",
+     "id": "follicular-lymphoma",
+     "drugs": 3
+    },
+    {
+     "disease": "diffuse large B-cell lymphoma",
+     "id": "diffuse-large-b-cell-lymphoma",
+     "drugs": 3
+    },
+    {
+     "disease": "hemophilia A",
+     "id": "hemophilia-a",
+     "drugs": 3
+    },
+    {
+     "disease": "head and neck cancer",
+     "id": "head-and-neck-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "geographic atrophy",
+     "id": "geographic-atrophy",
+     "drugs": 3
+    },
+    {
+     "disease": "Huntington's disease",
+     "id": "huntingtons-disease",
+     "drugs": 3
+    },
+    {
+     "disease": "stomach cancer",
+     "id": "stomach-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "MASH",
+     "id": "mash",
+     "drugs": 2
+    },
+    {
+     "disease": "acute myeloid leukemia (AML)",
+     "id": "acute-myeloid-leukemia",
+     "drugs": 2
+    },
+    {
+     "disease": "chronic lymphocytic leukemia (CLL)",
+     "id": "chronic-lymphocytic-leukemia",
+     "drugs": 2
+    },
+    {
+     "disease": "COPD",
+     "id": "copd",
+     "drugs": 2
+    },
+    {
+     "disease": "T-cell lymphoma",
+     "id": "t-cell-lymphoma",
+     "drugs": 2
+    },
+    {
+     "disease": "Parkinson's disease",
+     "id": "parkinsons-disease",
+     "drugs": 2
+    },
+    {
+     "disease": "Duchenne muscular dystrophy",
+     "id": "duchenne-muscular-dystrophy",
+     "drugs": 2
+    },
+    {
+     "disease": "spinal muscular atrophy",
+     "id": "spinal-muscular-atrophy",
+     "drugs": 2
+    },
+    {
+     "disease": "heart failure",
+     "id": "heart-failure",
+     "drugs": 1
+    },
+    {
+     "disease": "endometrial cancer",
+     "id": "endometrial-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "Crohn's disease",
+     "id": "crohns-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "atopic dermatitis (eczema)",
+     "id": "atopic-dermatitis",
+     "drugs": 1
+    },
+    {
+     "disease": "rheumatoid arthritis",
+     "id": "rheumatoid-arthritis",
+     "drugs": 1
+    },
+    {
+     "disease": "ARDS (acute respiratory distress syndrome)",
+     "id": "ards",
+     "drugs": 1
+    },
+    {
+     "disease": "acute lymphoblastic leukemia (ALL)",
+     "id": "acute-lymphoblastic-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "chronic myeloid leukemia (CML)",
+     "id": "chronic-myeloid-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "myelodysplastic syndromes",
+     "id": "myelodysplastic-syndromes",
+     "drugs": 1
+    },
+    {
+     "disease": "neuroblastoma",
+     "id": "neuroblastoma",
+     "drugs": 1
+    },
+    {
+     "disease": "thyroid cancer",
+     "id": "thyroid-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "influenza",
+     "id": "influenza",
+     "drugs": 1
+    },
+    {
+     "disease": "small cell lung cancer",
+     "id": "small-cell-lung-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "membranous nephropathy",
+     "id": "membranous-nephropathy",
+     "drugs": 1
+    },
+    {
+     "disease": "mantle cell lymphoma",
+     "id": "mantle-cell-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "PNH (paroxysmal nocturnal hemoglobinuria)",
+     "id": "pnh",
+     "drugs": 1
+    },
+    {
+     "disease": "IgA nephropathy",
+     "id": "iga-nephropathy",
+     "drugs": 1
+    },
+    {
+     "disease": "myopia",
+     "id": "myopia",
+     "drugs": 1
+    },
+    {
+     "disease": "von Willebrand disease",
+     "id": "von-willebrand-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "Leber congenital amaurosis",
+     "id": "leber-congenital-amaurosis",
+     "drugs": 1
+    },
+    {
+     "disease": "neuromyelitis optica",
+     "id": "neuromyelitis-optica",
+     "drugs": 1
+    },
+    {
+     "disease": "triple-negative breast cancer",
+     "id": "triple-negative-breast-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "coronary artery disease",
+     "id": "coronary-artery-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "Pompe disease",
+     "id": "pompe-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "bladder cancer",
+     "id": "bladder-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "nasopharyngeal cancer",
+     "id": "nasopharyngeal-cancer",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T16:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/roche"
   },
@@ -645,6 +1190,7 @@
    "source_url": "https://www.manilatimes.net/2026/12/29/tmt-newswire/globenewswire/inspire-medical-systems-inc-to-present-at-the-45th-annual-jp-morgan-healthcare-conference/2498377",
    "announced_on": "2026-12-28",
    "agenda_code": "c1YDMe4",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/inspire-medical-systems"
   },
@@ -665,6 +1211,413 @@
    "source_url": "https://www.novartis.com/events/jp-morgan-healthcare-conference-2027",
    "announced_on": null,
    "agenda_code": "kyiwgqd",
+   "drugs_in_trials": [
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 14
+    },
+    {
+     "disease": "breast cancer",
+     "id": "breast-cancer",
+     "drugs": 13
+    },
+    {
+     "disease": "prostate cancer",
+     "id": "prostate-cancer",
+     "drugs": 9
+    },
+    {
+     "disease": "colorectal cancer",
+     "id": "colorectal-cancer",
+     "drugs": 9
+    },
+    {
+     "disease": "melanoma",
+     "id": "melanoma",
+     "drugs": 6
+    },
+    {
+     "disease": "triple-negative breast cancer",
+     "id": "triple-negative-breast-cancer",
+     "drugs": 6
+    },
+    {
+     "disease": "multiple sclerosis",
+     "id": "multiple-sclerosis",
+     "drugs": 5
+    },
+    {
+     "disease": "rheumatoid arthritis",
+     "id": "rheumatoid-arthritis",
+     "drugs": 5
+    },
+    {
+     "disease": "coronary artery disease",
+     "id": "coronary-artery-disease",
+     "drugs": 4
+    },
+    {
+     "disease": "lupus",
+     "id": "lupus",
+     "drugs": 4
+    },
+    {
+     "disease": "chronic kidney disease",
+     "id": "chronic-kidney-disease",
+     "drugs": 4
+    },
+    {
+     "disease": "acute lymphoblastic leukemia (ALL)",
+     "id": "acute-lymphoblastic-leukemia",
+     "drugs": 4
+    },
+    {
+     "disease": "small cell lung cancer",
+     "id": "small-cell-lung-cancer",
+     "drugs": 4
+    },
+    {
+     "disease": "malaria",
+     "id": "malaria",
+     "drugs": 4
+    },
+    {
+     "disease": "myelodysplastic syndromes",
+     "id": "myelodysplastic-syndromes",
+     "drugs": 4
+    },
+    {
+     "disease": "high blood pressure",
+     "id": "high-blood-pressure",
+     "drugs": 3
+    },
+    {
+     "disease": "IgA nephropathy",
+     "id": "iga-nephropathy",
+     "drugs": 3
+    },
+    {
+     "disease": "geographic atrophy",
+     "id": "geographic-atrophy",
+     "drugs": 3
+    },
+    {
+     "disease": "chronic myeloid leukemia (CML)",
+     "id": "chronic-myeloid-leukemia",
+     "drugs": 3
+    },
+    {
+     "disease": "diffuse large B-cell lymphoma",
+     "id": "diffuse-large-b-cell-lymphoma",
+     "drugs": 3
+    },
+    {
+     "disease": "pancreatic cancer",
+     "id": "pancreatic-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "sickle cell disease",
+     "id": "sickle-cell-disease",
+     "drugs": 3
+    },
+    {
+     "disease": "asthma",
+     "id": "asthma",
+     "drugs": 3
+    },
+    {
+     "disease": "mesothelioma",
+     "id": "mesothelioma",
+     "drugs": 3
+    },
+    {
+     "disease": "atopic dermatitis (eczema)",
+     "id": "atopic-dermatitis",
+     "drugs": 3
+    },
+    {
+     "disease": "acute myeloid leukemia (AML)",
+     "id": "acute-myeloid-leukemia",
+     "drugs": 3
+    },
+    {
+     "disease": "nasopharyngeal cancer",
+     "id": "nasopharyngeal-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "high cholesterol",
+     "id": "high-cholesterol",
+     "drugs": 2
+    },
+    {
+     "disease": "high lipoprotein(a)",
+     "id": "high-lipoprotein-a",
+     "drugs": 2
+    },
+    {
+     "disease": "atrial fibrillation",
+     "id": "atrial-fibrillation",
+     "drugs": 2
+    },
+    {
+     "disease": "lupus nephritis",
+     "id": "lupus-nephritis",
+     "drugs": 2
+    },
+    {
+     "disease": "Sjögren's syndrome",
+     "id": "sjogrens-syndrome",
+     "drugs": 2
+    },
+    {
+     "disease": "systemic sclerosis (scleroderma)",
+     "id": "systemic-sclerosis",
+     "drugs": 2
+    },
+    {
+     "disease": "myasthenia gravis",
+     "id": "myasthenia-gravis",
+     "drugs": 2
+    },
+    {
+     "disease": "follicular lymphoma",
+     "id": "follicular-lymphoma",
+     "drugs": 2
+    },
+    {
+     "disease": "Alzheimer's disease",
+     "id": "alzheimers-disease",
+     "drugs": 2
+    },
+    {
+     "disease": "glioblastoma",
+     "id": "glioblastoma",
+     "drugs": 2
+    },
+    {
+     "disease": "thyroid cancer",
+     "id": "thyroid-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "psoriatic arthritis",
+     "id": "psoriatic-arthritis",
+     "drugs": 2
+    },
+    {
+     "disease": "ovarian cancer",
+     "id": "ovarian-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "T-cell lymphoma",
+     "id": "t-cell-lymphoma",
+     "drugs": 2
+    },
+    {
+     "disease": "schizophrenia",
+     "id": "schizophrenia",
+     "drugs": 2
+    },
+    {
+     "disease": "bladder cancer",
+     "id": "bladder-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "Graves' disease",
+     "id": "graves-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "thyroid eye disease",
+     "id": "thyroid-eye-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "chronic spontaneous urticaria",
+     "id": "chronic-spontaneous-urticaria",
+     "drugs": 1
+    },
+    {
+     "disease": "food allergy",
+     "id": "food-allergy",
+     "drugs": 1
+    },
+    {
+     "disease": "hidradenitis suppurativa",
+     "id": "hidradenitis-suppurativa",
+     "drugs": 1
+    },
+    {
+     "disease": "stroke",
+     "id": "stroke",
+     "drugs": 1
+    },
+    {
+     "disease": "immune thrombocytopenia",
+     "id": "immune-thrombocytopenia",
+     "drugs": 1
+    },
+    {
+     "disease": "C3 glomerulopathy",
+     "id": "c3-glomerulopathy",
+     "drugs": 1
+    },
+    {
+     "disease": "PNH (paroxysmal nocturnal hemoglobinuria)",
+     "id": "pnh",
+     "drugs": 1
+    },
+    {
+     "disease": "wet macular degeneration",
+     "id": "wet-macular-degeneration",
+     "drugs": 1
+    },
+    {
+     "disease": "polycystic kidney disease",
+     "id": "polycystic-kidney-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "Huntington's disease",
+     "id": "huntingtons-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "myelofibrosis",
+     "id": "myelofibrosis",
+     "drugs": 1
+    },
+    {
+     "disease": "Alport syndrome",
+     "id": "alport-syndrome",
+     "drugs": 1
+    },
+    {
+     "disease": "FSGS (focal segmental glomerulosclerosis)",
+     "id": "fsgs",
+     "drugs": 1
+    },
+    {
+     "disease": "type 2 diabetes",
+     "id": "type-2-diabetes",
+     "drugs": 1
+    },
+    {
+     "disease": "progressive supranuclear palsy",
+     "id": "progressive-supranuclear-palsy",
+     "drugs": 1
+    },
+    {
+     "disease": "frontotemporal dementia",
+     "id": "frontotemporal-dementia",
+     "drugs": 1
+    },
+    {
+     "disease": "spinal muscular atrophy",
+     "id": "spinal-muscular-atrophy",
+     "drugs": 1
+    },
+    {
+     "disease": "psoriasis",
+     "id": "psoriasis",
+     "drugs": 1
+    },
+    {
+     "disease": "ulcerative colitis",
+     "id": "ulcerative-colitis",
+     "drugs": 1
+    },
+    {
+     "disease": "endometrial cancer",
+     "id": "endometrial-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "chronic lymphocytic leukemia (CLL)",
+     "id": "chronic-lymphocytic-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "myositis",
+     "id": "myositis",
+     "drugs": 1
+    },
+    {
+     "disease": "sepsis",
+     "id": "sepsis",
+     "drugs": 1
+    },
+    {
+     "disease": "membranous nephropathy",
+     "id": "membranous-nephropathy",
+     "drugs": 1
+    },
+    {
+     "disease": "vitiligo",
+     "id": "vitiligo",
+     "drugs": 1
+    },
+    {
+     "disease": "pulmonary arterial hypertension",
+     "id": "pulmonary-arterial-hypertension",
+     "drugs": 1
+    },
+    {
+     "disease": "dengue",
+     "id": "dengue",
+     "drugs": 1
+    },
+    {
+     "disease": "retinitis pigmentosa",
+     "id": "retinitis-pigmentosa",
+     "drugs": 1
+    },
+    {
+     "disease": "soft tissue sarcoma",
+     "id": "soft-tissue-sarcoma",
+     "drugs": 1
+    },
+    {
+     "disease": "stomach cancer",
+     "id": "stomach-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "cutaneous squamous cell carcinoma",
+     "id": "cutaneous-squamous-cell-carcinoma",
+     "drugs": 1
+    },
+    {
+     "disease": "esophageal cancer",
+     "id": "esophageal-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "head and neck cancer",
+     "id": "head-and-neck-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "kidney cancer",
+     "id": "kidney-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "Merkel cell carcinoma",
+     "id": "merkel-cell-carcinoma",
+     "drugs": 1
+    },
+    {
+     "disease": "heart failure",
+     "id": "heart-failure",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/novartis"
   },
@@ -685,6 +1638,28 @@
    "source_url": "https://www.biospace.com/press-releases/sarepta-therapeutics-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-17",
    "agenda_code": "3NUiWPE",
+   "drugs_in_trials": [
+    {
+     "disease": "Duchenne muscular dystrophy",
+     "id": "duchenne-muscular-dystrophy",
+     "drugs": 2
+    },
+    {
+     "disease": "myotonic dystrophy",
+     "id": "myotonic-dystrophy",
+     "drugs": 1
+    },
+    {
+     "disease": "FSHD (facioscapulohumeral muscular dystrophy)",
+     "id": "fshd",
+     "drugs": 1
+    },
+    {
+     "disease": "Huntington's disease",
+     "id": "huntingtons-disease",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/sarepta-therapeutics"
   },
@@ -705,6 +1680,23 @@
    "source_url": "https://www.prnewswire.com/apac/news-releases/telix-to-present-at-2027-jp-morgan-healthcare-conference-302972615.html",
    "announced_on": "2026-12-22",
    "agenda_code": "u8cmkNp",
+   "drugs_in_trials": [
+    {
+     "disease": "prostate cancer",
+     "id": "prostate-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "kidney cancer",
+     "id": "kidney-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "glioblastoma",
+     "id": "glioblastoma",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/telix-pharmaceuticals"
   },
@@ -725,6 +1717,83 @@
    "source_url": "https://finviz.com/news/433339/vertex-to-present-at-the-jp-morgan-2027-healthcare-conference-on-january-11",
    "announced_on": "2026-12-14",
    "agenda_code": "_TaOQ9x",
+   "drugs_in_trials": [
+    {
+     "disease": "cystic fibrosis",
+     "id": "cystic-fibrosis",
+     "drugs": 6
+    },
+    {
+     "disease": "type 1 diabetes",
+     "id": "type-1-diabetes",
+     "drugs": 3
+    },
+    {
+     "disease": "diabetic nerve pain",
+     "id": "diabetic-nerve-pain",
+     "drugs": 2
+    },
+    {
+     "disease": "IgA nephropathy",
+     "id": "iga-nephropathy",
+     "drugs": 1
+    },
+    {
+     "disease": "membranous nephropathy",
+     "id": "membranous-nephropathy",
+     "drugs": 1
+    },
+    {
+     "disease": "immune thrombocytopenia",
+     "id": "immune-thrombocytopenia",
+     "drugs": 1
+    },
+    {
+     "disease": "lupus",
+     "id": "lupus",
+     "drugs": 1
+    },
+    {
+     "disease": "lupus nephritis",
+     "id": "lupus-nephritis",
+     "drugs": 1
+    },
+    {
+     "disease": "myasthenia gravis",
+     "id": "myasthenia-gravis",
+     "drugs": 1
+    },
+    {
+     "disease": "beta thalassemia",
+     "id": "beta-thalassemia",
+     "drugs": 1
+    },
+    {
+     "disease": "sickle cell disease",
+     "id": "sickle-cell-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "polycystic kidney disease",
+     "id": "polycystic-kidney-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "myotonic dystrophy",
+     "id": "myotonic-dystrophy",
+     "drugs": 1
+    },
+    {
+     "disease": "chronic kidney disease",
+     "id": "chronic-kidney-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "narcolepsy",
+     "id": "narcolepsy",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/vertex-pharmaceuticals"
   },
@@ -734,7 +1803,7 @@
    "ticker": "TXG",
    "listing": null,
    "field": "tools_services",
-   "does": "makes instruments that read the genes of single cells",
+   "does": "makes instruments that show which genes are active in single cells",
    "day": "2027-01-11",
    "time_pt": "09:00",
    "end_pt": null,
@@ -745,6 +1814,7 @@
    "source_url": "https://www.prnewswire.com/news-releases/10x-genomics-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302975394.html",
    "announced_on": "2026-12-28",
    "agenda_code": "ohKbH9M",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/10x-genomics"
   },
@@ -765,6 +1835,7 @@
    "source_url": "https://www.prnewswire.com/news-releases/bd-to-present-at-the-jp-morgan-2027-healthcare-conference-302973125.html",
    "announced_on": "2026-12-28",
    "agenda_code": "XmV_9hW",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/bd"
   },
@@ -785,6 +1856,233 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-participate-45th-annual-210500230.html",
    "announced_on": "2026-12-09",
    "agenda_code": "qoMgG-J",
+   "drugs_in_trials": [
+    {
+     "disease": "prostate cancer",
+     "id": "prostate-cancer",
+     "drugs": 21
+    },
+    {
+     "disease": "acute myeloid leukemia (AML)",
+     "id": "acute-myeloid-leukemia",
+     "drugs": 12
+    },
+    {
+     "disease": "chronic lymphocytic leukemia (CLL)",
+     "id": "chronic-lymphocytic-leukemia",
+     "drugs": 9
+    },
+    {
+     "disease": "chronic myeloid leukemia (CML)",
+     "id": "chronic-myeloid-leukemia",
+     "drugs": 9
+    },
+    {
+     "disease": "myelodysplastic syndromes",
+     "id": "myelodysplastic-syndromes",
+     "drugs": 9
+    },
+    {
+     "disease": "multiple myeloma",
+     "id": "multiple-myeloma",
+     "drugs": 7
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 6
+    },
+    {
+     "disease": "Crohn's disease",
+     "id": "crohns-disease",
+     "drugs": 5
+    },
+    {
+     "disease": "ulcerative colitis",
+     "id": "ulcerative-colitis",
+     "drugs": 5
+    },
+    {
+     "disease": "psoriasis",
+     "id": "psoriasis",
+     "drugs": 4
+    },
+    {
+     "disease": "psoriatic arthritis",
+     "id": "psoriatic-arthritis",
+     "drugs": 4
+    },
+    {
+     "disease": "bladder cancer",
+     "id": "bladder-cancer",
+     "drugs": 4
+    },
+    {
+     "disease": "AL amyloidosis",
+     "id": "al-amyloidosis",
+     "drugs": 3
+    },
+    {
+     "disease": "major depression",
+     "id": "major-depression",
+     "drugs": 3
+    },
+    {
+     "disease": "breast cancer",
+     "id": "breast-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "pulmonary arterial hypertension",
+     "id": "pulmonary-arterial-hypertension",
+     "drugs": 3
+    },
+    {
+     "disease": "colorectal cancer",
+     "id": "colorectal-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "head and neck cancer",
+     "id": "head-and-neck-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "diffuse large B-cell lymphoma",
+     "id": "diffuse-large-b-cell-lymphoma",
+     "drugs": 2
+    },
+    {
+     "disease": "atrial fibrillation",
+     "id": "atrial-fibrillation",
+     "drugs": 1
+    },
+    {
+     "disease": "coronary artery disease",
+     "id": "coronary-artery-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "stroke",
+     "id": "stroke",
+     "drugs": 1
+    },
+    {
+     "disease": "CIDP",
+     "id": "cidp",
+     "drugs": 1
+    },
+    {
+     "disease": "lupus",
+     "id": "lupus",
+     "drugs": 1
+    },
+    {
+     "disease": "myasthenia gravis",
+     "id": "myasthenia-gravis",
+     "drugs": 1
+    },
+    {
+     "disease": "Sjögren's syndrome",
+     "id": "sjogrens-syndrome",
+     "drugs": 1
+    },
+    {
+     "disease": "insomnia",
+     "id": "insomnia",
+     "drugs": 1
+    },
+    {
+     "disease": "myelofibrosis",
+     "id": "myelofibrosis",
+     "drugs": 1
+    },
+    {
+     "disease": "acute lymphoblastic leukemia (ALL)",
+     "id": "acute-lymphoblastic-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "follicular lymphoma",
+     "id": "follicular-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "graft-versus-host disease",
+     "id": "graft-versus-host-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "mantle cell lymphoma",
+     "id": "mantle-cell-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "kidney cancer",
+     "id": "kidney-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "melanoma",
+     "id": "melanoma",
+     "drugs": 1
+    },
+    {
+     "disease": "triple-negative breast cancer",
+     "id": "triple-negative-breast-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "geographic atrophy",
+     "id": "geographic-atrophy",
+     "drugs": 1
+    },
+    {
+     "disease": "asthma",
+     "id": "asthma",
+     "drugs": 1
+    },
+    {
+     "disease": "atopic dermatitis (eczema)",
+     "id": "atopic-dermatitis",
+     "drugs": 1
+    },
+    {
+     "disease": "T-cell lymphoma",
+     "id": "t-cell-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "Alzheimer's disease",
+     "id": "alzheimers-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "HIV",
+     "id": "hiv",
+     "drugs": 1
+    },
+    {
+     "disease": "stomach cancer",
+     "id": "stomach-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "rheumatoid arthritis",
+     "id": "rheumatoid-arthritis",
+     "drugs": 1
+    },
+    {
+     "disease": "ALS",
+     "id": "als",
+     "drugs": 1
+    },
+    {
+     "disease": "schizophrenia",
+     "id": "schizophrenia",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/johnson-johnson"
   },
@@ -805,6 +2103,23 @@
    "source_url": "https://www.prnewswire.com/news-releases/ptc-therapeutics-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302970108.html",
    "announced_on": "2026-12-17",
    "agenda_code": "WQ3bFM-",
+   "drugs_in_trials": [
+    {
+     "disease": "PKU (phenylketonuria)",
+     "id": "pku",
+     "drugs": 1
+    },
+    {
+     "disease": "Friedreich's ataxia",
+     "id": "friedreichs-ataxia",
+     "drugs": 1
+    },
+    {
+     "disease": "rheumatoid arthritis",
+     "id": "rheumatoid-arthritis",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/ptc-therapeutics"
   },
@@ -825,6 +2140,23 @@
    "source_url": "https://www.biospace.com/press-releases/catalym-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-17",
    "agenda_code": "SJblIqB",
+   "drugs_in_trials": [
+    {
+     "disease": "cachexia",
+     "id": "cachexia",
+     "drugs": 1
+    },
+    {
+     "disease": "liver cancer",
+     "id": "liver-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T17:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/catalym"
   },
@@ -845,6 +2177,7 @@
    "source_url": "https://www.manilatimes.net/2026/12/28/tmt-newswire/globenewswire/innovage-announces-participation-at-the-45th-annual-jp-morgan-healthcare-conference/2498191",
    "announced_on": "2026-12-28",
    "agenda_code": "5zHRyka",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/innovage"
   },
@@ -865,6 +2198,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/resmed-announces-participation-45th-annual-210500868.html",
    "announced_on": "2026-12-14",
    "agenda_code": "HaEhJkH",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/resmed"
   },
@@ -885,6 +2219,7 @@
    "source_url": "https://www.prnewswire.com/news-releases/west-to-participate-in-upcoming-investor-conference-302971126.html",
    "announced_on": "2026-12-18",
    "agenda_code": "o2dGCU6",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/west-pharmaceutical-services"
   },
@@ -905,6 +2240,28 @@
    "source_url": "https://www.biospace.com/press-releases/strand-therapeutics-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": null,
    "agenda_code": "CSmauvb",
+   "drugs_in_trials": [
+    {
+     "disease": "melanoma",
+     "id": "melanoma",
+     "drugs": 2
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "breast cancer",
+     "id": "breast-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "triple-negative breast cancer",
+     "id": "triple-negative-breast-cancer",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T18:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/strand-therapeutics"
   },
@@ -925,6 +2282,7 @@
    "source_url": "https://www.prnewswire.com/news-releases/illumina-to-webcast-upcoming-investor-conference-302966980.html",
    "announced_on": "2026-12-14",
    "agenda_code": "W8JOx3V",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T18:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/illumina"
   },
@@ -945,6 +2303,7 @@
    "source_url": "https://www.biospace.com/press-releases/insulet-to-participate-in-the-j-p-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-14",
    "agenda_code": "kesg6wn",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T18:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/insulet"
   },
@@ -965,6 +2324,7 @@
    "source_url": "https://investors.tempus.com/news/news-details/2026/Tempus-to-Present-at-the-2027-J-P--Morgan-Healthcare-Conference/default.aspx",
    "announced_on": "2026-12-28",
    "agenda_code": "D-w29GY",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T18:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/tempus-ai"
   },
@@ -985,6 +2345,33 @@
    "source_url": "https://www.biospace.com/press-releases/alkermes-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-28",
    "agenda_code": "bbuj-7I",
+   "drugs_in_trials": [
+    {
+     "disease": "narcolepsy",
+     "id": "narcolepsy",
+     "drugs": 1
+    },
+    {
+     "disease": "bipolar disorder",
+     "id": "bipolar-disorder",
+     "drugs": 1
+    },
+    {
+     "disease": "schizophrenia",
+     "id": "schizophrenia",
+     "drugs": 1
+    },
+    {
+     "disease": "ADHD",
+     "id": "adhd",
+     "drugs": 1
+    },
+    {
+     "disease": "major depression",
+     "id": "major-depression",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T19:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/alkermes"
   },
@@ -1005,6 +2392,188 @@
    "source_url": "https://www.biospace.com/press-releases/gilead-sciences-to-present-at-upcoming-j-p-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-22",
    "agenda_code": "xdDW6V3",
+   "drugs_in_trials": [
+    {
+     "disease": "HIV",
+     "id": "hiv",
+     "drugs": 9
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 7
+    },
+    {
+     "disease": "esophageal cancer",
+     "id": "esophageal-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "stomach cancer",
+     "id": "stomach-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "colorectal cancer",
+     "id": "colorectal-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "pancreatic cancer",
+     "id": "pancreatic-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "breast cancer",
+     "id": "breast-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "endometrial cancer",
+     "id": "endometrial-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "triple-negative breast cancer",
+     "id": "triple-negative-breast-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "bladder cancer",
+     "id": "bladder-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "head and neck cancer",
+     "id": "head-and-neck-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "ovarian cancer",
+     "id": "ovarian-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "myasthenia gravis",
+     "id": "myasthenia-gravis",
+     "drugs": 2
+    },
+    {
+     "disease": "primary biliary cholangitis",
+     "id": "primary-biliary-cholangitis",
+     "drugs": 2
+    },
+    {
+     "disease": "hepatitis B",
+     "id": "hepatitis-b",
+     "drugs": 2
+    },
+    {
+     "disease": "ulcerative colitis",
+     "id": "ulcerative-colitis",
+     "drugs": 2
+    },
+    {
+     "disease": "acute lymphoblastic leukemia (ALL)",
+     "id": "acute-lymphoblastic-leukemia",
+     "drugs": 2
+    },
+    {
+     "disease": "myelodysplastic syndromes",
+     "id": "myelodysplastic-syndromes",
+     "drugs": 2
+    },
+    {
+     "disease": "small cell lung cancer",
+     "id": "small-cell-lung-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "bile duct cancer",
+     "id": "bile-duct-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "kidney cancer",
+     "id": "kidney-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "multiple myeloma",
+     "id": "multiple-myeloma",
+     "drugs": 1
+    },
+    {
+     "disease": "follicular lymphoma",
+     "id": "follicular-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "hepatitis D",
+     "id": "hepatitis-d",
+     "drugs": 1
+    },
+    {
+     "disease": "mantle cell lymphoma",
+     "id": "mantle-cell-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "obesity",
+     "id": "obesity",
+     "drugs": 1
+    },
+    {
+     "disease": "type 2 diabetes",
+     "id": "type-2-diabetes",
+     "drugs": 1
+    },
+    {
+     "disease": "CIDP",
+     "id": "cidp",
+     "drugs": 1
+    },
+    {
+     "disease": "lupus",
+     "id": "lupus",
+     "drugs": 1
+    },
+    {
+     "disease": "lupus nephritis",
+     "id": "lupus-nephritis",
+     "drugs": 1
+    },
+    {
+     "disease": "multiple sclerosis",
+     "id": "multiple-sclerosis",
+     "drugs": 1
+    },
+    {
+     "disease": "myositis",
+     "id": "myositis",
+     "drugs": 1
+    },
+    {
+     "disease": "systemic sclerosis (scleroderma)",
+     "id": "systemic-sclerosis",
+     "drugs": 1
+    },
+    {
+     "disease": "rheumatoid arthritis",
+     "id": "rheumatoid-arthritis",
+     "drugs": 1
+    },
+    {
+     "disease": "liver cancer",
+     "id": "liver-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "acute myeloid leukemia (AML)",
+     "id": "acute-myeloid-leukemia",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T19:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/gilead-sciences"
   },
@@ -1025,6 +2594,73 @@
    "source_url": "https://www.biopharmawatch.com/news/BIIB/biogen-present-jp-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-15",
    "agenda_code": "JFQcmWy",
+   "drugs_in_trials": [
+    {
+     "disease": "multiple sclerosis",
+     "id": "multiple-sclerosis",
+     "drugs": 4
+    },
+    {
+     "disease": "lupus",
+     "id": "lupus",
+     "drugs": 2
+    },
+    {
+     "disease": "spinal muscular atrophy",
+     "id": "spinal-muscular-atrophy",
+     "drugs": 2
+    },
+    {
+     "disease": "ALS",
+     "id": "als",
+     "drugs": 2
+    },
+    {
+     "disease": "IgA nephropathy",
+     "id": "iga-nephropathy",
+     "drugs": 1
+    },
+    {
+     "disease": "kidney transplant rejection",
+     "id": "kidney-transplant-rejection",
+     "drugs": 1
+    },
+    {
+     "disease": "membranous nephropathy",
+     "id": "membranous-nephropathy",
+     "drugs": 1
+    },
+    {
+     "disease": "Graves' disease",
+     "id": "graves-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "myasthenia gravis",
+     "id": "myasthenia-gravis",
+     "drugs": 1
+    },
+    {
+     "disease": "lupus nephritis",
+     "id": "lupus-nephritis",
+     "drugs": 1
+    },
+    {
+     "disease": "Friedreich's ataxia",
+     "id": "friedreichs-ataxia",
+     "drugs": 1
+    },
+    {
+     "disease": "Parkinson's disease",
+     "id": "parkinsons-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "Alzheimer's disease",
+     "id": "alzheimers-disease",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/biogen"
   },
@@ -1045,6 +2681,13 @@
    "source_url": "https://www.biospace.com/press-releases/design-therapeutics-to-present-at-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-08",
    "agenda_code": "CohXamo",
+   "drugs_in_trials": [
+    {
+     "disease": "Friedreich's ataxia",
+     "id": "friedreichs-ataxia",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/design-therapeutics"
   },
@@ -1065,6 +2708,7 @@
    "source_url": "https://finviz.com/news/434613/edwards-lifesciences-to-present-at-the-jp-morgan-healthcare-conference",
    "announced_on": "2026-12-17",
    "agenda_code": "pnDdy6B",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/edwards-lifesciences"
   },
@@ -1085,6 +2729,148 @@
    "source_url": "https://finviz.com/news/435907/incyte-to-present-at-upcoming-investor-conference",
    "announced_on": "2026-12-22",
    "agenda_code": "hL9qwPu",
+   "drugs_in_trials": [
+    {
+     "disease": "endometrial cancer",
+     "id": "endometrial-cancer",
+     "drugs": 6
+    },
+    {
+     "disease": "myelofibrosis",
+     "id": "myelofibrosis",
+     "drugs": 5
+    },
+    {
+     "disease": "colorectal cancer",
+     "id": "colorectal-cancer",
+     "drugs": 4
+    },
+    {
+     "disease": "pancreatic cancer",
+     "id": "pancreatic-cancer",
+     "drugs": 4
+    },
+    {
+     "disease": "hidradenitis suppurativa",
+     "id": "hidradenitis-suppurativa",
+     "drugs": 2
+    },
+    {
+     "disease": "vitiligo",
+     "id": "vitiligo",
+     "drugs": 2
+    },
+    {
+     "disease": "diffuse large B-cell lymphoma",
+     "id": "diffuse-large-b-cell-lymphoma",
+     "drugs": 2
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "chronic kidney disease",
+     "id": "chronic-kidney-disease",
+     "drugs": 2
+    },
+    {
+     "disease": "graft-versus-host disease",
+     "id": "graft-versus-host-disease",
+     "drugs": 2
+    },
+    {
+     "disease": "acute lymphoblastic leukemia (ALL)",
+     "id": "acute-lymphoblastic-leukemia",
+     "drugs": 2
+    },
+    {
+     "disease": "breast cancer",
+     "id": "breast-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "polycythemia vera",
+     "id": "polycythemia-vera",
+     "drugs": 2
+    },
+    {
+     "disease": "prurigo nodularis",
+     "id": "prurigo-nodularis",
+     "drugs": 1
+    },
+    {
+     "disease": "follicular lymphoma",
+     "id": "follicular-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "atopic dermatitis (eczema)",
+     "id": "atopic-dermatitis",
+     "drugs": 1
+    },
+    {
+     "disease": "idiopathic pulmonary fibrosis",
+     "id": "idiopathic-pulmonary-fibrosis",
+     "drugs": 1
+    },
+    {
+     "disease": "ovarian cancer",
+     "id": "ovarian-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "esophageal cancer",
+     "id": "esophageal-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "stomach cancer",
+     "id": "stomach-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "acute myeloid leukemia (AML)",
+     "id": "acute-myeloid-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "chronic lymphocytic leukemia (CLL)",
+     "id": "chronic-lymphocytic-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "chronic myeloid leukemia (CML)",
+     "id": "chronic-myeloid-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "asthma",
+     "id": "asthma",
+     "drugs": 1
+    },
+    {
+     "disease": "immune thrombocytopenia",
+     "id": "immune-thrombocytopenia",
+     "drugs": 1
+    },
+    {
+     "disease": "kidney cancer",
+     "id": "kidney-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "T-cell lymphoma",
+     "id": "t-cell-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "myelodysplastic syndromes",
+     "id": "myelodysplastic-syndromes",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/incyte"
   },
@@ -1106,6 +2892,13 @@
    "announced_on": "2026-12-08",
    "last_year_as": "SAB Biotherapeutics",
    "agenda_code": "z02SX5M",
+   "drugs_in_trials": [
+    {
+     "disease": "type 1 diabetes",
+     "id": "type-1-diabetes",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/sab-bio"
   },
@@ -1127,6 +2920,23 @@
    "announced_on": "2026-12-15",
    "last_year_as": "Mind Medicine",
    "agenda_code": "mrAC3dz",
+   "drugs_in_trials": [
+    {
+     "disease": "generalized anxiety disorder",
+     "id": "generalized-anxiety-disorder",
+     "drugs": 1
+    },
+    {
+     "disease": "major depression",
+     "id": "major-depression",
+     "drugs": 1
+    },
+    {
+     "disease": "autism",
+     "id": "autism",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/definium-therapeutics"
   },
@@ -1147,6 +2957,18 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/madrigal-pharmaceuticals-present-j-p-130000238.html",
    "announced_on": "2026-12-17",
    "agenda_code": "pRDrO3v",
+   "drugs_in_trials": [
+    {
+     "disease": "MASH",
+     "id": "mash",
+     "drugs": 1
+    },
+    {
+     "disease": "heart failure",
+     "id": "heart-failure",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/madrigal-pharmaceuticals"
   },
@@ -1167,6 +2989,63 @@
    "source_url": "https://www.biospace.com/press-releases/moderna-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-10",
    "agenda_code": "eJYCkDP",
+   "drugs_in_trials": [
+    {
+     "disease": "COVID-19",
+     "id": "covid-19",
+     "drugs": 5
+    },
+    {
+     "disease": "melanoma",
+     "id": "melanoma",
+     "drugs": 3
+    },
+    {
+     "disease": "influenza",
+     "id": "influenza",
+     "drugs": 2
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "bladder cancer",
+     "id": "bladder-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "kidney cancer",
+     "id": "kidney-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "RSV",
+     "id": "rsv",
+     "drugs": 1
+    },
+    {
+     "disease": "cytomegalovirus",
+     "id": "cytomegalovirus",
+     "drugs": 1
+    },
+    {
+     "disease": "Lyme disease",
+     "id": "lyme-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "multiple myeloma",
+     "id": "multiple-myeloma",
+     "drugs": 1
+    },
+    {
+     "disease": "multiple sclerosis",
+     "id": "multiple-sclerosis",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/moderna"
   },
@@ -1187,6 +3066,248 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/regeneron-announces-presentation-45th-annual-210500254.html",
    "announced_on": "2026-12-17",
    "agenda_code": "5BM9Lh-",
+   "drugs_in_trials": [
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 8
+    },
+    {
+     "disease": "ovarian cancer",
+     "id": "ovarian-cancer",
+     "drugs": 7
+    },
+    {
+     "disease": "chronic kidney disease",
+     "id": "chronic-kidney-disease",
+     "drugs": 6
+    },
+    {
+     "disease": "kidney cancer",
+     "id": "kidney-cancer",
+     "drugs": 6
+    },
+    {
+     "disease": "prostate cancer",
+     "id": "prostate-cancer",
+     "drugs": 6
+    },
+    {
+     "disease": "obesity",
+     "id": "obesity",
+     "drugs": 6
+    },
+    {
+     "disease": "melanoma",
+     "id": "melanoma",
+     "drugs": 5
+    },
+    {
+     "disease": "multiple myeloma",
+     "id": "multiple-myeloma",
+     "drugs": 5
+    },
+    {
+     "disease": "endometrial cancer",
+     "id": "endometrial-cancer",
+     "drugs": 4
+    },
+    {
+     "disease": "basal cell carcinoma",
+     "id": "basal-cell-carcinoma",
+     "drugs": 3
+    },
+    {
+     "disease": "head and neck cancer",
+     "id": "head-and-neck-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "MASH",
+     "id": "mash",
+     "drugs": 3
+    },
+    {
+     "disease": "atrial fibrillation",
+     "id": "atrial-fibrillation",
+     "drugs": 2
+    },
+    {
+     "disease": "peripheral artery disease",
+     "id": "peripheral-artery-disease",
+     "drugs": 2
+    },
+    {
+     "disease": "stroke",
+     "id": "stroke",
+     "drugs": 2
+    },
+    {
+     "disease": "liver cancer",
+     "id": "liver-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "type 2 diabetes",
+     "id": "type-2-diabetes",
+     "drugs": 2
+    },
+    {
+     "disease": "diffuse large B-cell lymphoma",
+     "id": "diffuse-large-b-cell-lymphoma",
+     "drugs": 2
+    },
+    {
+     "disease": "lupus",
+     "id": "lupus",
+     "drugs": 2
+    },
+    {
+     "disease": "lupus nephritis",
+     "id": "lupus-nephritis",
+     "drugs": 2
+    },
+    {
+     "disease": "geographic atrophy",
+     "id": "geographic-atrophy",
+     "drugs": 2
+    },
+    {
+     "disease": "myasthenia gravis",
+     "id": "myasthenia-gravis",
+     "drugs": 2
+    },
+    {
+     "disease": "atopic dermatitis (eczema)",
+     "id": "atopic-dermatitis",
+     "drugs": 2
+    },
+    {
+     "disease": "PNH (paroxysmal nocturnal hemoglobinuria)",
+     "id": "pnh",
+     "drugs": 2
+    },
+    {
+     "disease": "cutaneous squamous cell carcinoma",
+     "id": "cutaneous-squamous-cell-carcinoma",
+     "drugs": 1
+    },
+    {
+     "disease": "hidradenitis suppurativa",
+     "id": "hidradenitis-suppurativa",
+     "drugs": 1
+    },
+    {
+     "disease": "follicular lymphoma",
+     "id": "follicular-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "mantle cell lymphoma",
+     "id": "mantle-cell-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "AL amyloidosis",
+     "id": "al-amyloidosis",
+     "drugs": 1
+    },
+    {
+     "disease": "food allergy",
+     "id": "food-allergy",
+     "drugs": 1
+    },
+    {
+     "disease": "diabetic macular edema",
+     "id": "diabetic-macular-edema",
+     "drugs": 1
+    },
+    {
+     "disease": "asthma",
+     "id": "asthma",
+     "drugs": 1
+    },
+    {
+     "disease": "eosinophilic esophagitis",
+     "id": "eosinophilic-esophagitis",
+     "drugs": 1
+    },
+    {
+     "disease": "prurigo nodularis",
+     "id": "prurigo-nodularis",
+     "drugs": 1
+    },
+    {
+     "disease": "infertility",
+     "id": "infertility",
+     "drugs": 1
+    },
+    {
+     "disease": "HPV",
+     "id": "hpv",
+     "drugs": 1
+    },
+    {
+     "disease": "high cholesterol",
+     "id": "high-cholesterol",
+     "drugs": 1
+    },
+    {
+     "disease": "colorectal cancer",
+     "id": "colorectal-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "stomach cancer",
+     "id": "stomach-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "glaucoma",
+     "id": "glaucoma",
+     "drugs": 1
+    },
+    {
+     "disease": "hemophilia B",
+     "id": "hemophilia-b",
+     "drugs": 1
+    },
+    {
+     "disease": "pulmonary arterial hypertension",
+     "id": "pulmonary-arterial-hypertension",
+     "drugs": 1
+    },
+    {
+     "disease": "sepsis",
+     "id": "sepsis",
+     "drugs": 1
+    },
+    {
+     "disease": "ALS",
+     "id": "als",
+     "drugs": 1
+    },
+    {
+     "disease": "hearing loss",
+     "id": "hearing-loss",
+     "drugs": 1
+    },
+    {
+     "disease": "myelodysplastic syndromes",
+     "id": "myelodysplastic-syndromes",
+     "drugs": 1
+    },
+    {
+     "disease": "Parkinson's disease",
+     "id": "parkinsons-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "Graves' disease",
+     "id": "graves-disease",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/regeneron"
   },
@@ -1208,6 +3329,48 @@
    "announced_on": "2026-12-28",
    "last_year_as": "Replimune Group",
    "agenda_code": "gXzLE21",
+   "drugs_in_trials": [
+    {
+     "disease": "melanoma",
+     "id": "melanoma",
+     "drugs": 3
+    },
+    {
+     "disease": "bile duct cancer",
+     "id": "bile-duct-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "liver cancer",
+     "id": "liver-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "breast cancer",
+     "id": "breast-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "basal cell carcinoma",
+     "id": "basal-cell-carcinoma",
+     "drugs": 1
+    },
+    {
+     "disease": "cutaneous squamous cell carcinoma",
+     "id": "cutaneous-squamous-cell-carcinoma",
+     "drugs": 1
+    },
+    {
+     "disease": "Merkel cell carcinoma",
+     "id": "merkel-cell-carcinoma",
+     "drugs": 1
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/replimune"
   },
@@ -1228,6 +3391,7 @@
    "source_url": "https://investor.baxter.com/investors/events-and-news/events/event-details/2027/JP-Morgan-Healthcare-Conference-2027-SYKVuZZS4H/default.aspx",
    "announced_on": null,
    "agenda_code": "BQpaEp1",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-11T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/baxter"
   },
@@ -1248,6 +3412,28 @@
    "source_url": "https://www.biospace.com/press-releases/united-therapeutics-corporation-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-28",
    "agenda_code": "O-ryOEl",
+   "drugs_in_trials": [
+    {
+     "disease": "pulmonary arterial hypertension",
+     "id": "pulmonary-arterial-hypertension",
+     "drugs": 3
+    },
+    {
+     "disease": "chronic kidney disease",
+     "id": "chronic-kidney-disease",
+     "drugs": 2
+    },
+    {
+     "disease": "idiopathic pulmonary fibrosis",
+     "id": "idiopathic-pulmonary-fibrosis",
+     "drugs": 1
+    },
+    {
+     "disease": "COPD",
+     "id": "copd",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/united-therapeutics"
   },
@@ -1268,6 +3454,38 @@
    "source_url": "https://www.biospace.com/press-releases/tango-therapeutics-to-present-at-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-15",
    "agenda_code": "0CNxyCO",
+   "drugs_in_trials": [
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "bile duct cancer",
+     "id": "bile-duct-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "breast cancer",
+     "id": "breast-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "pancreatic cancer",
+     "id": "pancreatic-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "soft tissue sarcoma",
+     "id": "soft-tissue-sarcoma",
+     "drugs": 1
+    },
+    {
+     "disease": "glioblastoma",
+     "id": "glioblastoma",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-11T23:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/tango-therapeutics"
   },
@@ -1288,6 +3506,88 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/marengo-therapeutics-present-45th-annual-120000853.html",
    "announced_on": "2026-12-17",
    "agenda_code": "oGVEolW",
+   "drugs_in_trials": [
+    {
+     "disease": "basal cell carcinoma",
+     "id": "basal-cell-carcinoma",
+     "drugs": 1
+    },
+    {
+     "disease": "bile duct cancer",
+     "id": "bile-duct-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "bladder cancer",
+     "id": "bladder-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "breast cancer",
+     "id": "breast-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "colorectal cancer",
+     "id": "colorectal-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "cutaneous squamous cell carcinoma",
+     "id": "cutaneous-squamous-cell-carcinoma",
+     "drugs": 1
+    },
+    {
+     "disease": "endometrial cancer",
+     "id": "endometrial-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "esophageal cancer",
+     "id": "esophageal-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "head and neck cancer",
+     "id": "head-and-neck-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "HPV",
+     "id": "hpv",
+     "drugs": 1
+    },
+    {
+     "disease": "melanoma",
+     "id": "melanoma",
+     "drugs": 1
+    },
+    {
+     "disease": "Merkel cell carcinoma",
+     "id": "merkel-cell-carcinoma",
+     "drugs": 1
+    },
+    {
+     "disease": "nasopharyngeal cancer",
+     "id": "nasopharyngeal-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "stomach cancer",
+     "id": "stomach-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "triple-negative breast cancer",
+     "id": "triple-negative-breast-cancer",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T00:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/marengo-therapeutics"
   },
@@ -1308,6 +3608,83 @@
    "source_url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302973065.html",
    "announced_on": "2026-12-21",
    "agenda_code": "j4eCKKE",
+   "drugs_in_trials": [
+    {
+     "disease": "colorectal cancer",
+     "id": "colorectal-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "bile duct cancer",
+     "id": "bile-duct-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "breast cancer",
+     "id": "breast-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "esophageal cancer",
+     "id": "esophageal-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "stomach cancer",
+     "id": "stomach-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "endometrial cancer",
+     "id": "endometrial-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "ovarian cancer",
+     "id": "ovarian-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "pancreatic cancer",
+     "id": "pancreatic-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "small cell lung cancer",
+     "id": "small-cell-lung-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "soft tissue sarcoma",
+     "id": "soft-tissue-sarcoma",
+     "drugs": 1
+    },
+    {
+     "disease": "narcolepsy",
+     "id": "narcolepsy",
+     "drugs": 1
+    },
+    {
+     "disease": "melanoma",
+     "id": "melanoma",
+     "drugs": 1
+    },
+    {
+     "disease": "thyroid cancer",
+     "id": "thyroid-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "glioblastoma",
+     "id": "glioblastoma",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/jazz-pharmaceuticals"
   },
@@ -1328,6 +3705,7 @@
    "source_url": "https://www.biopharmawatch.com/news/NEO/neogenomics-jpm-healthcare-conference-participation",
    "announced_on": "2026-12-28",
    "agenda_code": "sgxAQXJ",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/neogenomics"
   },
@@ -1348,6 +3726,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/omada-health-participate-j-p-140000853.html",
    "announced_on": "2026-12-16",
    "agenda_code": "owS9CPP",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/omada-health"
   },
@@ -1368,6 +3747,38 @@
    "source_url": "https://www.biospace.com/press-releases/avenzo-therapeutics-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-10",
    "agenda_code": "8k55pFf",
+   "drugs_in_trials": [
+    {
+     "disease": "breast cancer",
+     "id": "breast-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "endometrial cancer",
+     "id": "endometrial-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "ovarian cancer",
+     "id": "ovarian-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "triple-negative breast cancer",
+     "id": "triple-negative-breast-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "bile duct cancer",
+     "id": "bile-duct-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "nasopharyngeal cancer",
+     "id": "nasopharyngeal-cancer",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T01:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/avenzo-therapeutics"
   },
@@ -1388,6 +3799,13 @@
    "source_url": "https://www.biospace.com/press-releases/sitryx-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-17",
    "agenda_code": "Iql4gkr",
+   "drugs_in_trials": [
+    {
+     "disease": "atopic dermatitis (eczema)",
+     "id": "atopic-dermatitis",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T01:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/sitryx"
   },
@@ -1408,6 +3826,7 @@
    "source_url": "https://www.biomerieux.com/corp/en/investors/calendar---contact.html",
    "announced_on": null,
    "agenda_code": "XD2hxhI",
+   "drugs_in_trials": [],
    "starts_at": null,
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/biomerieux"
   },
@@ -1428,6 +3847,98 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/ascentage-pharma-present-45th-annual-212100993.html",
    "announced_on": "2026-12-22",
    "agenda_code": "GeA8dU2",
+   "drugs_in_trials": [
+    {
+     "disease": "acute myeloid leukemia (AML)",
+     "id": "acute-myeloid-leukemia",
+     "drugs": 3
+    },
+    {
+     "disease": "chronic lymphocytic leukemia (CLL)",
+     "id": "chronic-lymphocytic-leukemia",
+     "drugs": 2
+    },
+    {
+     "disease": "myelodysplastic syndromes",
+     "id": "myelodysplastic-syndromes",
+     "drugs": 2
+    },
+    {
+     "disease": "neuroblastoma",
+     "id": "neuroblastoma",
+     "drugs": 2
+    },
+    {
+     "disease": "T-cell lymphoma",
+     "id": "t-cell-lymphoma",
+     "drugs": 2
+    },
+    {
+     "disease": "lupus",
+     "id": "lupus",
+     "drugs": 1
+    },
+    {
+     "disease": "acute lymphoblastic leukemia (ALL)",
+     "id": "acute-lymphoblastic-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "chronic myeloid leukemia (CML)",
+     "id": "chronic-myeloid-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "GIST (gastrointestinal stromal tumor)",
+     "id": "gist",
+     "drugs": 1
+    },
+    {
+     "disease": "melanoma",
+     "id": "melanoma",
+     "drugs": 1
+    },
+    {
+     "disease": "soft tissue sarcoma",
+     "id": "soft-tissue-sarcoma",
+     "drugs": 1
+    },
+    {
+     "disease": "esophageal cancer",
+     "id": "esophageal-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "mesothelioma",
+     "id": "mesothelioma",
+     "drugs": 1
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "ovarian cancer",
+     "id": "ovarian-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "diffuse large B-cell lymphoma",
+     "id": "diffuse-large-b-cell-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "follicular lymphoma",
+     "id": "follicular-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "mantle cell lymphoma",
+     "id": "mantle-cell-lymphoma",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/ascentage-pharma"
   },
@@ -1448,6 +3959,143 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/beone-medicines-present-45th-annual-110000739.html",
    "announced_on": "2026-12-22",
    "agenda_code": "RtupiUT",
+   "drugs_in_trials": [
+    {
+     "disease": "breast cancer",
+     "id": "breast-cancer",
+     "drugs": 4
+    },
+    {
+     "disease": "stomach cancer",
+     "id": "stomach-cancer",
+     "drugs": 4
+    },
+    {
+     "disease": "colorectal cancer",
+     "id": "colorectal-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "chronic lymphocytic leukemia (CLL)",
+     "id": "chronic-lymphocytic-leukemia",
+     "drugs": 3
+    },
+    {
+     "disease": "mantle cell lymphoma",
+     "id": "mantle-cell-lymphoma",
+     "drugs": 3
+    },
+    {
+     "disease": "diffuse large B-cell lymphoma",
+     "id": "diffuse-large-b-cell-lymphoma",
+     "drugs": 3
+    },
+    {
+     "disease": "ovarian cancer",
+     "id": "ovarian-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "follicular lymphoma",
+     "id": "follicular-lymphoma",
+     "drugs": 2
+    },
+    {
+     "disease": "bladder cancer",
+     "id": "bladder-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "endometrial cancer",
+     "id": "endometrial-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "prostate cancer",
+     "id": "prostate-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "triple-negative breast cancer",
+     "id": "triple-negative-breast-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "liver cancer",
+     "id": "liver-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "T-cell lymphoma",
+     "id": "t-cell-lymphoma",
+     "drugs": 2
+    },
+    {
+     "disease": "pancreatic cancer",
+     "id": "pancreatic-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "membranous nephropathy",
+     "id": "membranous-nephropathy",
+     "drugs": 1
+    },
+    {
+     "disease": "acute lymphoblastic leukemia (ALL)",
+     "id": "acute-lymphoblastic-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "acute myeloid leukemia (AML)",
+     "id": "acute-myeloid-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "multiple myeloma",
+     "id": "multiple-myeloma",
+     "drugs": 1
+    },
+    {
+     "disease": "myelodysplastic syndromes",
+     "id": "myelodysplastic-syndromes",
+     "drugs": 1
+    },
+    {
+     "disease": "chronic spontaneous urticaria",
+     "id": "chronic-spontaneous-urticaria",
+     "drugs": 1
+    },
+    {
+     "disease": "esophageal cancer",
+     "id": "esophageal-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "head and neck cancer",
+     "id": "head-and-neck-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "atopic dermatitis (eczema)",
+     "id": "atopic-dermatitis",
+     "drugs": 1
+    },
+    {
+     "disease": "prurigo nodularis",
+     "id": "prurigo-nodularis",
+     "drugs": 1
+    },
+    {
+     "disease": "soft tissue sarcoma",
+     "id": "soft-tissue-sarcoma",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/beone-medicines"
   },
@@ -1468,6 +4116,243 @@
    "source_url": "https://www.gsk.com/en-gb/investors/speeches-and-presentations/",
    "announced_on": null,
    "agenda_code": "55r7wRj",
+   "drugs_in_trials": [
+    {
+     "disease": "colorectal cancer",
+     "id": "colorectal-cancer",
+     "drugs": 10
+    },
+    {
+     "disease": "endometrial cancer",
+     "id": "endometrial-cancer",
+     "drugs": 9
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 8
+    },
+    {
+     "disease": "influenza",
+     "id": "influenza",
+     "drugs": 7
+    },
+    {
+     "disease": "ovarian cancer",
+     "id": "ovarian-cancer",
+     "drugs": 7
+    },
+    {
+     "disease": "breast cancer",
+     "id": "breast-cancer",
+     "drugs": 6
+    },
+    {
+     "disease": "head and neck cancer",
+     "id": "head-and-neck-cancer",
+     "drugs": 5
+    },
+    {
+     "disease": "kidney cancer",
+     "id": "kidney-cancer",
+     "drugs": 5
+    },
+    {
+     "disease": "stomach cancer",
+     "id": "stomach-cancer",
+     "drugs": 5
+    },
+    {
+     "disease": "multiple myeloma",
+     "id": "multiple-myeloma",
+     "drugs": 5
+    },
+    {
+     "disease": "malaria",
+     "id": "malaria",
+     "drugs": 5
+    },
+    {
+     "disease": "asthma",
+     "id": "asthma",
+     "drugs": 4
+    },
+    {
+     "disease": "shingles",
+     "id": "shingles",
+     "drugs": 3
+    },
+    {
+     "disease": "RSV",
+     "id": "rsv",
+     "drugs": 3
+    },
+    {
+     "disease": "soft tissue sarcoma",
+     "id": "soft-tissue-sarcoma",
+     "drugs": 3
+    },
+    {
+     "disease": "liver cancer",
+     "id": "liver-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "COPD",
+     "id": "copd",
+     "drugs": 3
+    },
+    {
+     "disease": "lupus",
+     "id": "lupus",
+     "drugs": 3
+    },
+    {
+     "disease": "prostate cancer",
+     "id": "prostate-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "glioblastoma",
+     "id": "glioblastoma",
+     "drugs": 2
+    },
+    {
+     "disease": "melanoma",
+     "id": "melanoma",
+     "drugs": 2
+    },
+    {
+     "disease": "myelodysplastic syndromes",
+     "id": "myelodysplastic-syndromes",
+     "drugs": 2
+    },
+    {
+     "disease": "myelofibrosis",
+     "id": "myelofibrosis",
+     "drugs": 2
+    },
+    {
+     "disease": "hepatitis B",
+     "id": "hepatitis-b",
+     "drugs": 2
+    },
+    {
+     "disease": "urinary tract infections",
+     "id": "urinary-tract-infections",
+     "drugs": 2
+    },
+    {
+     "disease": "ulcerative colitis",
+     "id": "ulcerative-colitis",
+     "drugs": 2
+    },
+    {
+     "disease": "esophageal cancer",
+     "id": "esophageal-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "small cell lung cancer",
+     "id": "small-cell-lung-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "pancreatic cancer",
+     "id": "pancreatic-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "MASH",
+     "id": "mash",
+     "drugs": 1
+    },
+    {
+     "disease": "chronic kidney disease",
+     "id": "chronic-kidney-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "nasal polyps",
+     "id": "nasal-polyps",
+     "drugs": 1
+    },
+    {
+     "disease": "atopic dermatitis (eczema)",
+     "id": "atopic-dermatitis",
+     "drugs": 1
+    },
+    {
+     "disease": "AL amyloidosis",
+     "id": "al-amyloidosis",
+     "drugs": 1
+    },
+    {
+     "disease": "triple-negative breast cancer",
+     "id": "triple-negative-breast-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "beta thalassemia",
+     "id": "beta-thalassemia",
+     "drugs": 1
+    },
+    {
+     "disease": "GIST (gastrointestinal stromal tumor)",
+     "id": "gist",
+     "drugs": 1
+    },
+    {
+     "disease": "systemic sclerosis (scleroderma)",
+     "id": "systemic-sclerosis",
+     "drugs": 1
+    },
+    {
+     "disease": "primary biliary cholangitis",
+     "id": "primary-biliary-cholangitis",
+     "drugs": 1
+    },
+    {
+     "disease": "COVID-19",
+     "id": "covid-19",
+     "drugs": 1
+    },
+    {
+     "disease": "HIV",
+     "id": "hiv",
+     "drugs": 1
+    },
+    {
+     "disease": "bronchiectasis",
+     "id": "bronchiectasis",
+     "drugs": 1
+    },
+    {
+     "disease": "irritable bowel syndrome",
+     "id": "irritable-bowel-syndrome",
+     "drugs": 1
+    },
+    {
+     "disease": "Alzheimer's disease",
+     "id": "alzheimers-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "pneumococcal disease",
+     "id": "pneumococcal-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "polycystic kidney disease",
+     "id": "polycystic-kidney-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "tuberculosis",
+     "id": "tuberculosis",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/gsk"
   },
@@ -1488,6 +4373,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/waters-corporation-present-j-p-210500535.html",
    "announced_on": "2026-12-28",
    "agenda_code": "GAGwlAI",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/waters"
   },
@@ -1508,6 +4394,7 @@
    "source_url": "https://www.prnewswire.com/news-releases/zimmer-biomet-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302975341.html",
    "announced_on": "2026-12-28",
    "agenda_code": "lXmhdNz",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/zimmer-biomet"
   },
@@ -1528,6 +4415,7 @@
    "source_url": "https://www.manilatimes.net/2026/12/23/tmt-newswire/globenewswire/angelini-pharma-to-present-at-the-45th-annual-jp-morgan-healthcare-conference/2496646",
    "announced_on": "2026-12-23",
    "agenda_code": "R9V9ZlF",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T16:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/angelini-pharma"
   },
@@ -1548,6 +4436,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/agilent-present-45th-annual-j-211500339.html",
    "announced_on": "2026-12-17",
    "agenda_code": "s55gTsh",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/agilent-technologies"
   },
@@ -1568,6 +4457,7 @@
    "source_url": "https://www.biospace.com/press-releases/alcon-to-present-at-2027-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-28",
    "agenda_code": "SXg95J6",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/alcon"
   },
@@ -1588,6 +4478,38 @@
    "source_url": "https://www.chugai-pharm.co.jp/english/ir/reports_downloads/event/",
    "announced_on": null,
    "agenda_code": "RwKvhT0",
+   "drugs_in_trials": [
+    {
+     "disease": "celiac disease",
+     "id": "celiac-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "immune thrombocytopenia",
+     "id": "immune-thrombocytopenia",
+     "drugs": 1
+    },
+    {
+     "disease": "myositis",
+     "id": "myositis",
+     "drugs": 1
+    },
+    {
+     "disease": "small cell lung cancer",
+     "id": "small-cell-lung-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "liver cancer",
+     "id": "liver-cancer",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/chugai"
   },
@@ -1608,6 +4530,7 @@
    "source_url": "https://investor.mckesson.com/events-and-presentations/event-details/2027/45th-Annual-JP-Morgan-Healthcare-Conference-2027-ES1gVu0UnM/default.aspx",
    "announced_on": null,
    "agenda_code": "WsIMdKN",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/mckesson"
   },
@@ -1628,6 +4551,18 @@
    "source_url": "https://www.biospace.com/press-releases/vera-therapeutics-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-22",
    "agenda_code": "2G9LCUm",
+   "drugs_in_trials": [
+    {
+     "disease": "IgA nephropathy",
+     "id": "iga-nephropathy",
+     "drugs": 1
+    },
+    {
+     "disease": "membranous nephropathy",
+     "id": "membranous-nephropathy",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/vera-therapeutics"
   },
@@ -1648,6 +4583,18 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/acadia-pharmaceuticals-present-45th-annual-210500433.html",
    "announced_on": "2026-12-22",
    "agenda_code": "C45tjuL",
+   "drugs_in_trials": [
+    {
+     "disease": "Alzheimer's disease",
+     "id": "alzheimers-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "major depression",
+     "id": "major-depression",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/acadia-pharmaceuticals"
   },
@@ -1668,6 +4615,7 @@
    "source_url": "https://finviz.com/news/435742/medline-announces-participation-in-the-jp-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-21",
    "agenda_code": "Oxn_eIF",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/medline"
   },
@@ -1688,6 +4636,7 @@
    "source_url": "https://www.royaltypharma.com/investors/events/",
    "announced_on": null,
    "agenda_code": "MET7yzd",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/royalty-pharma"
   },
@@ -1708,6 +4657,7 @@
    "source_url": "https://www.biospace.com/press-releases/thermo-fisher-scientific-to-present-at-the-j-p-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-28",
    "agenda_code": "_isJsKI",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/thermo-fisher-scientific"
   },
@@ -1728,6 +4678,18 @@
    "source_url": "https://www.biospace.com/press-releases/secretome-therapeutics-to-present-at-the-2027-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-10",
    "agenda_code": "ssb8FXa",
+   "drugs_in_trials": [
+    {
+     "disease": "Duchenne muscular dystrophy",
+     "id": "duchenne-muscular-dystrophy",
+     "drugs": 1
+    },
+    {
+     "disease": "heart failure",
+     "id": "heart-failure",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T18:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/secretome-therapeutics"
   },
@@ -1748,6 +4710,7 @@
    "source_url": "https://www.prnewswire.com/news-releases/danaher-to-present-at-jp-morgan-healthcare-conference-302972000.html",
    "announced_on": "2026-12-21",
    "agenda_code": "NRANwyD",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T18:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/danaher"
   },
@@ -1768,6 +4731,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/henry-schein-participate-j-p-113000734.html",
    "announced_on": "2026-12-15",
    "agenda_code": "1WIdjSK",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T19:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/henry-schein"
   },
@@ -1788,6 +4752,13 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/absci-participate-j-p-morgan-130000530.html",
    "announced_on": "2026-12-21",
    "agenda_code": "_6WmKwJ",
+   "drugs_in_trials": [
+    {
+     "disease": "pattern hair loss",
+     "id": "pattern-hair-loss",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/absci"
   },
@@ -1808,6 +4779,33 @@
    "source_url": "https://www.biospace.com/press-releases/adarx-pharmaceuticals-to-present-at-the-j-p-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-21",
    "agenda_code": "gICiIWu",
+   "drugs_in_trials": [
+    {
+     "disease": "hereditary angioedema",
+     "id": "hereditary-angioedema",
+     "drugs": 1
+    },
+    {
+     "disease": "geographic atrophy",
+     "id": "geographic-atrophy",
+     "drugs": 1
+    },
+    {
+     "disease": "IgA nephropathy",
+     "id": "iga-nephropathy",
+     "drugs": 1
+    },
+    {
+     "disease": "PNH (paroxysmal nocturnal hemoglobinuria)",
+     "id": "pnh",
+     "drugs": 1
+    },
+    {
+     "disease": "high blood pressure",
+     "id": "high-blood-pressure",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/adarx-pharmaceuticals"
   },
@@ -1828,6 +4826,7 @@
    "source_url": "https://www.biospace.com/press-releases/ge-healthcare-management-to-present-at-the-j-p-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-28",
    "agenda_code": "kKhcYMf",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/ge-healthcare"
   },
@@ -1848,6 +4847,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/goodrx-participate-45th-annual-j-210500028.html",
    "announced_on": "2026-12-15",
    "agenda_code": "9hA0ME1",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/goodrx"
   },
@@ -1868,6 +4868,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/ingersoll-rand-present-j-p-133000917.html",
    "announced_on": "2026-12-21",
    "agenda_code": "wep74Fe",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/ingersoll-rand"
   },
@@ -1888,6 +4889,7 @@
    "source_url": "https://www.prnewswire.com/news-releases/haemonetics-to-present-at-45th-annual-jp-morgan-healthcare-conference-302974069.html",
    "announced_on": "2026-12-23",
    "agenda_code": "D4bCu2V",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/haemonetics"
   },
@@ -1908,6 +4910,18 @@
    "source_url": "https://finviz.com/news/433525/mbx-biosciences-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-on-january-12",
    "announced_on": "2026-12-15",
    "agenda_code": "G3NeekJ",
+   "drugs_in_trials": [
+    {
+     "disease": "hypoparathyroidism",
+     "id": "hypoparathyroidism",
+     "drugs": 1
+    },
+    {
+     "disease": "obesity",
+     "id": "obesity",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/mbx-biosciences"
   },
@@ -1928,6 +4942,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/septerna-present-45th-annual-j-210100936.html",
    "announced_on": "2026-12-22",
    "agenda_code": "TN5vZF4",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/septerna"
   },
@@ -1948,6 +4963,203 @@
    "source_url": "https://www.takeda.com/investors/events/",
    "announced_on": null,
    "agenda_code": "vLsfwnj",
+   "drugs_in_trials": [
+    {
+     "disease": "ulcerative colitis",
+     "id": "ulcerative-colitis",
+     "drugs": 4
+    },
+    {
+     "disease": "Crohn's disease",
+     "id": "crohns-disease",
+     "drugs": 3
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "hidradenitis suppurativa",
+     "id": "hidradenitis-suppurativa",
+     "drugs": 2
+    },
+    {
+     "disease": "vitiligo",
+     "id": "vitiligo",
+     "drugs": 2
+    },
+    {
+     "disease": "multiple myeloma",
+     "id": "multiple-myeloma",
+     "drugs": 2
+    },
+    {
+     "disease": "narcolepsy",
+     "id": "narcolepsy",
+     "drugs": 2
+    },
+    {
+     "disease": "CIDP",
+     "id": "cidp",
+     "drugs": 2
+    },
+    {
+     "disease": "alopecia areata",
+     "id": "alopecia-areata",
+     "drugs": 1
+    },
+    {
+     "disease": "atopic dermatitis (eczema)",
+     "id": "atopic-dermatitis",
+     "drugs": 1
+    },
+    {
+     "disease": "lupus",
+     "id": "lupus",
+     "drugs": 1
+    },
+    {
+     "disease": "rheumatoid arthritis",
+     "id": "rheumatoid-arthritis",
+     "drugs": 1
+    },
+    {
+     "disease": "systemic sclerosis (scleroderma)",
+     "id": "systemic-sclerosis",
+     "drugs": 1
+    },
+    {
+     "disease": "psoriasis",
+     "id": "psoriasis",
+     "drugs": 1
+    },
+    {
+     "disease": "psoriatic arthritis",
+     "id": "psoriatic-arthritis",
+     "drugs": 1
+    },
+    {
+     "disease": "ovarian cancer",
+     "id": "ovarian-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "dengue",
+     "id": "dengue",
+     "drugs": 1
+    },
+    {
+     "disease": "myelodysplastic syndromes",
+     "id": "myelodysplastic-syndromes",
+     "drugs": 1
+    },
+    {
+     "disease": "myelofibrosis",
+     "id": "myelofibrosis",
+     "drugs": 1
+    },
+    {
+     "disease": "IgA nephropathy",
+     "id": "iga-nephropathy",
+     "drugs": 1
+    },
+    {
+     "disease": "immune thrombocytopenia",
+     "id": "immune-thrombocytopenia",
+     "drugs": 1
+    },
+    {
+     "disease": "kidney transplant rejection",
+     "id": "kidney-transplant-rejection",
+     "drugs": 1
+    },
+    {
+     "disease": "diffuse large B-cell lymphoma",
+     "id": "diffuse-large-b-cell-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "head and neck cancer",
+     "id": "head-and-neck-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "melanoma",
+     "id": "melanoma",
+     "drugs": 1
+    },
+    {
+     "disease": "T-cell lymphoma",
+     "id": "t-cell-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "alpha-1 antitrypsin deficiency",
+     "id": "alpha-1-antitrypsin-deficiency",
+     "drugs": 1
+    },
+    {
+     "disease": "polycythemia vera",
+     "id": "polycythemia-vera",
+     "drugs": 1
+    },
+    {
+     "disease": "acute lymphoblastic leukemia (ALL)",
+     "id": "acute-lymphoblastic-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "acute myeloid leukemia (AML)",
+     "id": "acute-myeloid-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "chronic lymphocytic leukemia (CLL)",
+     "id": "chronic-lymphocytic-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "chronic myeloid leukemia (CML)",
+     "id": "chronic-myeloid-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "major depression",
+     "id": "major-depression",
+     "drugs": 1
+    },
+    {
+     "disease": "cytomegalovirus",
+     "id": "cytomegalovirus",
+     "drugs": 1
+    },
+    {
+     "disease": "von Willebrand disease",
+     "id": "von-willebrand-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "short bowel syndrome",
+     "id": "short-bowel-syndrome",
+     "drugs": 1
+    },
+    {
+     "disease": "stroke",
+     "id": "stroke",
+     "drugs": 1
+    },
+    {
+     "disease": "hemophilia B",
+     "id": "hemophilia-b",
+     "drugs": 1
+    },
+    {
+     "disease": "primary sclerosing cholangitis",
+     "id": "primary-sclerosing-cholangitis",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/takeda-pharmaceutical"
   },
@@ -1968,6 +5180,13 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/glaukos-announces-participation-j-p-120000533.html",
    "announced_on": "2026-12-15",
    "agenda_code": "sIWwK_9",
+   "drugs_in_trials": [
+    {
+     "disease": "glaucoma",
+     "id": "glaucoma",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/glaukos"
   },
@@ -1988,6 +5207,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/icu-medical-participate-45th-annual-133000934.html",
    "announced_on": "2026-12-23",
    "agenda_code": "1UzbAiw",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/icu-medical"
   },
@@ -2008,6 +5228,7 @@
    "source_url": "https://www.prnewswire.com/news-releases/labcorp-to-speak-at-the-45th-annual-jp-morgan-healthcare-conference-302973692.html",
    "announced_on": "2026-12-23",
    "agenda_code": "1CA12I0",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/labcorp"
   },
@@ -2028,6 +5249,18 @@
    "source_url": "https://www.prnewswire.com/news-releases/viatris-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302969968.html",
    "announced_on": "2026-12-17",
    "agenda_code": "0f1WHM4",
+   "drugs_in_trials": [
+    {
+     "disease": "lupus",
+     "id": "lupus",
+     "drugs": 1
+    },
+    {
+     "disease": "lupus nephritis",
+     "id": "lupus-nephritis",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-12T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/viatris"
   },
@@ -2048,6 +5281,7 @@
    "source_url": "https://www.ypsomed.com/en/investors/financial-calendar/financial-calendar-detail-page/45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": null,
    "agenda_code": "qI_kqzz",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-12T23:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/ypsomed"
   },
@@ -2068,6 +5302,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/first-tracks-biotherapeutics-present-45th-211500471.html",
    "announced_on": "2026-12-22",
    "agenda_code": "pTKSKw8",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/first-tracks-biotherapeutics"
   },
@@ -2088,6 +5323,7 @@
    "source_url": "https://investor.mt.com/events-and-presentations/event-details/2027/45th-Annual-JP-Morgan-Healthcare-Conference--2027-1m6grUVI2j/default.aspx",
    "announced_on": null,
    "agenda_code": "LIzlL1T",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/mettler-toledo-international"
   },
@@ -2108,6 +5344,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/nanoscope-therapeutics-present-45th-annual-120400024.html",
    "announced_on": "2026-12-17",
    "agenda_code": "5jaEEg7",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/nanoscope-therapeutics"
   },
@@ -2128,6 +5365,7 @@
    "source_url": "https://finviz.com/news/434649/alignment-healthcare-to-present-at-the-2027-jp-morgan-healthcare-conference",
    "announced_on": "2026-12-17",
    "agenda_code": "hWPp4Cn",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T01:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/alignment-healthcare"
   },
@@ -2148,6 +5386,7 @@
    "source_url": "https://www.biospace.com/press-releases/ceribell-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-28",
    "agenda_code": "DG37C_G",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/ceribell"
   },
@@ -2169,6 +5408,7 @@
    "announced_on": "2026-12-21",
    "last_year_as": "Global Medical Response",
    "agenda_code": "iqS_U-K",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T15:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/gmr-solutions"
   },
@@ -2189,6 +5429,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/atricure-participate-j-p-morgan-130000922.html",
    "announced_on": "2026-12-16",
    "agenda_code": "0mAs8Wg",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/atricure"
   },
@@ -2209,6 +5450,13 @@
    "source_url": "https://www.prnewswire.com/news-releases/regenxbio-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302970197.html",
    "announced_on": "2026-12-17",
    "agenda_code": "7KKBQya",
+   "drugs_in_trials": [
+    {
+     "disease": "Duchenne muscular dystrophy",
+     "id": "duchenne-muscular-dystrophy",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-13T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/regenxbio"
   },
@@ -2229,6 +5477,7 @@
    "source_url": "https://www.prnewswire.com/news-releases/waystar-to-present-at-45th-annual-jp-morgan-healthcare-conference-302975401.html",
    "announced_on": "2026-12-28",
    "agenda_code": "0IsMw9B",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/waystar"
   },
@@ -2249,6 +5498,23 @@
    "source_url": "https://www.manilatimes.net/2026/12/16/tmt-newswire/globenewswire/generate-biomedicines-to-present-at-the-45th-annual-jp-morgan-healthcare-conference/2490981",
    "announced_on": "2026-12-15",
    "agenda_code": "oLoH1L8",
+   "drugs_in_trials": [
+    {
+     "disease": "asthma",
+     "id": "asthma",
+     "drugs": 1
+    },
+    {
+     "disease": "COPD",
+     "id": "copd",
+     "drugs": 1
+    },
+    {
+     "disease": "atopic dermatitis (eczema)",
+     "id": "atopic-dermatitis",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-13T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/generate-biomedicines"
   },
@@ -2269,6 +5535,53 @@
    "source_url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/legend-biotech-to-present-at-the-45th-annual-jp-morgan-healthcare-conference/2496181",
    "announced_on": "2026-12-22",
    "agenda_code": "TaJVFrn",
+   "drugs_in_trials": [
+    {
+     "disease": "chronic lymphocytic leukemia (CLL)",
+     "id": "chronic-lymphocytic-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "diffuse large B-cell lymphoma",
+     "id": "diffuse-large-b-cell-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "follicular lymphoma",
+     "id": "follicular-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "mantle cell lymphoma",
+     "id": "mantle-cell-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "T-cell lymphoma",
+     "id": "t-cell-lymphoma",
+     "drugs": 1
+    },
+    {
+     "disease": "esophageal cancer",
+     "id": "esophageal-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "pancreatic cancer",
+     "id": "pancreatic-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "stomach cancer",
+     "id": "stomach-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "small cell lung cancer",
+     "id": "small-cell-lung-cancer",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-13T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/legend-biotech"
   },
@@ -2289,6 +5602,7 @@
    "source_url": "https://www.biospace.com/press-releases/freenome-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-17",
    "agenda_code": "qgFk0VF",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/freenome"
   },
@@ -2309,6 +5623,28 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/sellas-life-sciences-present-45th-133500721.html",
    "announced_on": "2026-12-07",
    "agenda_code": "jNhGs1M",
+   "drugs_in_trials": [
+    {
+     "disease": "acute myeloid leukemia (AML)",
+     "id": "acute-myeloid-leukemia",
+     "drugs": 2
+    },
+    {
+     "disease": "chronic lymphocytic leukemia (CLL)",
+     "id": "chronic-lymphocytic-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "chronic myeloid leukemia (CML)",
+     "id": "chronic-myeloid-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "diffuse large B-cell lymphoma",
+     "id": "diffuse-large-b-cell-lymphoma",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-13T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/sellas-life-sciences"
   },
@@ -2329,6 +5665,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/element-biosciences-present-45th-annual-150000771.html",
    "announced_on": "2026-12-16",
    "agenda_code": "UOapKFr",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T19:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/element-biosciences"
   },
@@ -2349,6 +5686,33 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/beam-therapeutics-present-45th-annual-120000294.html",
    "announced_on": "2026-12-17",
    "agenda_code": "3r_Bn8w",
+   "drugs_in_trials": [
+    {
+     "disease": "alpha-1 antitrypsin deficiency",
+     "id": "alpha-1-antitrypsin-deficiency",
+     "drugs": 1
+    },
+    {
+     "disease": "PKU (phenylketonuria)",
+     "id": "pku",
+     "drugs": 1
+    },
+    {
+     "disease": "sickle cell disease",
+     "id": "sickle-cell-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "acute lymphoblastic leukemia (ALL)",
+     "id": "acute-lymphoblastic-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "T-cell lymphoma",
+     "id": "t-cell-lymphoma",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-13T19:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/beam-therapeutics"
   },
@@ -2369,6 +5733,18 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/eyepoint-present-45th-annual-j-120000401.html",
    "announced_on": "2026-12-17",
    "agenda_code": "zncecO5",
+   "drugs_in_trials": [
+    {
+     "disease": "diabetic macular edema",
+     "id": "diabetic-macular-edema",
+     "drugs": 1
+    },
+    {
+     "disease": "wet macular degeneration",
+     "id": "wet-macular-degeneration",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-13T19:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/eyepoint"
   },
@@ -2389,6 +5765,7 @@
    "source_url": "https://www.prnewswire.com/news-releases/grail-to-present-at-the-jp-morgan-2027-healthcare-conference-302971155.html",
    "announced_on": "2026-12-17",
    "agenda_code": "P-LFJyV",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T19:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/grail"
   },
@@ -2409,6 +5786,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/butterfly-network-present-45th-annual-130000935.html",
    "announced_on": "2026-12-16",
    "agenda_code": "VLGIL90",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/butterfly-network"
   },
@@ -2429,6 +5807,7 @@
    "source_url": "https://www.biospace.com/press-releases/lumexa-imaging-announces-participation-in-j-p-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-28",
    "agenda_code": "36QEUUo",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T21:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/lumexa-imaging"
   },
@@ -2449,6 +5828,33 @@
    "source_url": "https://www.biospace.com/press-releases/4dmt-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-15",
    "agenda_code": "P2WrOZd",
+   "drugs_in_trials": [
+    {
+     "disease": "diabetic macular edema",
+     "id": "diabetic-macular-edema",
+     "drugs": 1
+    },
+    {
+     "disease": "wet macular degeneration",
+     "id": "wet-macular-degeneration",
+     "drugs": 1
+    },
+    {
+     "disease": "Fabry disease",
+     "id": "fabry-disease",
+     "drugs": 1
+    },
+    {
+     "disease": "cystic fibrosis",
+     "id": "cystic-fibrosis",
+     "drugs": 1
+    },
+    {
+     "disease": "retinitis pigmentosa",
+     "id": "retinitis-pigmentosa",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-13T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/4d-molecular-therapeutics"
   },
@@ -2469,6 +5875,7 @@
    "source_url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/billiontoone-to-participate-in-the-45th-annual-jp-morgan-healthcare-conference/2496197",
    "announced_on": "2026-12-22",
    "agenda_code": "TfgOnX7",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/billiontoone"
   },
@@ -2490,6 +5897,7 @@
    "announced_on": "2026-12-23",
    "last_year_as": "Alphatec",
    "agenda_code": "KzXI-Fy",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/alphatec"
   },
@@ -2510,6 +5918,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/beta-bionics-present-45th-annual-211100352.html",
    "announced_on": "2026-12-16",
    "agenda_code": "UUzKY2t",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/beta-bionics"
   },
@@ -2530,6 +5939,7 @@
    "source_url": "https://www.biospace.com/press-releases/claris-biotherapeutics-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-07",
    "agenda_code": "n_fyYMy",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/claris-biotherapeutics"
   },
@@ -2550,6 +5960,7 @@
    "source_url": "https://www.prnewswire.com/news-releases/minimed-to-participate-in-jp-morgan-2027-healthcare-conference-302968637.html",
    "announced_on": "2026-12-16",
    "agenda_code": "oEgeWP8",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/minimed"
   },
@@ -2570,6 +5981,13 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/opus-genetics-present-j-p-120000051.html",
    "announced_on": "2026-12-08",
    "agenda_code": "4FGUevm",
+   "drugs_in_trials": [
+    {
+     "disease": "Leber congenital amaurosis",
+     "id": "leber-congenital-amaurosis",
+     "drugs": 2
+    }
+   ],
    "starts_at": "2027-01-13T23:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/opus-genetics"
   },
@@ -2590,6 +6008,7 @@
    "source_url": "https://finviz.com/news/434669/twist-bioscience-to-present-at-jp-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-17",
    "agenda_code": "haHlIEk",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-13T23:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/twist-bioscience"
   },
@@ -2610,6 +6029,13 @@
    "source_url": "https://www.biospace.com/press-releases/arnatar-therapeutics-to-present-emerging-clinical-data-supporting-its-first-in-class-act-up1-protein-upregulation-platform-at-the-45th-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-09",
    "agenda_code": "RshB2fj",
+   "drugs_in_trials": [
+    {
+     "disease": "high blood pressure",
+     "id": "high-blood-pressure",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-14T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/arnatar-therapeutics"
   },
@@ -2630,6 +6056,7 @@
    "source_url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/embecta-to-participate-at-the-jp-morgan-2027-healthcare-conference/2494015",
    "announced_on": "2026-12-17",
    "agenda_code": "f5TAdbd",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-14T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/embecta"
   },
@@ -2650,6 +6077,7 @@
    "source_url": "https://finviz.com/news/434241/neogen-to-participate-in-45th-annual-jp-morgan-healthcare-conference",
    "announced_on": "2026-12-16",
    "agenda_code": "FINnVCP",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-14T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/neogen"
   },
@@ -2670,6 +6098,7 @@
    "source_url": "https://www.biospace.com/press-releases/alpha-tau-to-present-at-the-j-p-morgan-2027-healthcare-conference",
    "announced_on": "2026-12-15",
    "agenda_code": "zkcRXPM",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-14T01:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/alpha-tau-medical"
   },
@@ -2690,6 +6119,18 @@
    "source_url": "https://www.prnewswire.com/news-releases/precigen-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302972355.html",
    "announced_on": "2026-12-21",
    "agenda_code": "jDAl8t-",
+   "drugs_in_trials": [
+    {
+     "disease": "HPV",
+     "id": "hpv",
+     "drugs": 2
+    },
+    {
+     "disease": "ovarian cancer",
+     "id": "ovarian-cancer",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-14T01:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/precigen"
   },
@@ -2710,6 +6151,7 @@
    "source_url": "https://www.fresenius.com/financial-calendar",
    "announced_on": null,
    "agenda_code": "PnsNN1U",
+   "drugs_in_trials": [],
    "starts_at": null,
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/fresenius"
   },
@@ -2730,6 +6172,7 @@
    "source_url": "https://www.medacta.com/EN/financial-calendar",
    "announced_on": null,
    "agenda_code": "oTXbzjV",
+   "drugs_in_trials": [],
    "starts_at": null,
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/medacta-group"
   },
@@ -2750,6 +6193,48 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/kura-oncology-present-45th-annual-213400448.html",
    "announced_on": "2026-12-17",
    "agenda_code": "VrHmm-X",
+   "drugs_in_trials": [
+    {
+     "disease": "acute myeloid leukemia (AML)",
+     "id": "acute-myeloid-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "acute lymphoblastic leukemia (ALL)",
+     "id": "acute-lymphoblastic-leukemia",
+     "drugs": 1
+    },
+    {
+     "disease": "GIST (gastrointestinal stromal tumor)",
+     "id": "gist",
+     "drugs": 1
+    },
+    {
+     "disease": "myelodysplastic syndromes",
+     "id": "myelodysplastic-syndromes",
+     "drugs": 1
+    },
+    {
+     "disease": "colorectal cancer",
+     "id": "colorectal-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "kidney cancer",
+     "id": "kidney-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "pancreatic cancer",
+     "id": "pancreatic-cancer",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-14T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/kura-oncology"
   },
@@ -2770,6 +6255,28 @@
    "source_url": "https://www.biospace.com/press-releases/climb-bio-to-present-at-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-28",
    "agenda_code": "KQJa1fg",
+   "drugs_in_trials": [
+    {
+     "disease": "immune thrombocytopenia",
+     "id": "immune-thrombocytopenia",
+     "drugs": 1
+    },
+    {
+     "disease": "lupus",
+     "id": "lupus",
+     "drugs": 1
+    },
+    {
+     "disease": "membranous nephropathy",
+     "id": "membranous-nephropathy",
+     "drugs": 1
+    },
+    {
+     "disease": "IgA nephropathy",
+     "id": "iga-nephropathy",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-14T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/climb-bio"
   },
@@ -2790,6 +6297,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/cytek-biosciences-present-45th-annual-213000604.html",
    "announced_on": "2026-12-17",
    "agenda_code": "FZkaQ8j",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-14T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/cytek-biosciences"
   },
@@ -2810,6 +6318,38 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/verastem-oncology-present-45th-annual-123000468.html",
    "announced_on": "2026-12-17",
    "agenda_code": "gBhFK_U",
+   "drugs_in_trials": [
+    {
+     "disease": "pancreatic cancer",
+     "id": "pancreatic-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 3
+    },
+    {
+     "disease": "colorectal cancer",
+     "id": "colorectal-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "endometrial cancer",
+     "id": "endometrial-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "ovarian cancer",
+     "id": "ovarian-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "bile duct cancer",
+     "id": "bile-duct-cancer",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-14T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/verastem-oncology"
   },
@@ -2831,6 +6371,13 @@
    "announced_on": "2026-12-22",
    "last_year_as": "Hemab",
    "agenda_code": "3vtZDSd",
+   "drugs_in_trials": [
+    {
+     "disease": "von Willebrand disease",
+     "id": "von-willebrand-disease",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-14T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/hemab-therapeutics"
   },
@@ -2851,6 +6398,18 @@
    "source_url": "https://www.biospace.com/press-releases/palisade-bio-to-present-pali-2108-clinical-progress-and-2027-priorities-at-the-45th-annual-j-p-morgan-healthcare-conference",
    "announced_on": "2026-12-17",
    "agenda_code": "w7E3fBW",
+   "drugs_in_trials": [
+    {
+     "disease": "ulcerative colitis",
+     "id": "ulcerative-colitis",
+     "drugs": 1
+    },
+    {
+     "disease": "Crohn's disease",
+     "id": "crohns-disease",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-14T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/palisade-bio"
   },
@@ -2871,6 +6430,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/avita-medical-present-45th-annual-124500676.html",
    "announced_on": "2026-12-22",
    "agenda_code": "l_3KNij",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-14T18:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/avita-medical"
   },
@@ -2891,6 +6451,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/senseonics-holdings-inc-participate-j-210500227.html",
    "announced_on": "2026-12-17",
    "agenda_code": "jqT0-hb",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-14T18:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/senseonics"
   },
@@ -2911,6 +6472,13 @@
    "source_url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/ardelyx-to-present-at-the-45th-annual-jp-morgan-healthcare-conference/2496138",
    "announced_on": "2026-12-22",
    "agenda_code": "u6a-Jif",
+   "drugs_in_trials": [
+    {
+     "disease": "irritable bowel syndrome",
+     "id": "irritable-bowel-syndrome",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-14T19:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/ardelyx"
   },
@@ -2931,6 +6499,28 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/pharmaessentia-present-45th-annual-j-130000893.html",
    "announced_on": "2026-12-14",
    "agenda_code": "i7x8vFG",
+   "drugs_in_trials": [
+    {
+     "disease": "myelofibrosis",
+     "id": "myelofibrosis",
+     "drugs": 1
+    },
+    {
+     "disease": "polycythemia vera",
+     "id": "polycythemia-vera",
+     "drugs": 1
+    },
+    {
+     "disease": "hepatitis B",
+     "id": "hepatitis-b",
+     "drugs": 1
+    },
+    {
+     "disease": "hepatitis D",
+     "id": "hepatitis-d",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-14T19:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/pharmaessentia"
   },
@@ -2951,6 +6541,7 @@
    "source_url": "https://www.prnewswire.com/news-releases/azenta-to-present-at-jp-morgan-2027-healthcare-conference-302972400.html",
    "announced_on": "2026-12-22",
    "agenda_code": "kFxSU0N",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-14T20:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/azenta"
   },
@@ -2971,6 +6562,18 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/candel-therapeutics-present-45th-annual-130500986.html",
    "announced_on": "2026-12-16",
    "agenda_code": "Arq7sbE",
+   "drugs_in_trials": [
+    {
+     "disease": "prostate cancer",
+     "id": "prostate-cancer",
+     "drugs": 1
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-14T20:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/candel-therapeutics"
   },
@@ -2991,6 +6594,7 @@
    "source_url": "https://finviz.com/news/434409/clover-health-to-participate-in-upcoming-investor-conferences",
    "announced_on": "2026-12-16",
    "agenda_code": "2ukab4m",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-14T20:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/clover-health"
   },
@@ -3011,6 +6615,88 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/immunitybio-founder-dr-patrick-soon-123000014.html",
    "announced_on": "2026-12-22",
    "agenda_code": "Y91VJrL",
+   "drugs_in_trials": [
+    {
+     "disease": "head and neck cancer",
+     "id": "head-and-neck-cancer",
+     "drugs": 4
+    },
+    {
+     "disease": "bladder cancer",
+     "id": "bladder-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "non-small cell lung cancer",
+     "id": "non-small-cell-lung-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "colorectal cancer",
+     "id": "colorectal-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "glioblastoma",
+     "id": "glioblastoma",
+     "drugs": 2
+    },
+    {
+     "disease": "kidney cancer",
+     "id": "kidney-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "liver cancer",
+     "id": "liver-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "melanoma",
+     "id": "melanoma",
+     "drugs": 2
+    },
+    {
+     "disease": "Merkel cell carcinoma",
+     "id": "merkel-cell-carcinoma",
+     "drugs": 2
+    },
+    {
+     "disease": "ovarian cancer",
+     "id": "ovarian-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "pancreatic cancer",
+     "id": "pancreatic-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "stomach cancer",
+     "id": "stomach-cancer",
+     "drugs": 2
+    },
+    {
+     "disease": "HPV",
+     "id": "hpv",
+     "drugs": 2
+    },
+    {
+     "disease": "COVID-19",
+     "id": "covid-19",
+     "drugs": 1
+    },
+    {
+     "disease": "long COVID",
+     "id": "long-covid",
+     "drugs": 1
+    },
+    {
+     "disease": "sepsis",
+     "id": "sepsis",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-14T20:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/immunitybio"
   },
@@ -3031,6 +6717,28 @@
    "source_url": "https://www.prnewswire.com/news-releases/everest-medicines-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302973595.html",
    "announced_on": "2026-12-22",
    "agenda_code": "z9mLQxv",
+   "drugs_in_trials": [
+    {
+     "disease": "wet macular degeneration",
+     "id": "wet-macular-degeneration",
+     "drugs": 1
+    },
+    {
+     "disease": "FSGS (focal segmental glomerulosclerosis)",
+     "id": "fsgs",
+     "drugs": 1
+    },
+    {
+     "disease": "IgA nephropathy",
+     "id": "iga-nephropathy",
+     "drugs": 1
+    },
+    {
+     "disease": "membranous nephropathy",
+     "id": "membranous-nephropathy",
+     "drugs": 1
+    }
+   ],
    "starts_at": "2027-01-14T20:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/everest-medicines"
   },
@@ -3051,6 +6759,7 @@
    "source_url": "https://finance.yahoo.com/healthcare/articles/jcr-pharmaceuticals-present-45th-annual-143000451.html",
    "announced_on": "2026-12-22",
    "agenda_code": "lDOnJWN",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-14T20:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/jcr-pharmaceuticals"
   },
@@ -3071,6 +6780,7 @@
    "source_url": "https://www.prnewswire.com/news-releases/lotte-biologics-to-participate-in-the-2027-jp-morgan-healthcare-conference-302970147.html",
    "announced_on": "2026-12-16",
    "agenda_code": "XlT4pqB",
+   "drugs_in_trials": [],
    "starts_at": "2027-01-14T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/lotte-biologics"
   }
