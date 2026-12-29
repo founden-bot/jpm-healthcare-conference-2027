@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NewScience//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NewScience | JPM week planning session
+BEGIN:VEVENT
+UID:workshop-jpm-2027-round-1@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270110T210000Z
+DTEND:20270110T210500Z
+SUMMARY:1/4  Pick your talks | NewScience
+DESCRIPTION:Open the four talks and check current Pacific start times. Mark
+  the companies you need to cover. If the schedule moved\, use its latest t
+ ime.\n\nhttps://newscience.ac/jpm-healthcare-conference-2027?agenda=kyiwgq
+ d._TaOQ9x.G3NeekJ.vLsfwnj&utm_source=jpm_workshop&utm_medium=event&utm_cam
+ paign=jpm27_jan10&utm_content=room#schedule\n\nAll four rounds and team li
+ nks\nhttps://github.com/founden-bot/jpm-healthcare-conference-2027/tree/ma
+ in/workshop
+URL:https://newscience.ac/jpm-healthcare-conference-2027?agenda=kyiwgqd._Ta
+ OQ9x.G3NeekJ.vLsfwnj&utm_source=jpm_workshop&utm_medium=event&utm_campaign
+ =jpm27_jan10&utm_content=room#schedule
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:PT0S
+ACTION:DISPLAY
+DESCRIPTION:Open the next JPM planning task
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-jpm-2027-round-2@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270110T210500Z
+DTEND:20270110T211000Z
+SUMMARY:2/4  Split the overlaps | NewScience
+DESCRIPTION:One person covers Vertex and Takeda. The other covers Novartis 
+ and MBX. Swap in your own companies. Working alone? Check replay availabil
+ ity before choosing a second talk.\n\nhttps://github.com/founden-bot/jpm-h
+ ealthcare-conference-2027/tree/main/workshop\n\nAll four rounds and team l
+ inks\nhttps://github.com/founden-bot/jpm-healthcare-conference-2027/tree/m
+ ain/workshop
+URL:https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main
+ /workshop
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:PT0S
+ACTION:DISPLAY
+DESCRIPTION:Open the next JPM planning task
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-jpm-2027-round-3@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270110T211000Z
+DTEND:20270110T211500Z
+SUMMARY:3/4  Check the Q1 wording | NewScience
+DESCRIPTION:Does the company give a day\, a quarter or a broader window? Co
+ mpare the company wording for the Vertex interim analysis and the Takeda F
+ DA decision. Keep those windows separate.\n\nhttps://newscience.ac/expecte
+ d-trial-results/inaxaplin-apol1-kidney-amplitude?utm_source=jpm_workshop&u
+ tm_medium=event&utm_campaign=jpm27_jan10&utm_content=vertex\n\nAll four ro
+ unds and team links\nhttps://github.com/founden-bot/jpm-healthcare-confere
+ nce-2027/tree/main/workshop
+URL:https://newscience.ac/expected-trial-results/inaxaplin-apol1-kidney-amp
+ litude?utm_source=jpm_workshop&utm_medium=event&utm_campaign=jpm27_jan10&u
+ tm_content=vertex
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:PT0S
+ACTION:DISPLAY
+DESCRIPTION:Open the next JPM planning task
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-jpm-2027-round-4@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270110T211500Z
+DTEND:20270110T212000Z
+SUMMARY:4/4  Save the plan | NewScience
+DESCRIPTION:Save your own selection as a calendar file. Share the agenda li
+ nk with your team. Assign someone to check each announcement again after t
+ he talk.\n\nhttps://newscience.ac/jpm-healthcare-conference-2027?agenda=ky
+ iwgqd._TaOQ9x.G3NeekJ.vLsfwnj&utm_source=jpm_workshop&utm_medium=event&utm
+ _campaign=jpm27_jan10&utm_content=room#schedule\n\nAll four rounds and tea
+ m links\nhttps://github.com/founden-bot/jpm-healthcare-conference-2027/tre
+ e/main/workshop
+URL:https://newscience.ac/jpm-healthcare-conference-2027?agenda=kyiwgqd._Ta
+ OQ9x.G3NeekJ.vLsfwnj&utm_source=jpm_workshop&utm_medium=event&utm_campaign
+ =jpm27_jan10&utm_content=room#schedule
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:PT0S
+ACTION:DISPLAY
+DESCRIPTION:Open the next JPM planning task
+END:VALARM
+END:VEVENT
+END:VCALENDAR
