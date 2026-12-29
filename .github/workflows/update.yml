@@ -24,6 +24,10 @@ jobs:
       - run: '"$RUNNER_TEMP/planner/bin/python" days.py'
         env:
           GITHUB_TOKEN: ${{ github.token }}
+      - name: Who tests drugs for which disease, on one page
+        run: '"$RUNNER_TEMP/planner/bin/python" diseases.py'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - run: python3 events.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
