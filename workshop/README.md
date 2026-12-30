@@ -37,8 +37,10 @@ Pick another update from the [first-quarter results list](https://newscience.ac/
 
 Use **Add to calendar** for your own selection and **Copy agenda link** to share it. A downloaded file is a snapshot. Reopen the link before the presentation to catch changes. You’re done at 1:20 pm.
 
-### For teams following the companies after JPM
+### If your team covers more companies
 
-[Read a sample Vertex brief (PDF)](https://newscience.ac/api/v1/conferences/jpm-healthcare-2027/book?company=vertex-pharmaceuticals&utm_source=jpm_workshop&utm_medium=event&utm_campaign=jpm27_jan10&utm_content=sample). The [full briefing book](https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=jpm_workshop&utm_medium=event&utm_campaign=jpm27_jan10&utm_content=brief) comes with Researcher Pro, free for 21 days without a card. Ongoing team access for up to 10 people, internal data use and automatic updates are included in Institutional Feed. [See the plans and select “Subscribe for my team”](https://newscience.ac/pricing?utm_source=jpm_workshop&utm_medium=event&utm_campaign=jpm27_jan10&utm_content=team).
+[Open the free Vertex samples in Excel and PDF](https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=workshop&utm_campaign=jpm27_jan10&utm_content=samples#team). Find the next FDA decision in the company profile, then open its source. Give one colleague the job of checking that date again after the presentation.
+
+The [team briefing book](https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=workshop&utm_campaign=jpm27_jan10&utm_content=team#team) costs **$149 once for your whole firm**. It includes the full PDF and Excel files with updated downloads for three months. No subscription is required. The four talks, calendars and worksheet above are free.
 
 Independent session by NewScience. Conference admission and webcast access are separate. No affiliation with J.P. Morgan or the presenting companies.
