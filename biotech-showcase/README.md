@@ -2,7 +2,7 @@
 
 At **3 pm Pacific on Tuesday, January 12**, Bryan Hansen of Johnson & Johnson starts a 15-minute neuroscience session in Yosemite A at the Hilton. Denali Therapeutics starts its 40-minute JPM presentation at the same time. Glaukos, ICU Medical, Labcorp and Viatris also start at 3 pm.
 
-[Download the Excel schedule](https://github.com/founden-bot/jpm-healthcare-conference-2027/raw/main/biotech-showcase/jpm-showcase-2027.xlsx) · [Import the calendar](https://github.com/founden-bot/jpm-healthcare-conference-2027/raw/main/biotech-showcase/jpm-showcase-2027.ics) · [Download CSV](https://github.com/founden-bot/jpm-healthcare-conference-2027/raw/main/biotech-showcase/jpm-showcase-2027.csv)
+[Download the Excel schedule](https://github.com/founden-bot/jpm-healthcare-conference-2027/releases/download/biotech-showcase-jpm-2027/jpm-showcase-2027.xlsx) · [Import the calendar](https://github.com/founden-bot/jpm-healthcare-conference-2027/releases/download/biotech-showcase-jpm-2027/jpm-showcase-2027.ics) · [Download CSV](https://github.com/founden-bot/jpm-healthcare-conference-2027/releases/download/biotech-showcase-jpm-2027/jpm-showcase-2027.csv)
 
 In **Team schedule**, type one name in E12 and E13. Both rows flag the overlap. Assign a colleague to one and use column G for the question each person will bring back.
 
