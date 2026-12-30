@@ -1,5 +1,7 @@
 # J.P. Morgan Healthcare Conference 2027: who presents when
 
+> **Python SDK & CLI (`newscience`, zero dependencies):** Install via `pip install git+https://github.com/founden-bot/biotech-event-data.git` (or `pip install newscience`) to query FDA PDUFA dates, 2027 trial readouts, 82-fund 13F biotech holdings, JPM 2027 talks, and 44 live MCP tools directly from Python.
+
 The 45th J.P. Morgan Healthcare Conference is in San Francisco from January 11 to 14, 2027. Each row links to the company's announcement. When the company gives a start time, we show it in San Francisco (PT) and New York (ET).
 
 - [Which JPM 2027 presenters have pending FDA dates, 2027 trial readouts, or stated cash runway?](https://github.com/founden-bot/jpm-healthcare-conference-2027/blob/main/catalysts/jpm-2027-presenters-catalysts.md) · Verified 34-presenter [CSV](https://github.com/founden-bot/jpm-healthcare-conference-2027/blob/main/catalysts/jpm-2027-presenters-catalysts.csv), live filter on NewScience, and [$149 team briefing book + Excel overlap planner](https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=readme&utm_campaign=jpm27_catalysts#team).
