@@ -2,6 +2,7 @@
 
 The 45th J.P. Morgan Healthcare Conference is in San Francisco from January 11 to 14, 2027. Each row links to the company's announcement. When the company gives a start time, we show it in San Francisco (PT) and New York (ET).
 
+- [Biotech Showcase and JPM at the same time](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/biotech-showcase) · Free 19-entry Excel schedule, calendar and CSV. Decide who covers Denali and the Johnson & Johnson neuroscience session.
 - [Join the free Jan 10 planning session (1:00 to 1:20 pm PT)](https://luma.com/mf0yqqii) or open the [self-guided workshop materials](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/workshop) (printable worksheet, editable coverage sheet, and 4-prompt calendar timer) to divide overlapping talks before Monday morning.
 - [Which company talks start during your side event?](https://github.com/founden-bot/jpm-healthcare-conference-2027/blob/main/data/jpm-2027-side-event-talks.md) Choose a panel, breakfast or reception and open the talks for a colleague to cover.
 - [Choose an editable JPM agenda by field or fund](https://github.com/founden-bot/jpm-healthcare-conference-2027/blob/main/coverage-2026-12-28.md). See which talks collide and share coverage with a colleague.

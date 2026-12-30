@@ -1,0 +1,306 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NewScience//Conference schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:My JPM 2027 agenda
+BEGIN:VEVENT
+UID:jpm-week-2027-showcase-53abac3e-a85f-4a45-aa77-b2c994ceb05d@newscience
+ .ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270111T171500Z
+DTEND:20270111T173000Z
+SUMMARY:Biotech Showcase · Diagnostics & Personalized Medicine
+DESCRIPTION:Monday\, January 11\, 9:15 AM to 9:30 AM PT.\nAnalyst overview
+  · John Vandermosten\, Zacks Investment Research\nYosemite A\, Hilton Sa
+ n Francisco Union Square\, 333 O'Farrell St\nTicket needed\nAdding this e
+ vent does not reserve a place. Details: https://newscience.ac/jpm-healthc
+ are-conference-2027/events#biotech-showcase-2027
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-sh
+ owcase-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-showcase-b3660d03-ab0f-4d54-a949-b156ad5bf7d1@newscience
+ .ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270111T214500Z
+DTEND:20270111T220000Z
+SUMMARY:Biotech Showcase · Immunology\, Inflammation & Dermatology
+DESCRIPTION:Monday\, January 11\, 1:45 PM to 2:00 PM PT.\nAnalyst overview
+  · Michael King Jr.\, Rodman & Renshaw\nYosemite C\, Hilton San Francisc
+ o Union Square\, 333 O'Farrell St\nTicket needed\nAdding this event does 
+ not reserve a place. Details: https://newscience.ac/jpm-healthcare-confer
+ ence-2027/events#biotech-showcase-2027
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-sh
+ owcase-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-showcase-5264c7a2-de58-460d-803d-615926deea80@newscience
+ .ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270111T214500Z
+DTEND:20270111T220000Z
+SUMMARY:Biotech Showcase · Oncology & Immuno-Oncology
+DESCRIPTION:Monday\, January 11\, 1:45 PM to 2:00 PM PT.\nAnalyst overview
+  · Andres Maldonado\, H.C. Wainwright\nYosemite A\, Hilton San Francisco
+  Union Square\, 333 O'Farrell St\nTicket needed\nAdding this event does n
+ ot reserve a place. Details: https://newscience.ac/jpm-healthcare-confere
+ nce-2027/events#biotech-showcase-2027
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-sh
+ owcase-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-showcase-2f0cd34f-97ba-4749-a0bc-0dfc89e4c3dc@newscience
+ .ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270111T223000Z
+DTEND:20270111T224500Z
+SUMMARY:Biotech Showcase · Oncology & Immuno-Oncology
+DESCRIPTION:Monday\, January 11\, 2:30 PM to 2:45 PM PT.\nSearch and evalu
+ ation · Chris Haskell\, Johnson & Johnson\nYosemite A\, Hilton San Franc
+ isco Union Square\, 333 O'Farrell St\nTicket needed\nAdding this event do
+ es not reserve a place. Details: https://newscience.ac/jpm-healthcare-con
+ ference-2027/events#biotech-showcase-2027
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-sh
+ owcase-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-showcase-7a1657c8-693f-4520-9a46-142826e051b3@newscience
+ .ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270111T224500Z
+DTEND:20270111T230000Z
+SUMMARY:Biotech Showcase · Immunology\, Inflammation & Dermatology
+DESCRIPTION:Monday\, January 11\, 2:45 PM to 3:00 PM PT.\nSearch and evalu
+ ation · Toby Richardson\, Johnson & Johnson\nYosemite C\, Hilton San Fra
+ ncisco Union Square\, 333 O'Farrell St\nTicket needed\nAdding this event 
+ does not reserve a place. Details: https://newscience.ac/jpm-healthcare-c
+ onference-2027/events#biotech-showcase-2027
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-sh
+ owcase-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-showcase-a33968d9-f413-4cff-ae10-9bf5925f1083@newscience
+ .ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270112T171000Z
+DTEND:20270112T173000Z
+SUMMARY:Biotech Showcase · Oncology & Immuno-Oncology
+DESCRIPTION:Tuesday\, January 12\, 9:10 AM to 9:30 AM PT.\nAnalyst overvie
+ w · Eric Blouin\, Ipsos Healthcare Advisory\nYosemite A\, Hilton San Fra
+ ncisco Union Square\, 333 O'Farrell St\nTicket needed\nAdding this event 
+ does not reserve a place. Details: https://newscience.ac/jpm-healthcare-c
+ onference-2027/events#biotech-showcase-2027
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-sh
+ owcase-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-showcase-7aa7b766-2b7e-4fd8-935f-b4fd983eacc4@newscience
+ .ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270112T171500Z
+DTEND:20270112T173000Z
+SUMMARY:Biotech Showcase · Cell & Gene Therapy\, Hematology & Transplant 
+ Medicine
+DESCRIPTION:Tuesday\, January 12\, 9:15 AM to 9:30 AM PT.\nAnalyst overvie
+ w · Sara Nik\, H.C. Wainwright\nFranciscan B\, Hilton San Francisco Unio
+ n Square\, 333 O'Farrell St\nTicket needed\nAdding this event does not re
+ serve a place. Details: https://newscience.ac/jpm-healthcare-conference-2
+ 027/events#biotech-showcase-2027
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-sh
+ owcase-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-showcase-47294e29-c4b6-4e30-bf88-363bea2fa942@newscience
+ .ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270112T191500Z
+DTEND:20270112T193000Z
+SUMMARY:Biotech Showcase · Rare disease launches
+DESCRIPTION:Tuesday\, January 12\, 11:15 AM to 11:30 AM PT.\nAnalyst overv
+ iew\nFranciscan C\, Hilton San Francisco Union Square\, 333 O'Farrell St\
+ nTicket needed\nAdding this event does not reserve a place. Details: http
+ s://newscience.ac/jpm-healthcare-conference-2027/events#biotech-showcase-
+ 2027
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-sh
+ owcase-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-henry-schein@newscience.ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270112T191500Z
+DTEND:20270112T195500Z
+SUMMARY:Henry Schein (HSIC) at JPM 2027
+DESCRIPTION:Starts at 11:15 AM PT\, 2:15 PM ET. The end is our estimate.\n
+ Speaker: Fred Lowery\, CEO and Emmanuel Caprais\, CFO\nListen on henrysch
+ ein.com\nIn the company's words: Fred Lowery\, Chief Executive Officer\, 
+ and Emmanuel Caprais\, Chief Financial Officer\, will present at J.P. Mor
+ gan's Healthcare Investor Conference on Tuesday\, January 12\, 2027\, at 
+ 11:15 a.m. PST / 2:15 p.m. EST\, at The Westin St. Francis hotel in San F
+ rancisco.\nhttps://newscience.ac/jpm-healthcare-conference-2027/henry-sch
+ ein
+URL:https://newscience.ac/jpm-healthcare-conference-2027/henry-schein
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-showcase-a96d0092-fada-46f2-9e82-a6f7340f99da@newscience
+ .ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270112T214500Z
+DTEND:20270112T220000Z
+SUMMARY:Biotech Showcase · Neuroscience & Brain Health
+DESCRIPTION:Tuesday\, January 12\, 1:45 PM to 2:00 PM PT.\nAnalyst overvie
+ w · Kambiz Yazdi\, BTIG\nYosemite A\, Hilton San Francisco Union Square\
+ , 333 O'Farrell St\nTicket needed\nAdding this event does not reserve a p
+ lace. Details: https://newscience.ac/jpm-healthcare-conference-2027/event
+ s#biotech-showcase-2027
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-sh
+ owcase-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-showcase-8ec44133-4316-4fd4-83f5-646d905f931c@newscience
+ .ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270112T230000Z
+DTEND:20270112T231500Z
+SUMMARY:Biotech Showcase · Neuroscience & Brain Health
+DESCRIPTION:Tuesday\, January 12\, 3:00 PM to 3:15 PM PT.\nSearch and eval
+ uation · Bryan Hansen\, Johnson & Johnson\nYosemite A\, Hilton San Franc
+ isco Union Square\, 333 O'Farrell St\nTicket needed\nAdding this event do
+ es not reserve a place. Details: https://newscience.ac/jpm-healthcare-con
+ ference-2027/events#biotech-showcase-2027
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-sh
+ owcase-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-denali-therapeutics@newscience.ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270112T230000Z
+DTEND:20270112T234000Z
+SUMMARY:Denali Therapeutics (DNLI) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET.\nListen on investors.denali
+ therapeutics.com\nIn the company's words: J.P. Morgan 2027 Healthcare Jan
+  12\, 2027 | 3:00 PM to 3:40 PM PST\nhttps://newscience.ac/jpm-healthcare
+ -conference-2027/denali-therapeutics
+URL:https://newscience.ac/jpm-healthcare-conference-2027/denali-therapeuti
+ cs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-glaukos@newscience.ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270112T230000Z
+DTEND:20270112T234000Z
+SUMMARY:Glaukos (GKOS) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET. The end is our estimate.\nL
+ isten on investors.glaukos.com\nIn the company's words: today announced t
+ hat its management is scheduled to participate in the 45th Annual J.P. Mo
+ rgan Healthcare Conference on Tuesday\, January 12\, 2027\, at 3:00 p.m. 
+ PT in San Francisco\, CA.\nhttps://newscience.ac/jpm-healthcare-conferenc
+ e-2027/glaukos
+URL:https://newscience.ac/jpm-healthcare-conference-2027/glaukos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-icu-medical@newscience.ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270112T230000Z
+DTEND:20270112T234000Z
+SUMMARY:ICU Medical (ICUI) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET. The end is our estimate.\nL
+ isten on icumed.com\nIn the company's words: today announced that managem
+ ent will participate in the J.P. Morgan 2027 Healthcare Conference in San
+  Francisco on Tuesday\, January 12\, 2027. The presentation will begin at
+  3:00 p.m. PT (6:00 p.m. ET)\nhttps://newscience.ac/jpm-healthcare-confer
+ ence-2027/icu-medical
+URL:https://newscience.ac/jpm-healthcare-conference-2027/icu-medical
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-labcorp@newscience.ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270112T230000Z
+DTEND:20270112T234000Z
+SUMMARY:Labcorp (LH) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET. The end is our estimate.\nL
+ isten on ir.labcorp.com\nIn the company's words: announced today that the
+  company will participate in a fireside chat at the 45th Annual J.P. Morg
+ an Healthcare Conference on Tuesday\, Jan. 12 at 3 p.m. PST.\nhttps://new
+ science.ac/jpm-healthcare-conference-2027/labcorp
+URL:https://newscience.ac/jpm-healthcare-conference-2027/labcorp
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027-viatris@newscience.ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270112T230000Z
+DTEND:20270112T234000Z
+SUMMARY:Viatris (VTRS) at JPM 2027
+DESCRIPTION:Starts at 3:00 PM PT\, 6:00 PM ET. The end is our estimate.\nL
+ isten on investor.viatris.com\nIn the company's words: the Company will p
+ resent at the 45 th Annual J.P. Morgan Healthcare Conference on Tuesday\,
+  Jan. 12\, 2027. The Company's presentation and fireside chat will begin 
+ at 3 p.m. PT / 6 p.m. ET.\nhttps://newscience.ac/jpm-healthcare-conferenc
+ e-2027/viatris
+URL:https://newscience.ac/jpm-healthcare-conference-2027/viatris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-showcase-57aef1fc-030f-45f8-9d06-ddea8dbd78d9@newscience
+ .ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270112T231500Z
+DTEND:20270112T233000Z
+SUMMARY:Biotech Showcase · Oncology & Immuno-Oncology
+DESCRIPTION:Tuesday\, January 12\, 3:15 PM to 3:30 PM PT.\nAnalyst overvie
+ w\nFranciscan C\, Hilton San Francisco Union Square\, 333 O'Farrell St\nT
+ icket needed\nAdding this event does not reserve a place. Details: https:
+ //newscience.ac/jpm-healthcare-conference-2027/events#biotech-showcase-20
+ 27
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-sh
+ owcase-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-showcase-1a5de9b8-b04e-46bb-b839-6dc02d6ca12c@newscience
+ .ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270113T180000Z
+DTEND:20270113T181500Z
+SUMMARY:Biotech Showcase · Next Wave of Therapeutics
+DESCRIPTION:Wednesday\, January 13\, 10:00 AM to 10:15 AM PT.\nSearch and 
+ evaluation · Rodrigo Rodrigues\, Johnson & Johnson\nFranciscan B\, Hilto
+ n San Francisco Union Square\, 333 O'Farrell St\nTicket needed\nAdding th
+ is event does not reserve a place. Details: https://newscience.ac/jpm-hea
+ lthcare-conference-2027/events#biotech-showcase-2027
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-sh
+ owcase-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-showcase-d5237fd0-51fa-46bd-a8e9-b020bf625ad5@newscience
+ .ac
+DTSTAMP:20261230T000000Z
+DTSTART:20270113T223000Z
+DTEND:20270113T224500Z
+SUMMARY:Biotech Showcase · Musculoskeletal & Ophthalmic Therapeutics
+DESCRIPTION:Wednesday\, January 13\, 2:30 PM to 2:45 PM PT.\nSearch and ev
+ aluation\nFranciscan C\, Hilton San Francisco Union Square\, 333 O'Farrel
+ l St\nTicket needed\nAdding this event does not reserve a place. Details:
+  https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-show
+ case-2027
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-sh
+ owcase-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
