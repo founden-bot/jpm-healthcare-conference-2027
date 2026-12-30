@@ -360,6 +360,19 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#synexis-hea
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-2027-global-biopharma-summit@newscience.ac
+DTSTAMP:20261229T000000Z
+DTSTART:20270110T203000Z
+DTEND:20270111T023000Z
+SUMMARY:2027 Global Biopharma Summit (MSQ Ventures and Jones Day)
+DESCRIPTION:Sunday\, January 10\, 12:30 PM to 6:30 PM PT.\nJones Day\nAddin
+ g this event does not reserve a place. Details: https://newscience.ac/jpm-
+ healthcare-conference-2027/events#2027-global-biopharma-summit
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#2027-global
+ -biopharma-summit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-sapa-investment-forum-jpm@newscience.ac
 DTSTAMP:20261229T000000Z
 DTSTART:20270110T203000Z
@@ -880,19 +893,6 @@ DESCRIPTION:Sunday\, January 10. The host gives no time.\nMarines' Memorial
  neuroscience-innovation-forum
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#10th-annual
  -neuroscience-innovation-forum
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jpm-week-2027-2027-global-biopharma-summit@newscience.ac
-DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:2027 Global Biopharma Summit (MSQ Ventures and Jones Day)
-DESCRIPTION:Sunday\, January 10. The host gives no time.\nJones Day\nAdding
-  this event does not reserve a place. Details: https://newscience.ac/jpm-h
- ealthcare-conference-2027/events#2027-global-biopharma-summit
-URL:https://newscience.ac/jpm-healthcare-conference-2027/events#2027-global
- -biopharma-summit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
