@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you cite this JPM Healthcare Conference 2027 catalyst and schedule dataset, please cite it as below."
+title: "J.P. Morgan Healthcare Conference 2027: Confirmed Presenters, Near-Term Catalysts, and Biotech Showcase Overlaps"
+version: "1.2.0"
+date-released: "2026-12-30"
+url: "https://newscience.ac/jpm-healthcare-conference-2027/catalysts"
+repository-code: "https://github.com/founden-bot/jpm-healthcare-conference-2027"
+doi: "10.5281/zenodo.25788791"
+license: CC-BY-4.0
+authors:
+  - name: "NewScience (O-mega Enterprise, Inc.)"
