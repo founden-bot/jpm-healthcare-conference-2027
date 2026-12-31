@@ -258,3 +258,10 @@ Side-by-side comparison matrices of 3 to 15 competing sponsors and AI-designed c
 - **Open dataset archive with DataCite DOI (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25732663](https://doi.org/10.5281/zenodo.25732663)
 - **Technical walkthrough (Python, JSON & MCP):** [Dev.to Guide](https://dev.to/newscience_ac/comparing-12-biotech-big-pharma-peer-slates-ahead-of-jpm-2027-on-live-clinicaltrialsgov-4jlk)
 - **Institutional Biotech Event Data Feed ($299/month) & AWS Marketplace:** [https://newscience.ac/biotech-event-data](https://newscience.ac/biotech-event-data) | [AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-rtsgilmsydihm)
+
+
+## Pre-JPM 2027 Clinical & 4-Domain Physical-Artifact Proof Pack (Dec 31, 2026)
+
+- **2-Page Thin-Proof Pack (Zenodo DataCite DOI):** https://doi.org/10.5281/zenodo.25826651
+- **Live Clinical Portfolio Verification (NDI v2.6.1 on newscience.ac):** `0.7622` Full T0 AUROC on `N=48` unseen non-retracted clinical portfolios (`p=0.0157`; `0/24` approved breakthrough FN); newly validated 4-domain physical-artifact verification (`0.7529` on `N=64`, `0.7406` pooled `N=206`, `0/103` anchor-RW FP) entering server-only rollout.
+- **Live Zero-Auth Audit & Pre-JPM Access:** [Audit Papers Live](https://newscience.ac/discoveries?mode=portfolio&utm_source=github&utm_medium=readme&utm_campaign=jpm_2027_repos) | [JPM 2027 Team Briefing Book ($149)](https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=readme&utm_campaign=jpm_2027_repos) | [21-Day Free Pro Trial](https://newscience.ac/pricing?utm_source=github&utm_medium=readme&utm_campaign=jpm_2027_repos) | [10-Min OSF Blind Audit (`NDI-BC-2026-01`)](https://newscience.ac/validation?utm_source=github&utm_medium=readme&utm_campaign=jpm_2027_repos)
