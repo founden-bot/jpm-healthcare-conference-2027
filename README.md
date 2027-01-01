@@ -259,9 +259,13 @@ Side-by-side comparison matrices of 3 to 15 competing sponsors and AI-designed c
 - **Technical walkthrough (Python, JSON & MCP):** [Dev.to Guide](https://dev.to/newscience_ac/comparing-12-biotech-big-pharma-peer-slates-ahead-of-jpm-2027-on-live-clinicaltrialsgov-4jlk)
 - **Institutional Biotech Event Data Feed ($299/month) & AWS Marketplace:** [https://newscience.ac/biotech-event-data](https://newscience.ac/biotech-event-data) | [AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-rtsgilmsydihm)
 
+## Correction, 1 January 2027: our paper-check figures
 
-## Pre-JPM 2027 Clinical & 4-Domain Physical-Artifact Proof Pack (Dec 31, 2026)
+From 31 December 2026 to 1 January 2027 this section linked a NewScience proof pack and gave figures for how well our score separates sound sets of papers from unsound ones (AUROC `0.7622` on clinical sets, `0.7529` on other sets, `0.7406` on all of them, with p-values against citation counts and journal rank). **Please do not use them.** The proof pack is withdrawn.
 
-- **2-Page Thin-Proof Pack (Zenodo DataCite DOI):** https://doi.org/10.5281/zenodo.25826651
-- **Live Clinical Portfolio Verification (NDI v2.6.1 on newscience.ac):** `0.7622` Full T0 AUROC on `N=48` unseen non-retracted clinical portfolios (`p=0.0157`; `0/24` approved breakthrough FN); newly validated 4-domain physical-artifact verification (`0.7529` on `N=64`, `0.7406` pooled `N=206`, `0/103` anchor-RW FP) entering server-only rollout.
-- **Live Zero-Auth Audit & Pre-JPM Access:** [Audit Papers Live](https://newscience.ac/discoveries?mode=portfolio&utm_source=github&utm_medium=readme&utm_campaign=jpm_2027_repos) | [JPM 2027 Team Briefing Book ($149)](https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=readme&utm_campaign=jpm_2027_repos) | [21-Day Free Pro Trial](https://newscience.ac/pricing?utm_source=github&utm_medium=readme&utm_campaign=jpm_2027_repos) | [10-Min OSF Blind Audit (`NDI-BC-2026-01`)](https://newscience.ac/validation?utm_source=github&utm_medium=readme&utm_campaign=jpm_2027_repos)
+- **Now:** AUROC 0.74 on 206 sets of papers: 0.85 for 94 commercial portfolios, 0.75 for 64 sets without clinical trials and 0.73 for 48 clinical sets. The score predicts no better than simple counts: on 400 sets where half of the papers were retracted later it reached 0.86, publication counts 0.85 and one plain question to an AI model 0.97.
+- **Not affected:** the data in this repository. It comes from public sources and does not depend on any score.
+- **All corrected results:** https://doi.org/10.5281/zenodo.25819332 and https://newscience.ac/validation
+- **Check papers live, no account needed:** [newscience.ac/discoveries](https://newscience.ac/discoveries?mode=portfolio&utm_source=github&utm_medium=readme&utm_campaign=jpm_2027_repos)
+- **JPM 2027 team briefing book ($149):** [newscience.ac](https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=readme&utm_campaign=jpm_2027_repos)
+- **Researcher Pro, 21 days free:** [newscience.ac/pricing](https://newscience.ac/pricing?utm_source=github&utm_medium=readme&utm_campaign=jpm_2027_repos)
