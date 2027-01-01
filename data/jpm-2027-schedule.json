@@ -1,7 +1,7 @@
 {
  "source": "NewScience",
  "page": "https://newscience.ac/jpm-healthcare-conference-2027",
- "read_on": "2026-12-30",
+ "read_on": "2027-01-01",
  "conference": {
   "id": "jpm-healthcare-2027",
   "name": "J.P. Morgan Healthcare Conference 2027",
@@ -14,7 +14,7 @@
   "city": "San Francisco",
   "venue": "Westin St. Francis hotel"
  },
- "count": 144,
+ "count": 156,
  "same_start": [
   {
    "starts_at": "2027-01-11T15:30:00.000Z",
@@ -140,16 +140,17 @@
    "starts_at": "2027-01-11T22:15:00.000Z",
    "companies": [
     "definium-therapeutics",
+    "guardant-health",
     "madrigal-pharmaceuticals",
     "moderna",
     "regeneron",
     "replimune"
    ],
    "jpm_agenda": {
-    "count": 5,
-    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=mrAC3dz.pRDrO3v.eJYCkDP.5BM9Lh-.gXzLE21#schedule",
-    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=definium-therapeutics,madrigal-pharmaceuticals,moderna,regeneron,replimune",
-    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=definium-therapeutics,madrigal-pharmaceuticals,moderna,regeneron,replimune"
+    "count": 6,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=mrAC3dz.1nM79WA.pRDrO3v.eJYCkDP.5BM9Lh-.gXzLE21#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=definium-therapeutics,guardant-health,madrigal-pharmaceuticals,moderna,regeneron,replimune",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=definium-therapeutics,guardant-health,madrigal-pharmaceuticals,moderna,regeneron,replimune"
    }
   },
   {
@@ -333,55 +334,60 @@
    "starts_at": "2027-01-13T16:15:00.000Z",
    "companies": [
     "atricure",
+    "heartflow",
+    "pulse-biosciences",
     "regenxbio",
     "waystar"
    ],
    "jpm_agenda": {
-    "count": 3,
-    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=0mAs8Wg.7KKBQya.0IsMw9B#schedule",
-    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=atricure,regenxbio,waystar",
-    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=atricure,regenxbio,waystar"
+    "count": 5,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=0mAs8Wg.VI-_Ymv.mE_Hb-m.7KKBQya.0IsMw9B#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=atricure,heartflow,pulse-biosciences,regenxbio,waystar",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=atricure,heartflow,pulse-biosciences,regenxbio,waystar"
    }
   },
   {
    "starts_at": "2027-01-13T17:00:00.000Z",
    "companies": [
     "generate-biomedicines",
+    "globus-medical",
     "intuitive-surgical",
     "legend-biotech"
    ],
    "jpm_agenda": {
-    "count": 3,
-    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=oLoH1L8.c-3NwMx.TaJVFrn#schedule",
-    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=generate-biomedicines,intuitive-surgical,legend-biotech",
-    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=generate-biomedicines,intuitive-surgical,legend-biotech"
+    "count": 4,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=oLoH1L8.UxZ0h6W.c-3NwMx.TaJVFrn#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=generate-biomedicines,globus-medical,intuitive-surgical,legend-biotech",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=generate-biomedicines,globus-medical,intuitive-surgical,legend-biotech"
    }
   },
   {
    "starts_at": "2027-01-13T17:45:00.000Z",
    "companies": [
     "freenome",
+    "irhythm-technologies",
     "sellas-life-sciences"
    ],
    "jpm_agenda": {
-    "count": 2,
-    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=qgFk0VF.jNhGs1M#schedule",
-    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=freenome,sellas-life-sciences",
-    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=freenome,sellas-life-sciences"
+    "count": 3,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=qgFk0VF.aLg5HNt.jNhGs1M#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=freenome,irhythm-technologies,sellas-life-sciences",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=freenome,irhythm-technologies,sellas-life-sciences"
    }
   },
   {
    "starts_at": "2027-01-13T19:15:00.000Z",
    "companies": [
+    "adaptive-biotechnologies",
     "beam-therapeutics",
     "eyepoint",
     "grail"
    ],
    "jpm_agenda": {
-    "count": 3,
-    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=3r_Bn8w.zncecO5.P-LFJyV#schedule",
-    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=beam-therapeutics,eyepoint,grail",
-    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=beam-therapeutics,eyepoint,grail"
+    "count": 4,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=QGLIlHM.3r_Bn8w.zncecO5.P-LFJyV#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=adaptive-biotechnologies,beam-therapeutics,eyepoint,grail",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=adaptive-biotechnologies,beam-therapeutics,eyepoint,grail"
    }
   },
   {
@@ -401,13 +407,15 @@
    "starts_at": "2027-01-13T22:15:00.000Z",
    "companies": [
     "4d-molecular-therapeutics",
-    "billiontoone"
+    "billiontoone",
+    "genedx",
+    "kestra-medical"
    ],
    "jpm_agenda": {
-    "count": 2,
-    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=P2WrOZd.TfgOnX7#schedule",
-    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=4d-molecular-therapeutics,billiontoone",
-    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=4d-molecular-therapeutics,billiontoone"
+    "count": 4,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=P2WrOZd.TfgOnX7.2GnsSX2.swMJpXu#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=4d-molecular-therapeutics,billiontoone,genedx,kestra-medical",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=4d-molecular-therapeutics,billiontoone,genedx,kestra-medical"
    }
   },
   {
@@ -430,13 +438,14 @@
    "starts_at": "2027-01-13T23:45:00.000Z",
    "companies": [
     "carlsmed",
+    "si-bone",
     "twist-bioscience"
    ],
    "jpm_agenda": {
-    "count": 2,
-    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=amm11Ng.haHlIEk#schedule",
-    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=carlsmed,twist-bioscience",
-    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=carlsmed,twist-bioscience"
+    "count": 3,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=amm11Ng.5QbRJ4i.haHlIEk#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=carlsmed,si-bone,twist-bioscience",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=carlsmed,si-bone,twist-bioscience"
    }
   },
   {
@@ -444,13 +453,14 @@
    "companies": [
     "arnatar-therapeutics",
     "embecta",
+    "mobia-medical",
     "neogen"
    ],
    "jpm_agenda": {
-    "count": 3,
-    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=RshB2fj.f5TAdbd.FINnVCP#schedule",
-    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=arnatar-therapeutics,embecta,neogen",
-    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=arnatar-therapeutics,embecta,neogen"
+    "count": 4,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=RshB2fj.f5TAdbd.fjI0E4G.FINnVCP#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=arnatar-therapeutics,embecta,mobia-medical,neogen",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=arnatar-therapeutics,embecta,mobia-medical,neogen"
    }
   },
   {
@@ -470,13 +480,14 @@
    "starts_at": "2027-01-14T16:15:00.000Z",
    "companies": [
     "axogen",
-    "kura-oncology"
+    "kura-oncology",
+    "treace-medical"
    ],
    "jpm_agenda": {
-    "count": 2,
-    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=AGR4gTZ.VrHmm-X#schedule",
-    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=axogen,kura-oncology",
-    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=axogen,kura-oncology"
+    "count": 3,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=AGR4gTZ.VrHmm-X.kCw6OmX#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=axogen,kura-oncology,treace-medical",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=axogen,kura-oncology,treace-medical"
    }
   },
   {
@@ -3458,6 +3469,27 @@
    ],
    "starts_at": "2027-01-11T22:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/definium-therapeutics"
+  },
+  {
+   "slug": "guardant-health",
+   "company": "Guardant Health",
+   "ticker": "GH",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes blood tests for cancer screening, recurrence monitoring, and treatment selection",
+   "day": "2027-01-11",
+   "time_pt": "14:15",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "guardanthealth.com",
+   "quote": "Guardant Health's management is scheduled to present and participate in a Q&A session on Monday, January 11, 2027, at 2:15 p.m. Pacific Time / 5:15 p.m. Eastern Time.",
+   "source_url": "https://www.biospace.com/press-releases/guardant-health-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference",
+   "announced_on": "2026-12-31",
+   "agenda_code": "1nM79WA",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-11T22:15:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/guardant-health"
   },
   {
    "slug": "madrigal-pharmaceuticals",
@@ -6770,6 +6802,48 @@
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/atricure"
   },
   {
+   "slug": "heartflow",
+   "company": "HeartFlow",
+   "ticker": "HTFL",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "uses AI cardiac CT modeling to diagnose coronary artery disease noninvasively",
+   "day": "2027-01-13",
+   "time_pt": "08:15",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "ir.heartflow.com",
+   "quote": "The presentation will take place in San Francisco on Wednesday, January 13, 2027, at 8:15 a.m. PT / 11:15 a.m. ET.",
+   "source_url": "https://www.manilatimes.net/2026/12/31/tmt-newswire/globenewswire/heartflow-to-participate-in-the-45th-annual-jp-morgan-healthcare-conference/2499328",
+   "announced_on": "2026-12-31",
+   "agenda_code": "VI-_Ymv",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-13T16:15:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/heartflow"
+  },
+  {
+   "slug": "pulse-biosciences",
+   "company": "Pulse Biosciences",
+   "ticker": "PLSE",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "develops nanosecond pulsed electric field systems for tissue ablation and cardiac care",
+   "day": "2027-01-13",
+   "time_pt": "08:15",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "investors.pulsebiosciences.com",
+   "quote": "Pulse Biosciences' Management is scheduled to present on Wednesday, January 13, 2027, at 8:15 am PT.",
+   "source_url": "https://www.biospace.com/press-releases/pulse-biosciences-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
+   "announced_on": "2026-12-30",
+   "agenda_code": "mE_Hb-m",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-13T16:15:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/pulse-biosciences"
+  },
+  {
    "slug": "regenxbio",
    "company": "REGENXBIO",
    "ticker": "RGNX",
@@ -6863,6 +6937,27 @@
    ],
    "starts_at": "2027-01-13T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/generate-biomedicines"
+  },
+  {
+   "slug": "globus-medical",
+   "company": "Globus Medical",
+   "ticker": "GMED",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes musculoskeletal implants and robotic guidance systems for spine and orthopedic surgery",
+   "day": "2027-01-13",
+   "time_pt": "09:00",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "investors.globusmedical.com",
+   "quote": "Management is scheduled to present on Wednesday January 13, 2027, at 9:00 AM PST.",
+   "source_url": "https://www.biospace.com/press-releases/globus-medical-to-participate-in-the-j-p-morgan-2027-healthcare-conference",
+   "announced_on": "2026-12-31",
+   "agenda_code": "UxZ0h6W",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-13T17:00:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/globus-medical"
   },
   {
    "slug": "intuitive-surgical",
@@ -6984,6 +7079,27 @@
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/freenome"
   },
   {
+   "slug": "irhythm-technologies",
+   "company": "iRhythm Technologies",
+   "ticker": "IRTC",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes wearable cardiac rhythm monitors and AI arrhythmia diagnostic services",
+   "day": "2027-01-13",
+   "time_pt": "09:45",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "investors.irhythmtech.com",
+   "quote": "iRhythm's management is scheduled to present on Wednesday, January 13, 2027, at 9:45 a.m. Pacific Time / 12:45 p.m. Eastern Time.",
+   "source_url": "https://www.manilatimes.net/2026/12/31/tmt-newswire/globenewswire/irhythm-holdings-to-present-at-the-45th-annual-jp-morgan-healthcare-conference/2499332",
+   "announced_on": "2026-12-31",
+   "agenda_code": "aLg5HNt",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-13T17:45:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/irhythm-technologies"
+  },
+  {
    "slug": "sellas-life-sciences",
    "company": "SELLAS Life Sciences",
    "ticker": "SLS",
@@ -7050,6 +7166,27 @@
    "drugs_in_trials": [],
    "starts_at": "2027-01-13T19:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/element-biosciences"
+  },
+  {
+   "slug": "adaptive-biotechnologies",
+   "company": "Adaptive Biotechnologies",
+   "ticker": "ADPT",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "sequences T-cell and B-cell receptors for blood cancer residual disease testing",
+   "day": "2027-01-13",
+   "time_pt": "11:15",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "adaptivebiotech.com",
+   "quote": "Adaptive Biotechnologies' management is scheduled to present on Wednesday, January 13th at 11:15 a.m. Pacific Time / 2:15 p.m. Eastern Time.",
+   "source_url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/globenewswire/adaptive-biotechnologies-to-present-at-the-45th-annual-jp-morgan-healthcare-conference/2499143",
+   "announced_on": "2026-12-30",
+   "agenda_code": "QGLIlHM",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-13T19:15:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/adaptive-biotechnologies"
   },
   {
    "slug": "beam-therapeutics",
@@ -7267,6 +7404,48 @@
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/billiontoone"
   },
   {
+   "slug": "genedx",
+   "company": "GeneDx",
+   "ticker": "WGS",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "provides exome and genome sequencing tests for rare genetic disorders",
+   "day": "2027-01-13",
+   "time_pt": "14:15",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "ir.genedx.com",
+   "quote": "Company management will participate in a presentation on Wednesday, January 13, 2027, at 2:15 p.m. PT.",
+   "source_url": "https://www.biospace.com/press-releases/genedx-to-present-at-the-j-p-morgan-2027-healthcare-conference",
+   "announced_on": "2026-12-30",
+   "agenda_code": "2GnsSX2",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-13T22:15:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/genedx"
+  },
+  {
+   "slug": "kestra-medical",
+   "company": "Kestra Medical Technologies",
+   "ticker": "KMTS",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes wearable cardiac defibrillators and remote monitoring systems for heart patients",
+   "day": "2027-01-13",
+   "time_pt": "14:15",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": null,
+   "quote": "is scheduled to present at the J.P. Morgan 2027 Healthcare Conference on Wednesday, January 13 at 2:15 p.m. Pacific Time.",
+   "source_url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/globenewswire/kestra-medical-technologies-to-present-at-the-jp-morgan-2027-healthcare-conference/2499058",
+   "announced_on": "2026-12-30",
+   "agenda_code": "swMJpXu",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-13T22:15:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/kestra-medical"
+  },
+  {
    "slug": "alphatec",
    "company": "Alphatec (ATEC)",
    "ticker": "ATEC",
@@ -7400,6 +7579,27 @@
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/carlsmed"
   },
   {
+   "slug": "si-bone",
+   "company": "SI-BONE",
+   "ticker": "SIBN",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes surgical implants for sacroiliac joint and pelvic bone disorders",
+   "day": "2027-01-13",
+   "time_pt": "15:45",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "si-bone.com",
+   "quote": "Management will deliver company presentation on Wednesday, January 13, 2027, at 3:45 p.m. Pacific Time / 6:45 p.m. Eastern Time, followed by a Q&A session.",
+   "source_url": "https://www.biospace.com/press-releases/si-bone-to-present-at-j-p-morgan-45th-annual-healthcare-conference-on-january-13-2027",
+   "announced_on": "2026-12-30",
+   "agenda_code": "5QbRJ4i",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-13T23:45:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/si-bone"
+  },
+  {
    "slug": "twist-bioscience",
    "company": "Twist Bioscience",
    "ticker": "TWST",
@@ -7467,6 +7667,27 @@
    "drugs_in_trials": [],
    "starts_at": "2027-01-14T00:30:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/embecta"
+  },
+  {
+   "slug": "mobia-medical",
+   "company": "Mobia Medical",
+   "ticker": "MOBI",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "develops medical devices for patients living with severe motor impairment",
+   "day": "2027-01-13",
+   "time_pt": "16:30",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "jpmorgan.metameetings.net",
+   "quote": "The presentation will take place on Wednesday, January 13, 2027, at 4:30 p.m. Pacific Time / 7:30 p.m. Eastern Time.",
+   "source_url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/globenewswire/mobia-medical-to-participate-in-the-45th-annual-jp-morgan-healthcare-conference/2499163",
+   "announced_on": "2026-12-30",
+   "agenda_code": "fjI0E4G",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-14T00:30:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/mobia-medical"
   },
   {
    "slug": "neogen",
@@ -7546,6 +7767,27 @@
    ],
    "starts_at": "2027-01-14T01:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/precigen"
+  },
+  {
+   "slug": "abcellera",
+   "company": "AbCellera",
+   "ticker": "ABCL",
+   "listing": null,
+   "field": "medicines",
+   "does": "discovers and develops antibody medicines across endocrinology, immunology, and oncology",
+   "day": "2027-01-13",
+   "time_pt": null,
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "abcellera.com",
+   "quote": "AbCellera (Nasdaq: ABCL) announced that it will present at the J.P. Morgan Healthcare Conference on January 13, 2027.",
+   "source_url": "https://www.biospace.com/press-releases/abcellera-to-present-at-the-j-p-morgan-healthcare-conference-on-january-13-2027",
+   "announced_on": "2026-12-30",
+   "agenda_code": "ctZ3h-D",
+   "drugs_in_trials": [],
+   "starts_at": null,
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/abcellera"
   },
   {
    "slug": "fresenius",
@@ -7676,6 +7918,27 @@
    ],
    "starts_at": "2027-01-14T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/kura-oncology"
+  },
+  {
+   "slug": "treace-medical",
+   "company": "Treace Medical Concepts",
+   "ticker": "TMCI",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "develops surgical devices for bunion and foot and ankle deformity repair",
+   "day": "2027-01-14",
+   "time_pt": "08:15",
+   "end_pt": null,
+   "format": "fireside chat",
+   "speaker": null,
+   "webcast": "investors.treace.com",
+   "quote": "today announced it will present at the 45 th Annual J.P. Morgan Healthcare Conference, on Thursday, January 14, 2027, beginning at approximately 11:15 am ET.",
+   "source_url": "https://www.biospace.com/press-releases/treace-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
+   "announced_on": "2026-12-31",
+   "agenda_code": "kCw6OmX",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-14T16:15:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/treace-medical"
   },
   {
    "slug": "climb-bio",
