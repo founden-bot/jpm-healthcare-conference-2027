@@ -1,7 +1,7 @@
 {
  "source": "NewScience",
  "page": "https://newscience.ac/jpm-healthcare-conference-2027",
- "read_on": "2027-01-01",
+ "read_on": "2027-01-02",
  "conference": {
   "id": "jpm-healthcare-2027",
   "name": "J.P. Morgan Healthcare Conference 2027",
@@ -14,7 +14,7 @@
   "city": "San Francisco",
   "venue": "Westin St. Francis hotel"
  },
- "count": 156,
+ "count": 162,
  "same_start": [
   {
    "starts_at": "2027-01-11T15:30:00.000Z",
@@ -50,16 +50,17 @@
    "companies": [
     "inspire-medical-systems",
     "novartis",
+    "qiagen",
     "roivant-sciences",
     "sarepta-therapeutics",
     "telix-pharmaceuticals",
     "vertex-pharmaceuticals"
    ],
    "jpm_agenda": {
-    "count": 6,
-    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=c1YDMe4.kyiwgqd.s3WCkof.3NUiWPE.u8cmkNp._TaOQ9x#schedule",
-    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=inspire-medical-systems,novartis,roivant-sciences,sarepta-therapeutics,telix-pharmaceuticals,vertex-pharmaceuticals",
-    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=inspire-medical-systems,novartis,roivant-sciences,sarepta-therapeutics,telix-pharmaceuticals,vertex-pharmaceuticals"
+    "count": 7,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=c1YDMe4.kyiwgqd.N_znPt3.s3WCkof.3NUiWPE.u8cmkNp._TaOQ9x#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=inspire-medical-systems,novartis,qiagen,roivant-sciences,sarepta-therapeutics,telix-pharmaceuticals,vertex-pharmaceuticals",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=inspire-medical-systems,novartis,qiagen,roivant-sciences,sarepta-therapeutics,telix-pharmaceuticals,vertex-pharmaceuticals"
    }
   },
   {
@@ -281,13 +282,14 @@
     "glaukos",
     "icu-medical",
     "labcorp",
+    "samsung-biologics",
     "viatris"
    ],
    "jpm_agenda": {
-    "count": 5,
-    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=2tck63W.sIWwK_9.1UzbAiw.1CA12I0.0f1WHM4#schedule",
-    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=denali-therapeutics,glaukos,icu-medical,labcorp,viatris",
-    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=denali-therapeutics,glaukos,icu-medical,labcorp,viatris"
+    "count": 6,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=2tck63W.sIWwK_9.1UzbAiw.1CA12I0.Oz3_EwE.0f1WHM4#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=denali-therapeutics,glaukos,icu-medical,labcorp,samsung-biologics,viatris",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=denali-therapeutics,glaukos,icu-medical,labcorp,samsung-biologics,viatris"
    }
   },
   {
@@ -306,15 +308,16 @@
   {
    "starts_at": "2027-01-13T00:30:00.000Z",
    "companies": [
+    "conmed",
     "first-tracks-biotherapeutics",
     "mettler-toledo-international",
     "nanoscope-therapeutics"
    ],
    "jpm_agenda": {
-    "count": 3,
-    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=pTKSKw8.LIzlL1T.5jaEEg7#schedule",
-    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=first-tracks-biotherapeutics,mettler-toledo-international,nanoscope-therapeutics",
-    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=first-tracks-biotherapeutics,mettler-toledo-international,nanoscope-therapeutics"
+    "count": 4,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=bnJs5Xx.pTKSKw8.LIzlL1T.5jaEEg7#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=conmed,first-tracks-biotherapeutics,mettler-toledo-international,nanoscope-therapeutics",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=conmed,first-tracks-biotherapeutics,mettler-toledo-international,nanoscope-therapeutics"
    }
   },
   {
@@ -366,13 +369,15 @@
    "companies": [
     "freenome",
     "irhythm-technologies",
+    "nvidia",
+    "oculis",
     "sellas-life-sciences"
    ],
    "jpm_agenda": {
-    "count": 3,
-    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=qgFk0VF.aLg5HNt.jNhGs1M#schedule",
-    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=freenome,irhythm-technologies,sellas-life-sciences",
-    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=freenome,irhythm-technologies,sellas-life-sciences"
+    "count": 5,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=qgFk0VF.aLg5HNt.jUMh2TY.Fb2ur4f.jNhGs1M#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=freenome,irhythm-technologies,nvidia,oculis,sellas-life-sciences",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=freenome,irhythm-technologies,nvidia,oculis,sellas-life-sciences"
    }
   },
   {
@@ -495,13 +500,14 @@
    "companies": [
     "climb-bio",
     "cytek-biosciences",
-    "verastem-oncology"
+    "verastem-oncology",
+    "zymeworks"
    ],
    "jpm_agenda": {
-    "count": 3,
-    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=KQJa1fg.FZkaQ8j.gBhFK_U#schedule",
-    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=climb-bio,cytek-biosciences,verastem-oncology",
-    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=climb-bio,cytek-biosciences,verastem-oncology"
+    "count": 4,
+    "url": "https://newscience.ac/jpm-healthcare-conference-2027?agenda=KQJa1fg.FZkaQ8j.gBhFK_U.JydAZFD#schedule",
+    "ics": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=ics&companies=climb-bio,cytek-biosciences,verastem-oncology,zymeworks",
+    "csv": "https://newscience.ac/api/v1/conferences/jpm-healthcare-2027?format=csv&companies=climb-bio,cytek-biosciences,verastem-oncology,zymeworks"
    }
   },
   {
@@ -1887,6 +1893,27 @@
    ],
    "starts_at": "2027-01-11T16:15:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/novartis"
+  },
+  {
+   "slug": "qiagen",
+   "company": "QIAGEN",
+   "ticker": "QGEN",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes molecular diagnostics and sample preparation kits for clinical testing and life sciences research",
+   "day": "2027-01-11",
+   "time_pt": "08:15",
+   "end_pt": null,
+   "format": "not said",
+   "speaker": null,
+   "webcast": null,
+   "quote": "J.P. Morgan 2027 Healthcare Conference January 11, 2027 11:15 AM EST San Francisco, United States",
+   "source_url": "https://corporate.qiagen.com/English/investor-relations/events-and-presentations/events/2027/JP-Morgan-2027-Healthcare-Conference/default.aspx",
+   "announced_on": null,
+   "agenda_code": "N_znPt3",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-11T16:15:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/qiagen"
   },
   {
    "slug": "roivant-sciences",
@@ -6363,6 +6390,27 @@
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/labcorp"
   },
   {
+   "slug": "samsung-biologics",
+   "company": "Samsung Biologics",
+   "ticker": null,
+   "listing": "Korea: 207940",
+   "field": "tools_services",
+   "does": "manufactures biologic drugs under contract for pharmaceutical companies",
+   "day": "2027-01-12",
+   "time_pt": "15:00",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": null,
+   "quote": "2017년부터 11년 연속 주최 측의 공식 초청을 받은 삼성바이오로직스는 오는 1월 12일(화) 오후 3시 더 웨스틴 세인트 프란시스 호텔(The Westin St. Francis)의 '그랜드 볼룸(Grand Ballroom)'에서 기업발표에 나선다.",
+   "source_url": "https://samsungbiologics.com/kr/media/company-news/samsung-biologics-participates-2027-jp-morgan-healthcare-conference",
+   "announced_on": "2026-12-28",
+   "agenda_code": "Oz3_EwE",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-12T23:00:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/samsung-biologics"
+  },
+  {
    "slug": "viatris",
    "company": "Viatris",
    "ticker": "VTRS",
@@ -6455,6 +6503,28 @@
    "drugs_in_trials": [],
    "starts_at": "2027-01-12T23:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/ypsomed"
+  },
+  {
+   "slug": "conmed",
+   "company": "CONMED",
+   "ticker": "CNMD",
+   "listing": null,
+   "field": "devices_diagnostics",
+   "does": "makes surgical instruments and orthopedic, laparoscopic, and smoke-evacuation devices for hospitals",
+   "day": "2027-01-12",
+   "time_pt": "16:30",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "conmed.com",
+   "quote": "CONMED Corporation (NYSE: CNMD) today announced its participation in the J.P. Morgan Healthcare Conference, which is being held January 11-14, 2027 at The Westin St. Francis Hotel in San Francisco, CA. Management will present on Tuesday, January 12th at 4:30 p.m. Pacific Time (7:30 p.m. Eastern Time).",
+   "source_url": "https://conmed.gcs-web.com/news-releases/news-release-details/conmed-corporation-participate-jp-morgan-healthcare-conference",
+   "announced_on": "2026-12-30",
+   "last_year_as": "ConMed",
+   "agenda_code": "bnJs5Xx",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-13T00:30:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/conmed"
   },
   {
    "slug": "first-tracks-biotherapeutics",
@@ -7100,6 +7170,59 @@
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/irhythm-technologies"
   },
   {
+   "slug": "nvidia",
+   "company": "NVIDIA",
+   "ticker": "NVDA",
+   "listing": null,
+   "field": "tools_services",
+   "does": "makes AI chips and software platforms used in drug discovery, genomics, and medical imaging",
+   "day": "2027-01-13",
+   "time_pt": "09:45",
+   "end_pt": null,
+   "format": "not said",
+   "speaker": null,
+   "webcast": "investor.nvidia.com",
+   "quote": "J.P. Morgan 2027 Healthcare Conference JANUARY 13, 2027 09:45 AM PT",
+   "source_url": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/event-details/2027/JP-Morgan-2027-Healthcare-Conference-2027-82xdWcZ4Xl/default.aspx",
+   "announced_on": null,
+   "agenda_code": "jUMh2TY",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-13T17:45:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/nvidia"
+  },
+  {
+   "slug": "oculis",
+   "company": "Oculis",
+   "ticker": "OCS",
+   "listing": null,
+   "field": "medicines",
+   "does": "develops eye drops and biologic medicines for retinal, dry eye, and neuro-ophthalmology diseases",
+   "day": "2027-01-13",
+   "time_pt": "09:45",
+   "end_pt": "10:25",
+   "format": "presentation",
+   "speaker": "Riad Sherif, CEO",
+   "webcast": "investors.oculis.com",
+   "quote": "45th Annual J.P. Morgan Healthcare Conference Jan 11 - Jan 14, 2027 San Francisco, CA, USA Wednesday January 13, 9:45 AM – 10:25 AM PT Riad Sherif, M.D., Chief Executive Officer of Oculis, will be presenting a corporate update.",
+   "source_url": "https://investors.oculis.com/events/event-details/45th-annual-jp-morgan-healthcare-conference",
+   "announced_on": null,
+   "agenda_code": "Fb2ur4f",
+   "drugs_in_trials": [
+    {
+     "disease": "diabetic macular edema",
+     "id": "diabetic-macular-edema",
+     "drugs": 1
+    },
+    {
+     "disease": "dry eye disease",
+     "id": "dry-eye-disease",
+     "drugs": 1
+    }
+   ],
+   "starts_at": "2027-01-13T17:45:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/oculis"
+  },
+  {
    "slug": "sellas-life-sciences",
    "company": "SELLAS Life Sciences",
    "ticker": "SLS",
@@ -7145,6 +7268,27 @@
    ],
    "starts_at": "2027-01-13T17:45:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/sellas-life-sciences"
+  },
+  {
+   "slug": "abcellera",
+   "company": "AbCellera",
+   "ticker": "ABCL",
+   "listing": null,
+   "field": "medicines",
+   "does": "discovers and develops antibody medicines across endocrinology, immunology, and oncology",
+   "day": "2027-01-13",
+   "time_pt": "10:30",
+   "end_pt": null,
+   "format": "presentation",
+   "speaker": null,
+   "webcast": "investors.abcellera.com",
+   "quote": "J.P. Morgan Healthcare Conference January 13, 2027 10:30 AM PT",
+   "source_url": "https://investors.abcellera.com/events/event-details/2027/JP-Morgan-Healthcare-Conference-2027-TOQ9L3tk_t/default.aspx",
+   "announced_on": "2026-12-30",
+   "agenda_code": "ctZ3h-D",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-13T18:30:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/abcellera"
   },
   {
    "slug": "element-biosciences",
@@ -7769,27 +7913,6 @@
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/precigen"
   },
   {
-   "slug": "abcellera",
-   "company": "AbCellera",
-   "ticker": "ABCL",
-   "listing": null,
-   "field": "medicines",
-   "does": "discovers and develops antibody medicines across endocrinology, immunology, and oncology",
-   "day": "2027-01-13",
-   "time_pt": null,
-   "end_pt": null,
-   "format": "presentation",
-   "speaker": null,
-   "webcast": "abcellera.com",
-   "quote": "AbCellera (Nasdaq: ABCL) announced that it will present at the J.P. Morgan Healthcare Conference on January 13, 2027.",
-   "source_url": "https://www.biospace.com/press-releases/abcellera-to-present-at-the-j-p-morgan-healthcare-conference-on-january-13-2027",
-   "announced_on": "2026-12-30",
-   "agenda_code": "ctZ3h-D",
-   "drugs_in_trials": [],
-   "starts_at": null,
-   "url": "https://newscience.ac/jpm-healthcare-conference-2027/abcellera"
-  },
-  {
    "slug": "fresenius",
    "company": "Fresenius",
    "ticker": null,
@@ -8054,6 +8177,27 @@
    ],
    "starts_at": "2027-01-14T17:00:00.000Z",
    "url": "https://newscience.ac/jpm-healthcare-conference-2027/verastem-oncology"
+  },
+  {
+   "slug": "zymeworks",
+   "company": "Zymeworks",
+   "ticker": "ZYME",
+   "listing": null,
+   "field": "medicines",
+   "does": "develops antibody and antibody-drug conjugate therapies for cancer and autoimmune diseases",
+   "day": "2027-01-14",
+   "time_pt": "09:00",
+   "end_pt": null,
+   "format": "not said",
+   "speaker": null,
+   "webcast": null,
+   "quote": "J.P. Morgan Annual Healthcare Conference Jan 14, 2027 9:00 AM PST",
+   "source_url": "https://ir.zymeworks.com/events-and-presentations",
+   "announced_on": null,
+   "agenda_code": "JydAZFD",
+   "drugs_in_trials": [],
+   "starts_at": "2027-01-14T17:00:00.000Z",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/zymeworks"
   },
   {
    "slug": "hemab-therapeutics",

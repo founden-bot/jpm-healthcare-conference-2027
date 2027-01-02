@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:J.P. Morgan week 2027 (NewScience)
 BEGIN:VEVENT
 UID:jpm-week-2027-re-agent-ii-the-virtual-biotech@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270111
 SUMMARY:re:AGENT II: The Virtual Biotech (GXL)
@@ -20,7 +20,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-23rd-bayhelix-annual-conference@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T190000Z
 DTEND:20270110T030000Z
 SUMMARY:23rd BayHelix Annual Conference (The BayHelix Group)
@@ -34,7 +34,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-patient-advocacy-connect@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T220000Z
 DTEND:20270110T000000Z
 SUMMARY:Patient Advocacy Connect @ JPM (The Patient Commons)
@@ -48,22 +48,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-longevity-biotech-pitch-day@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T230000Z
 DTEND:20270110T030000Z
 SUMMARY:Longevity Biotech Pitch Day (Longevity Investor Network and Lifespa
  n Research Institute)
-DESCRIPTION:Saturday\, January 9\, 3:00 PM to 7:00 PM PT.\nTicket needed\nF
- rom $25\nAdding this event does not reserve a place. Details: https://news
- cience.ac/jpm-healthcare-conference-2027/events#longevity-biotech-pitch-da
- y
+DESCRIPTION:Saturday\, January 9\, 3:00 PM to 7:00 PM PT.\nTicket needed\n$
+ 50\nAdding this event does not reserve a place. Details: https://newscienc
+ e.ac/jpm-healthcare-conference-2027/events#longevity-biotech-pitch-day
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#longevity-b
  iotech-pitch-day
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-bd-l-peers-networking-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T030000Z
 DTEND:20270110T060000Z
 SUMMARY:BD&L Peers Networking Reception (BD&L Peers)
@@ -78,7 +77,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-3rd-annual-obesity-cardiometabolic-innovation-forum@newsc
  ience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:3rd Annual Obesity & Cardiometabolic Innovation Forum (Sachs Associ
@@ -93,7 +92,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-san-francisco-ceo-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270111
 SUMMARY:San Francisco CEO 2027 (Longwood Healthcare Leaders)
@@ -107,7 +106,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-week-great-outdoors-great-connections@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T150000Z
 DTEND:20270110T220000Z
 SUMMARY:JPM Week: Great Outdoors & Great Connections (EisnerAmper)
@@ -122,7 +121,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-bfc-global-healthcare-bd-investment-conference@newscience
  .ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T160000Z
 DTEND:20270111T020000Z
 SUMMARY:10th BFC Global Healthcare BD & Investment Conference (BFC\, with C
@@ -138,15 +137,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-bioseedin-winter-innovation-partnering-summit@newscience.
  ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T163000Z
 DTEND:20270111T013000Z
 SUMMARY:BIOSeedin Winter Innovation Partnering Summit (bioSeedin)
 DESCRIPTION:Sunday\, January 10\, 8:30 AM to 5:30 PM PT.\nSan Francisco Mar
- riott Union Square\, 480 Sutter Street\nTicket needed\nFrom $214.19\nAddin
- g this event does not reserve a place. Details: https://newscience.ac/jpm-
- healthcare-conference-2027/events#bioseedin-winter-innovation-partnering-s
- ummit
+ riott Union Square\, 480 Sutter Street\nFull\, or a waiting list\nFrom $21
+ 4.19\nAdding this event does not reserve a place. Details: https://newscie
+ nce.ac/jpm-healthcare-conference-2027/events#bioseedin-winter-innovation-p
+ artnering-summit
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#bioseedin-w
  inter-innovation-partnering-summit
 TRANSP:TRANSPARENT
@@ -154,7 +153,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-2027-china-fic-innovation-collaboration-summit@newscience
  .ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T170000Z
 DTEND:20270111T020000Z
 SUMMARY:2027 China FIC Innovation & Collaboration Summit (ZFIC)
@@ -170,7 +169,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-2027-innovations-in-regulatory-science-summit@newscience.
  ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T170000Z
 DTEND:20270111T003000Z
 SUMMARY:2027 Innovations in Regulatory Science Summit (Innovations in Regul
@@ -186,7 +185,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-innovations-in-regulatory-science-summit@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T170000Z
 DTEND:20270111T003000Z
 SUMMARY:2027 Innovations in Regulatory Science Summit (UCSF-Stanford CERSI)
@@ -201,7 +200,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-8th-access-asia-bd-forum@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T170000Z
 DTEND:20270111T033000Z
 SUMMARY:8th ACCESS ASIA BD Forum (YAFO Capital)
@@ -216,7 +215,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-bay-area-life-science-hikers-january-edition@newscience.a
  c
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T170000Z
 DTEND:20270110T203000Z
 SUMMARY:Bay Area Life Science Hikers: January Edition (Bay Area Life Scienc
@@ -230,8 +229,23 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#bay-area-li
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-food-is-medicine-innovators-and-entrepreneurs@newscience.
+ ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270110T170000Z
+DTEND:20270110T203000Z
+SUMMARY:Food Is Medicine: Innovators and Entrepreneurs (MBC BioLabs)
+DESCRIPTION:Sunday\, January 10\, 9:00 AM to 12:30 PM PT.\n135 Mississippi 
+ St\nSign up with the host\nFree\nAdding this event does not reserve a plac
+ e. Details: https://newscience.ac/jpm-healthcare-conference-2027/events#fo
+ od-is-medicine-innovators-and-entrepreneurs
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#food-is-med
+ icine-innovators-and-entrepreneurs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-house-party-health@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T170000Z
 DTEND:20270111T000000Z
 SUMMARY:House Party Health (Outcomes Rocket and Verizon)
@@ -245,7 +259,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-a-coastal-walk-with-winston-taylor@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T173000Z
 DTEND:20270110T193000Z
 SUMMARY:A Coastal Walk with Winston Taylor (Winston Taylor)
@@ -260,7 +274,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-platform-for-early-development-of-new-cancer-drugs@new
  science.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T180000Z
 DTEND:20270110T210000Z
 SUMMARY:AI Platform for Early Development of New Cancer Drugs (eChinaHealth
@@ -276,7 +290,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-sf-pre-jpm-networking-run@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T180000Z
 DTEND:20270110T193000Z
 SUMMARY:SF Pre-JPM Networking Run (Bio-Health Athletic Club)
@@ -290,7 +304,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-annual-healthcare-investor-brunch-jpm-week@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T190000Z
 DTEND:20270110T213000Z
 SUMMARY:Annual Healthcare Investor Brunch @ JPM Week (CONNECTpreneur and Op
@@ -306,7 +320,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-2027-kick-off-brunch@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T190000Z
 DTEND:20270110T220000Z
 SUMMARY:JPM 2027 Kick-Off Brunch (Reciprocal Space)
@@ -320,7 +334,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-marin-headlands-hike-waterfront-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T190000Z
 DTEND:20270111T000000Z
 SUMMARY:Marin Headlands Hike & Waterfront Reception (Sidley)
@@ -333,7 +347,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cross-border-bioventures-summit@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T200000Z
 DTEND:20270111T033000Z
 SUMMARY:Cross-Border BioVentures Summit (ProBio)
@@ -347,7 +361,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-synexis-healthtech-week-investor-luncheon@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T200000Z
 DTEND:20270111T003000Z
 SUMMARY:HealthTech Week Investor Luncheon (Synexis)
@@ -361,7 +375,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-2027-global-biopharma-summit@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T203000Z
 DTEND:20270111T023000Z
 SUMMARY:2027 Global Biopharma Summit (MSQ Ventures and Jones Day)
@@ -373,8 +387,21 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#2027-global
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-2027-global-biopharma-summit-msq@newscience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270110T203000Z
+DTEND:20270111T023000Z
+SUMMARY:2027 Global Biopharma Summit (MSQ Ventures and Jones Day)
+DESCRIPTION:Sunday\, January 10\, 12:30 PM to 6:30 PM PT.\nJones Day\nAddin
+ g this event does not reserve a place. Details: https://newscience.ac/jpm-
+ healthcare-conference-2027/events#2027-global-biopharma-summit-msq
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#2027-global
+ -biopharma-summit-msq
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-sapa-investment-forum-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T203000Z
 DTEND:20270111T020000Z
 SUMMARY:SAPA Investment Forum @ JPM (SAPA)
@@ -388,7 +415,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-civilization-ventures-jpm-lunch@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T210000Z
 DTEND:20270110T230000Z
 SUMMARY:Civilization Ventures JPM Lunch (Civilization Ventures)
@@ -403,7 +430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-insead-alumni-at-the-j-p-morgan-week@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T210000Z
 DTEND:20270111T010000Z
 SUMMARY:INSEAD Alumni at the J.P. Morgan Week (INSEAD San Francisco Hub)
@@ -418,7 +445,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-persian-bioconnect-at-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T210000Z
 DTEND:20270111T010000Z
 SUMMARY:Persian Bioconnect at JPM (Persian Bioconnect)
@@ -432,7 +459,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-kick-off-funding-early-technical-risk@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T213000Z
 DTEND:20270111T003000Z
 SUMMARY:JPM Kick-Off: Funding Early Technical Risk (NeuroSpike)
@@ -446,7 +473,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-microbe-mixer-jpm-edition@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T213000Z
 DTEND:20270110T223000Z
 SUMMARY:Microbe Mixer: JPM Edition (Listed on Luma)
@@ -460,7 +487,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cancerx-at-jpm-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T220000Z
 DTEND:20270111T000000Z
 SUMMARY:CancerX at JPM 2027 (CancerX)
@@ -474,7 +501,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-duke-alumni-in-health-jpm-meetup@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T220000Z
 DTEND:20270111T000000Z
 SUMMARY:Duke Alumni in Health JPM Meetup (Duke Alumni in Health)
@@ -488,7 +515,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-femtech-investor-warm-up@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T220000Z
 DTEND:20270111T000000Z
 SUMMARY:Femtech Investor Warm Up (Auzora Fund)
@@ -502,7 +529,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-t2b-giveback-event@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T220000Z
 DTEND:20270111T000000Z
 SUMMARY:T2B Giveback Event (Ticket to Biotech)
@@ -516,7 +543,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-biotech-barbell-club-jpm-lift-off@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T230000Z
 DTEND:20270111T020000Z
 SUMMARY:Biotech Barbell Club JPM Lift Off (Biotech Barbell Club)
@@ -531,7 +558,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-biotools-innovator-and-3dheals-afternoon@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T230000Z
 DTEND:20270111T040000Z
 SUMMARY:BioTools Innovator and 3DHEALS afternoon (BioTools Innovator and 3D
@@ -547,7 +574,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-caltech-at-the-j-p-morgan-healthcare-conference@newscienc
  e.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T230000Z
 DTEND:20270111T020000Z
 SUMMARY:Caltech at the J.P. Morgan Healthcare Conference (Caltech Alumni As
@@ -562,7 +589,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-queensland-networking-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T230000Z
 DTEND:20270111T010000Z
 SUMMARY:Queensland Networking Reception (Trade and Investment Queensland an
@@ -577,7 +604,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-tigermed-forum-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T230000Z
 DTEND:20270111T040000Z
 SUMMARY:Tigermed Forum & Reception (Tigermed)
@@ -591,7 +618,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-astia-investor-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T000000Z
 DTEND:20270111T020000Z
 SUMMARY:Astia Investor Reception (Astia)
@@ -605,7 +632,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-biomixer-jpm-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T000000Z
 DTEND:20270111T030000Z
 SUMMARY:Biomixer @ JPM 2027 (Biomixer)
@@ -618,7 +645,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-uncovr-at-jpm-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T000000Z
 DTEND:20270111T040000Z
 SUMMARY:Uncovr at JPM 2027 (Uncovr)
@@ -632,7 +659,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-georgetown-alumni-healthcare-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T003000Z
 DTEND:20270111T030000Z
 SUMMARY:Georgetown Alumni Healthcare Reception (NorCal Hoyas\, Hoyas in Hea
@@ -647,7 +674,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-7th-annual-rooftop-cocktail-party@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T010000Z
 DTEND:20270111T040000Z
 SUMMARY:7th Annual Rooftop Cocktail Party (Healthcare Leaders)
@@ -661,7 +688,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-annual-wine-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T010000Z
 DTEND:20270111T040000Z
 SUMMARY:Annual Wine Reception (RSM\, Troutman Pepper Locke\, Marsh and Axen
@@ -676,7 +703,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-blpn-soires-at-the-golden-gate-yacht-club@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270114
 SUMMARY:BLPN soirées at the Golden Gate Yacht Club (BLPN)
@@ -691,7 +718,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-escalon-partner-happy-hour@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T010000Z
 DTEND:20270111T040000Z
 SUMMARY:Escalon Partner Happy Hour (Escalon Services)
@@ -705,7 +732,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-rethinking-clinical-trials@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T010000Z
 DTEND:20270111T050000Z
 SUMMARY:Rethinking Clinical Trials (RAPS San Francisco Bay Area Chapter)
@@ -719,7 +746,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-techbio-connect@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T010000Z
 DTEND:20270111T050000Z
 SUMMARY:TechBio Connect (ARTIS and the Gates Foundation)
@@ -735,7 +762,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-thunderbird-healthcare-leadership-innovation-reception@ne
  wscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T010000Z
 DTEND:20270111T030000Z
 SUMMARY:Thunderbird Healthcare Leadership & Innovation Reception (Thunderbi
@@ -750,7 +777,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-chill-out-networking-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T013000Z
 DTEND:20270111T043000Z
 SUMMARY:Chill-Out Networking Reception (Chime Biologics and HyQure)
@@ -764,7 +791,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-biobreak@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T013000Z
 DTEND:20270111T040000Z
 SUMMARY:JPM BioBreak (BioBreak and MassBio)
@@ -777,7 +804,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-nfx-bio-pre-jpm-meetup@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T013000Z
 DTEND:20270111T063000Z
 SUMMARY:NFX Bio Pre-JPM Meetup (NFX)
@@ -792,7 +819,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-sip-spark-ai-drug-discovery-biotech-reception@newscience.
  ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T013000Z
 DTEND:20270111T043000Z
 SUMMARY:Sip & Spark: AI Drug Discovery & Biotech Reception (ACROBiosystems 
@@ -808,7 +835,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-stanford-alumni-healthcare-networking-mixer@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T013000Z
 DTEND:20270111T050000Z
 SUMMARY:Stanford Alumni Healthcare Networking Mixer (Stanford Alumni in Hea
@@ -823,7 +850,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-belgian-life-sciences-mixer@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T020000Z
 DTEND:20270111T050000Z
 SUMMARY:Belgian Life Sciences Mixer (Wallonia Export & Investment Agency (A
@@ -839,7 +866,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-life-science-biopharma-gtm-bd-marketing-mixer@newscience.
  ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T020000Z
 DTEND:20270111T060000Z
 SUMMARY:Life Science BioPharma GTM\, BD & Marketing Mixer (Listed on Luma)
@@ -854,7 +881,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-rapid-acting-mental-health-treatments@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T020000Z
 DTEND:20270111T050000Z
 SUMMARY:Rapid-Acting Mental Health Treatments (The Frontier Psychiatrists)
@@ -868,7 +895,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-a-rare-affair@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T023000Z
 DTEND:20270111T053000Z
 SUMMARY:A Rare Affair (A Rare Affair\, for the Neuromuscular Disease Founda
@@ -883,7 +910,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-10th-annual-neuroscience-innovation-forum@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:10th Annual Neuroscience Innovation Forum (Sachs Associates)
@@ -897,7 +924,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-bc-networking-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:BC Networking Reception (Life Sciences British Columbia)
@@ -910,7 +937,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-biocom-at-jpm-2027-free-meeting-space@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270115
 SUMMARY:Biocom at JPM 2027: free meeting space (Biocom California)
@@ -924,7 +951,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-dermatology-summit-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Dermatology Summit 2027 (Advancing Innovation in Dermatology)
@@ -938,7 +965,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-networking-drinks-san-francisco@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Networking Drinks San Francisco (European Healthcare Investor Assoc
@@ -952,7 +979,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-pwc-executive-womens-event@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:PwC Executive Women's Event (PwC)
@@ -966,7 +993,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-state-bio-friends-kickoff-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:State Bio Friends Kickoff 2027 (Bio Nebraska\, Biocom California\, 
@@ -981,7 +1008,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-bridge@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:The Bridge (Winston Taylor and Canaan Partners)
@@ -993,7 +1020,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-namast-ai@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T140000Z
 DTEND:20270111T160000Z
 SUMMARY:Namast-AI (Owkin and AWS)
@@ -1005,7 +1032,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-x-bio-x-bike@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T143000Z
 DTEND:20270111T163000Z
 SUMMARY:AI x Bio x Bike (Rho\, Proximal Ventures and a16z Bio + Health)
@@ -1019,7 +1046,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-sweat-equity-5k-fun-run@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T143000Z
 DTEND:20270111T163000Z
 SUMMARY:Sweat Equity 5K fun run (CG Life\, MC Services\, Gilmartin Group an
@@ -1034,7 +1061,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-run-club-anthropic-x-radical-health@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T144500Z
 DTEND:20270111T163000Z
 SUMMARY:JPM Run Club: Anthropic x Radical Health (Anthropic and Radical Hea
@@ -1049,7 +1076,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-boston-common-at-jpm-kickoff-breakfast@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T150000Z
 DTEND:20270111T180000Z
 SUMMARY:Boston Common at JPM: Kickoff Breakfast (City of Boston)
@@ -1063,7 +1090,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-drop-in-space-for-the-week@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270113
 SUMMARY:Drop-in space for the week (Arnold & Porter)
@@ -1077,7 +1104,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-endpoints-at-jpm27@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270113
 SUMMARY:Endpoints at #JPM27 (Endpoints News)
@@ -1091,7 +1118,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-hlx-biopharma-leadership-breakfast-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T150000Z
 DTEND:20270111T170000Z
 SUMMARY:Hlx Biopharma Leadership Breakfast 2027 (Hlx Life Sciences)
@@ -1105,7 +1132,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-t2b-commons-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:T2B Commons @ JPM (Ticket to Biotech)
@@ -1119,7 +1146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-biotecanada-canadian-networking-breakfast@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T153000Z
 DTEND:20270111T173000Z
 SUMMARY:BIOTECanada Canadian Networking Breakfast (BIOTECanada and Mintz)
@@ -1134,7 +1161,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-kinetic-systems-breakfast-training-ai-for-life-sciences@n
  ewscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T153000Z
 DTEND:20270111T170000Z
 SUMMARY:Kinetic Systems breakfast: training AI for life sciences (Kinetic S
@@ -1149,7 +1176,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-recharge-recaffeinate-coffee-bar@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270113
 SUMMARY:Recharge & Recaffeinate: Coffee Bar (Sidley)
@@ -1163,7 +1190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-team-sweden-networking-breakfast@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T153000Z
 DTEND:20270111T180000Z
 SUMMARY:Team Sweden Networking Breakfast (Business Sweden and Team Sweden)
@@ -1177,7 +1204,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-exchange-meeting-space@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:The Exchange: meeting space (PYA)
@@ -1192,7 +1219,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-abd-capital-connect-jpm-healthcare-week@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270113
 SUMMARY:ABD Capital Connect @ JPM Healthcare Week (American Business Develo
@@ -1208,7 +1235,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-advamed-kickoff-breakfast@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T160000Z
 DTEND:20270111T173000Z
 SUMMARY:AdvaMed Kickoff Breakfast (AdvaMed)
@@ -1221,21 +1248,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-boston-common-at-jpm-work-and-meeting-space@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:Boston Common at JPM: Work & Meeting Space (City of Boston)
 DESCRIPTION:Monday\, January 11 to Wednesday\, January 13. Check daily hour
- s with the host.\nAsk for a place\, the host decides\nFree\nAdding this ev
- ent does not reserve a place. Details: https://newscience.ac/jpm-healthcar
- e-conference-2027/events#boston-common-at-jpm-work-and-meeting-space
+ s with the host.\nFull\, or a waiting list\nFree\nAdding this event does n
+ ot reserve a place. Details: https://newscience.ac/jpm-healthcare-conferen
+ ce-2027/events#boston-common-at-jpm-work-and-meeting-space
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#boston-comm
  on-at-jpm-work-and-meeting-space
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-breakfast-in-the-bay@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T160000Z
 DTEND:20270111T180000Z
 SUMMARY:Breakfast in the Bay (Boomerang Ventures and Customers Bank)
@@ -1249,7 +1276,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-canadian-meeting-space-at-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:Canadian Meeting Space @ JPM (BIOTECanada and partners)
@@ -1264,7 +1291,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cell-gene-state-of-the-industry-briefing@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T160000Z
 DTEND:20270111T180000Z
 SUMMARY:Cell & Gene State of the Industry Briefing (Alliance for Regenerati
@@ -1279,7 +1306,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-coffee-conversations-with-age1@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T160000Z
 DTEND:20270111T180000Z
 SUMMARY:Coffee & Conversations with age1 (age1)
@@ -1293,21 +1320,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-getting-life-sciences-deals-done@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T160000Z
 DTEND:20270111T180000Z
 SUMMARY:Getting Life Sciences Deals Done (DNAnexus and EisnerAmper)
-DESCRIPTION:Monday\, January 11\, 8:00 AM to 10:00 AM PT.\nAsk for a place\
- , the host decides\nFree\nAdding this event does not reserve a place. Deta
- ils: https://newscience.ac/jpm-healthcare-conference-2027/events#getting-l
- ife-sciences-deals-done
+DESCRIPTION:Monday\, January 11\, 8:00 AM to 10:00 AM PT.\nFull\, or a wait
+ ing list\nFree\nAdding this event does not reserve a place. Details: https
+ ://newscience.ac/jpm-healthcare-conference-2027/events#getting-life-scienc
+ es-deals-done
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#getting-lif
  e-sciences-deals-done
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ginkgo-bioworks-autonomous-lab@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270115
 SUMMARY:Ginkgo Bioworks Autonomous Lab (Ginkgo Bioworks)
@@ -1322,7 +1349,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-incubate-x-dla-piper-policy-breakfast@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T160000Z
 DTEND:20270111T190000Z
 SUMMARY:Incubate x DLA Piper Policy Breakfast (Incubate and DLA Piper)
@@ -1335,9 +1362,24 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#incubate-x-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-jpm-coffee-networking-frontier-tower-jan-11@newscience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270111T160000Z
+DTEND:20270111T190000Z
+SUMMARY:JPM Coffee + Networking (Jan 11) (Frontier Tower SF)
+DESCRIPTION:Monday\, January 11\, 8:00 AM to 11:00 AM PT.\nFrontier Tower @
+  8th Floor Coworking Space 995 Market Street\nSign up with the host\nFree\
+ nAdding this event does not reserve a place. Details: https://newscience.a
+ c/jpm-healthcare-conference-2027/events#jpm-coffee-networking-frontier-tow
+ er-jan-11
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-coffee-
+ networking-frontier-tower-jan-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-lux-capital-x-benchling-executive-jpm-breakfast@newscienc
  e.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T160000Z
 DTEND:20270111T190000Z
 SUMMARY:Lux Capital x Benchling Executive JPM Breakfast (Lux Capital and Be
@@ -1352,7 +1394,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-stat-jpm-workspace@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:The STAT@JPM Workspace (STAT)
@@ -1367,7 +1409,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-japan-as-a-strategic-partner-for-global-drug-development@
  newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T163000Z
 DTEND:20270111T193000Z
 SUMMARY:Japan as a Strategic Partner for Global Drug Development (PMDA Wash
@@ -1382,7 +1424,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-arpa-how-a-101-on-working-with-arpa-h@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T170000Z
 DTEND:20270111T190000Z
 SUMMARY:ARPA-How: A 101 on Working with ARPA-H (ARPA-H)
@@ -1396,7 +1438,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-2027-annual-coffee-mixer@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T170000Z
 DTEND:20270111T200000Z
 SUMMARY:JPM 2027 Annual Coffee Mixer (General Inception and Genoa Ventures)
@@ -1411,7 +1453,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-women-shaping-healthcare-breakfast-reception@newscience.a
  c
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T170000Z
 DTEND:20270111T190000Z
 SUMMARY:Women Shaping Healthcare Breakfast Reception (The Female Quotient)
@@ -1426,7 +1468,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-coffee-chats-cell-gene-therapy-conversations@newscience.a
  c
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T173000Z
 DTEND:20270111T190000Z
 SUMMARY:Coffee Chats: Cell & Gene Therapy Conversations (Listed on Luma)
@@ -1440,7 +1482,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthcare-cfo-networking-coffee@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T173000Z
 DTEND:20270111T193000Z
 SUMMARY:Healthcare CFO Networking Coffee (Open Future Forum)
@@ -1454,7 +1496,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthcare-jpm-breakfast-by-alterra-labs@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T173000Z
 DTEND:20270111T193000Z
 SUMMARY:Healthcare JPM Breakfast by Alterra Labs (Alterra Labs)
@@ -1468,7 +1510,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-exit-advantage@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T173000Z
 DTEND:20270111T200000Z
 SUMMARY:The Exit Advantage (NDVC and Berkeley Pharma Tech Foundation)
@@ -1482,7 +1524,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-vc-startup-founder-mixer@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T173000Z
 DTEND:20270111T190000Z
 SUMMARY:VC & Startup Founder Mixer (Open Future Forum)
@@ -1496,7 +1538,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-younger-festival-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270113
 SUMMARY:Younger Festival 2027 (NeuroAge Therapeutics)
@@ -1510,7 +1552,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-medtech-innovator-partnering-forum@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T190000Z
 DTEND:20270111T230000Z
 SUMMARY:MedTech Innovator Partnering Forum (MedTech Innovator)
@@ -1523,7 +1565,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthcare-cybersecurity-lunch@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T194500Z
 DTEND:20270111T220000Z
 SUMMARY:Healthcare Cybersecurity Lunch (Open Future Forum)
@@ -1537,7 +1579,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-life-sciences-jpm-lunch-by-alterra-labs@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T200000Z
 DTEND:20270111T223000Z
 SUMMARY:Life Sciences JPM Lunch by Alterra Labs (Alterra Labs)
@@ -1552,7 +1594,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-operator-led-ai-enabled-life-sciences-portfolio-and-launc
  h-strategy@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T200000Z
 DTEND:20270111T220000Z
 SUMMARY:Operator-Led\, AI-Enabled: Life Sciences Portfolio and Launch Strat
@@ -1568,7 +1610,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-tribe-public-ceo-luncheons@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270115
 SUMMARY:Tribe Public CEO Luncheons (Tribe Public)
@@ -1582,7 +1624,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-investors-meet-life-sciences-pitch-global@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T203000Z
 DTEND:20270112T010000Z
 SUMMARY:Investors meet Lifesciences CVC's/VC's/Angels/Family Offices @ JPM 
@@ -1599,7 +1641,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-present-to-life-sciences-corporate-and-venture-investors@
  newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T203000Z
 DTEND:20270112T010000Z
 SUMMARY:Present to Life Sciences Corporate and Venture Investors (Pitch Glo
@@ -1615,7 +1657,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-2027-life-sciences-dealmaking-landscape@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T203000Z
 DTEND:20270111T223000Z
 SUMMARY:The 2027 life sciences dealmaking landscape (DLA Piper)
@@ -1630,7 +1672,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-eyennovation-china-ophthalmology-innovation-showcase@news
  cience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T210000Z
 DTEND:20270112T010000Z
 SUMMARY:Eyennovation China Ophthalmology Innovation Showcase (eChinaHealth 
@@ -1647,7 +1689,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-global-innovation-in-womens-health-pitch-showcase@newscie
  nce.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T210000Z
 DTEND:20270112T040000Z
 SUMMARY:Global Innovation in Women's Health Pitch Showcase (Aquillius)
@@ -1662,7 +1704,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-tap-into-non-dilutive-funding-nih-arpa-h-barda@newscience
  .ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T210000Z
 DTEND:20270111T233000Z
 SUMMARY:Tap Into Non-Dilutive Funding for Health Innovation from NIH\, ARPA
@@ -1678,21 +1720,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-womens-health-innovators-jpm-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T210000Z
 DTEND:20270111T230000Z
 SUMMARY:Women's Health Innovators @ JPM 2027 (HLWF Alliance and partners)
-DESCRIPTION:Monday\, January 11\, 1:00 PM to 3:00 PM PT.\nAsk for a place\,
-  the host decides\nFree\nAdding this event does not reserve a place. Detai
- ls: https://newscience.ac/jpm-healthcare-conference-2027/events#womens-hea
- lth-innovators-jpm-2027
+DESCRIPTION:Monday\, January 11\, 1:00 PM to 3:00 PM PT.\nFull\, or a waiti
+ ng list\nFree\nAdding this event does not reserve a place. Details: https:
+ //newscience.ac/jpm-healthcare-conference-2027/events#womens-health-innova
+ tors-jpm-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#womens-heal
  th-innovators-jpm-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-data-and-coffee-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T213000Z
 DTEND:20270111T233000Z
 SUMMARY:Data and Coffee @ JPM (Loopora Data)
@@ -1706,7 +1748,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-springboard-longevity-demo-day@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T213000Z
 DTEND:20270111T233000Z
 SUMMARY:Springboard Longevity Demo Day (Springboard Enterprises)
@@ -1720,7 +1762,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-week-seminar-in-japanese-going-global@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T220000Z
 DTEND:20270111T233000Z
 SUMMARY:JPM Week Seminar: Taking Life Science Startups Global (in Japanese)
@@ -1735,7 +1777,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-scaling-healthcare-startups-to-1-billion@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T220000Z
 DTEND:20270112T000000Z
 SUMMARY:Scaling Healthcare Startups to $1 Billion (Holland & Knight and Emm
@@ -1750,7 +1792,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-from-radiopharmaceuticals-to-proton-beams@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T230000Z
 DTEND:20270112T013000Z
 SUMMARY:From Radiopharmaceuticals to Proton Beams (Penn Center for Innovati
@@ -1766,7 +1808,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthcare-accessibility-accelerator-demo-day@newscience.
  ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T230000Z
 DTEND:20270112T023000Z
 SUMMARY:Healthcare & Accessibility Accelerator Demo Day (MVMT Ventures and 
@@ -1781,15 +1823,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-womens-health-founder-high-tea@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T230000Z
 DTEND:20270112T010000Z
 SUMMARY:Women's Health Founder High Tea (Circe\, Rethink Impact and Ingebor
  g Investments)
-DESCRIPTION:Monday\, January 11\, 3:00 PM to 5:00 PM PT.\nAsk for a place\,
-  the host decides\nFree\nAdding this event does not reserve a place. Detai
- ls: https://newscience.ac/jpm-healthcare-conference-2027/events#womens-hea
- lth-founder-high-tea
+DESCRIPTION:Monday\, January 11\, 3:00 PM to 5:00 PM PT.\nFull\, or a waiti
+ ng list\nFree\nAdding this event does not reserve a place. Details: https:
+ //newscience.ac/jpm-healthcare-conference-2027/events#womens-health-founde
+ r-high-tea
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#womens-heal
  th-founder-high-tea
 TRANSP:TRANSPARENT
@@ -1797,7 +1839,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-beyond-the-breakthrough-where-biopharma-healthcare-capita
  l-converge@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270111T233000Z
 DTEND:20270112T013000Z
 SUMMARY:Beyond the Breakthrough: Where Biopharma\, Healthcare & Capital Con
@@ -1813,7 +1855,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-kpmg-and-kirkland-ellis-healthcare-panels@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T000000Z
 DTEND:20270112T020000Z
 SUMMARY:KPMG and Kirkland & Ellis Healthcare Panels (KPMG and Kirkland & El
@@ -1828,7 +1870,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-new-year-new-regs@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T000000Z
 DTEND:20270112T023000Z
 SUMMARY:New Year\, New Regs feat. Brendan Keeler & Medplum Team (Medplum)
@@ -1841,9 +1883,23 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#new-year-ne
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-peptides-and-longevity-qa-noom-cmo@newscience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270112T000000Z
+DTEND:20270112T013000Z
+SUMMARY:Peptides & Longevity: Q&A with Noom's CMO (Listed on Luma)
+DESCRIPTION:Monday\, January 11\, 4:00 PM to 5:30 PM PT.\nCathay Innovation
+ \, 101 Mission St\nAsk for a place\, the host decides\nFree\nAdding this e
+ vent does not reserve a place. Details: https://newscience.ac/jpm-healthca
+ re-conference-2027/events#peptides-and-longevity-qa-noom-cmo
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#peptides-an
+ d-longevity-qa-noom-cmo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-rethinking-ivf-new-biotechnologies-for-better-outcomes@ne
  wscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T000000Z
 DTEND:20270112T030000Z
 SUMMARY:Rethinking IVF: New Biotechnologies for Better Outcomes (MBC BioLab
@@ -1859,7 +1915,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-stat-open-doors-from-fragmented-data-to-connected-decisio
  ns@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T000000Z
 DTEND:20270112T020000Z
 SUMMARY:STAT Open Doors: From Fragmented Data to Connected Decisions (STAT 
@@ -1874,7 +1930,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-superintelligence-in-the-lab@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T000000Z
 DTEND:20270112T033000Z
 SUMMARY:Superintelligence in the Lab: What Evals and Data Are We Still Miss
@@ -1889,7 +1945,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-roi-of-ai-in-regulatory-submissions@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T000000Z
 DTEND:20270112T020000Z
 SUMMARY:The ROI of AI in Regulatory Submissions (Peer AI and Tufts CSDD)
@@ -1903,7 +1959,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthcare-abundance-happy-hour@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T003000Z
 DTEND:20270112T020000Z
 SUMMARY:Healthcare Abundance Happy Hour (Healthcare Abundance Initiative)
@@ -1917,7 +1973,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-t2bmeet-jpm-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T003000Z
 DTEND:20270112T030000Z
 SUMMARY:T2Bmeet @ JPM 2027 (Ticket to Biotech and FleishmanHillard)
@@ -1931,7 +1987,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-bloc-at-jpm-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T033000Z
 SUMMARY:BLOC at JPM Reception (BLOC)
@@ -1945,7 +2001,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-hba-50th-anniversary-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T040000Z
 SUMMARY:HBA 50th Anniversary Reception (Healthcare Businesswomen's Associat
@@ -1960,7 +2016,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthtech-week-vip-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T040000Z
 SUMMARY:HealthTech Week VIP Reception (HealthTech Week)
@@ -1974,7 +2030,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-innovators-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T050000Z
 SUMMARY:Innovators Reception (MedTech Innovator\, Fogarty Innovation\, LSI\
@@ -1988,21 +2044,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-midwest-biotech-startup-showcase@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T040000Z
 SUMMARY:Midwest Biotech Startup Showcase (Third Coast Foundry)
-DESCRIPTION:Monday\, January 11\, 5:00 PM to 8:00 PM PT.\nAsk for a place\,
-  the host decides\nFree\nAdding this event does not reserve a place. Detai
- ls: https://newscience.ac/jpm-healthcare-conference-2027/events#midwest-bi
- otech-startup-showcase
+DESCRIPTION:Monday\, January 11\, 5:00 PM to 8:00 PM PT.\nFull\, or a waiti
+ ng list\nFree\nAdding this event does not reserve a place. Details: https:
+ //newscience.ac/jpm-healthcare-conference-2027/events#midwest-biotech-star
+ tup-showcase
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#midwest-bio
  tech-startup-showcase
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-rock-health-jpm-happy-hour-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T040000Z
 SUMMARY:Rock Health JPM Happy Hour 2027 (Rock Health)
@@ -2016,7 +2072,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-ai-digital-health-stack-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T050000Z
 SUMMARY:The AI Digital Health Stack @ JPM (Mito Health\, Asteroid\, Knowtex
@@ -2031,7 +2087,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ucla-ventures-investor-showcase@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T040000Z
 SUMMARY:UCLA Ventures Investor Showcase (UCLA Ventures and Healthcare Alumn
@@ -2046,7 +2102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-2027-k-bio-global-partnership-jpm-week@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T012000Z
 DTEND:20270112T045000Z
 SUMMARY:2027 K-Bio Global Partnership @ JPM Week (KOTRA Silicon Valley)
@@ -2060,7 +2116,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-solved-math-is-biology-next@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T013000Z
 DTEND:20270112T033000Z
 SUMMARY:AI Solved Math. Is Biology Next? (Listed on Luma)
@@ -2074,15 +2130,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-building-with-biology-happy-hour@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T013000Z
 DTEND:20270112T043000Z
 SUMMARY:Building with Biology: An Industrial Biotech Happy Hour (Cascade Bi
  o\, Homeworld Collective\, Juniper VC and others)
 DESCRIPTION:Monday\, January 11\, 5:30 PM to 8:30 PM PT.\nYerba Buena Bar\,
-  141 2nd St\nSign up with the host\nFree\nAdding this event does not reser
- ve a place. Details: https://newscience.ac/jpm-healthcare-conference-2027/
- events#building-with-biology-happy-hour
+  141 2nd St\nFull\, or a waiting list\nFree\nAdding this event does not re
+ serve a place. Details: https://newscience.ac/jpm-healthcare-conference-20
+ 27/events#building-with-biology-happy-hour
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#building-wi
  th-biology-happy-hour
 TRANSP:TRANSPARENT
@@ -2090,21 +2146,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-china-night-and-china-biopharma-globalization-forum@newsc
  ience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T013000Z
 DTEND:20270112T053000Z
 SUMMARY:China Night and China Biopharma Globalization Forum (eChinaHealth)
-DESCRIPTION:Monday\, January 11\, 5:30 PM to 9:30 PM PT.\nSign up with the 
- host\nFree\nAdding this event does not reserve a place. Details: https://n
- ewscience.ac/jpm-healthcare-conference-2027/events#china-night-and-china-b
- iopharma-globalization-forum
+DESCRIPTION:Monday\, January 11\, 5:30 PM to 9:30 PM PT.\n833 Market Street
+ \, #2nd floor\nSign up with the host\nFree\nAdding this event does not res
+ erve a place. Details: https://newscience.ac/jpm-healthcare-conference-202
+ 7/events#china-night-and-china-biopharma-globalization-forum
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#china-night
  -and-china-biopharma-globalization-forum
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-muppies-jpm-reception-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T013000Z
 DTEND:20270112T033000Z
 SUMMARY:Muppies JPM Reception 2027 (Muppies)
@@ -2117,7 +2173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-wbl-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T013000Z
 DTEND:20270112T043000Z
 SUMMARY:WBL Reception (Women Business Leaders\, MedtechWOMEN and AdvaMed)
@@ -2131,7 +2187,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-whats-next-in-obesity@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T013000Z
 DTEND:20270112T043000Z
 SUMMARY:What's Next in Obesity (Cambrian Bio and Morrison Foerster)
@@ -2145,7 +2201,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-harvard-griffin-gsas-alumni-networking-reception@newscien
  ce.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T020000Z
 DTEND:20270112T040000Z
 SUMMARY:Harvard Griffin GSAS Alumni Networking Reception (Harvard Griffin G
@@ -2160,22 +2216,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-hgc-apeloa-jpm-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T020000Z
 DTEND:20270112T050000Z
 SUMMARY:HgC & Apeloa JPM Reception (Hengdian Group Capital and Apeloa Pharm
  aceutical)
 DESCRIPTION:Monday\, January 11\, 6:00 PM to 9:00 PM PT.\nHarrington's Bar 
- and Grill\, 245 Front St\nSign up with the host\nFree\nAdding this event d
- oes not reserve a place. Details: https://newscience.ac/jpm-healthcare-con
- ference-2027/events#hgc-apeloa-jpm-reception
+ and Grill\, 245 Front St\nFull\, or a waiting list\nFree\nAdding this even
+ t does not reserve a place. Details: https://newscience.ac/jpm-healthcare-
+ conference-2027/events#hgc-apeloa-jpm-reception
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#hgc-apeloa-
  jpm-reception
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-la-french-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T020000Z
 DTEND:20270112T040000Z
 SUMMARY:La French Reception (Business France)
@@ -2189,7 +2245,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-mit-friends-healthcare-startups-showcase@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T020000Z
 DTEND:20270112T050000Z
 SUMMARY:MIT & Friends: Healthcare Startups Showcase (MIT Club of Northern C
@@ -2203,8 +2259,22 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#mit-friends
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-party-at-the-clinic-hcn@newscience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270112T020000Z
+DTEND:20270112T040000Z
+SUMMARY:Party at the Clinic (HCN)
+DESCRIPTION:Monday\, January 11\, 6:00 PM to 8:00 PM PT.\nThe Ritz-Carlton\
+ nAsk for a place\, the host decides\nFree\nAdding this event does not rese
+ rve a place. Details: https://newscience.ac/jpm-healthcare-conference-2027
+ /events#party-at-the-clinic-hcn
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#party-at-th
+ e-clinic-hcn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-reed-smiths-healthcare-conference-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T020000Z
 DTEND:20270112T050000Z
 SUMMARY:Reed Smith's Healthcare Conference Reception (Reed Smith)
@@ -2218,7 +2288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-scaling-ai-native-healthcare-companies@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T020000Z
 DTEND:20270112T050000Z
 SUMMARY:Scaling AI-Native Healthcare Companies (Reducto)
@@ -2233,7 +2303,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-sovereign-table-san-francisco-beyond-the-exit@newscience.
  ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T020000Z
 DTEND:20270112T053000Z
 SUMMARY:Sovereign Table San Francisco: Beyond the Exit (BioVergence)
@@ -2247,7 +2317,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-stat-at-jpm-the-future-of-health-care@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T020000Z
 DTEND:20270112T050000Z
 SUMMARY:STAT@JPM: The Future of Health Care (STAT)
@@ -2261,7 +2331,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-muse-bio-announcement-celebration@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T023000Z
 DTEND:20270112T053000Z
 SUMMARY:Muse Bio: Announcement & Celebration (Muse Bio and Rho)
@@ -2276,7 +2346,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-white-case-healthcare-and-life-sciences-reception@newscie
  nce.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T023000Z
 DTEND:20270112T043000Z
 SUMMARY:White & Case Healthcare and Life Sciences Reception (White & Case)
@@ -2290,7 +2360,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-dla-piper-late-night-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T030000Z
 DTEND:20270112T060000Z
 SUMMARY:DLA Piper late night reception (DLA Piper)
@@ -2304,7 +2374,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-healthcare-dinner@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T030000Z
 DTEND:20270112T053000Z
 SUMMARY:JPM Healthcare Dinner (Forus and General Catalyst)
@@ -2318,7 +2388,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-pharma-life-sciences-networking-pitch-event@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T030000Z
 DTEND:20270112T060000Z
 SUMMARY:Pharma & Life Sciences Networking & Pitch Event (Business Minds Eve
@@ -2332,8 +2402,22 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#pharma-life
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-how-to-invest-to-solve-aging-at-jpm@newscience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270112T033000Z
+DTEND:20270112T060000Z
+SUMMARY:How to Invest to Solve Aging @ JPM (Listed on Luma)
+DESCRIPTION:Monday\, January 11\, 7:30 PM to 10:00 PM PT.\nAsk for a place\
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#how-to-in
+ vest-to-solve-aging-at-jpm
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#how-to-inve
+ st-to-solve-aging-at-jpm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-13th-annual-partnering-forum@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270115
 SUMMARY:13th Annual Partnering Forum (QNova LifeSciences)
@@ -2348,7 +2432,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-16th-annual-lifesci-partners-corporate-access-event@newsc
  ience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:16th Annual LifeSci Partners Corporate Access Event (LifeSci Partne
@@ -2363,7 +2447,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-23rd-annual-healthcare-meeting-program@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270115
 SUMMARY:23rd Annual Healthcare Meeting Program (Alliance Advisors IR)
@@ -2377,7 +2461,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-4th-annual-fireside-chat-series@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:4th Annual Fireside Chat Series (Hogan Lovells Cadwalader)
@@ -2391,7 +2475,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-advamed-member-meeting-space@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:AdvaMed Member Meeting Space (AdvaMed)
@@ -2405,7 +2489,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-baker-botts-and-salem-partners-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Baker Botts and Salem Partners reception (Baker Botts and Salem Par
@@ -2420,7 +2504,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-bbs-connect-meeting-space@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:BBS Connect: meeting space (Bass\, Berry & Sims)
@@ -2434,7 +2518,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-bio-partnering-jpm-week@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270115
 SUMMARY:BIO Partnering @ JPM Week (BIO)
@@ -2448,7 +2532,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-biotech-showcase-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:Biotech Showcase 2027 (Informa Connect)
@@ -2462,7 +2546,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cooley-caf@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:Cooley Café (Cooley)
@@ -2474,7 +2558,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-east-west-healthcare-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:East-West Healthcare Reception (BioCentury)
@@ -2488,7 +2572,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-health-evolution-hub-at-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Health Evolution Hub at JPM (Health Evolution)
@@ -2501,7 +2585,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-pwc-collaboration-hub@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270113
 SUMMARY:PwC Collaboration Hub (PwC)
@@ -2516,7 +2600,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-reception-during-j-p-morgan-healthcare-conference@newscie
  nce.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Reception during J.P. Morgan Healthcare Conference (Hogan Lovells C
@@ -2531,7 +2615,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-refuel-reconnect-lunch@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Refuel & Reconnect lunch (Mintz\, AIX Ventures\, Breakout Ventures 
@@ -2545,7 +2629,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-resi-jpm-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270113
 SUMMARY:RESI JPM 2027 (Life Science Nation)
@@ -2559,7 +2643,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ropes-gray-recharge-cafe@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270113
 SUMMARY:Ropes & Gray Recharge Café (Ropes & Gray)
@@ -2573,7 +2657,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-openai-morning-run-at-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T144500Z
 DTEND:20270112T154500Z
 SUMMARY:OpenAI Morning Run at JPM (OpenAI)
@@ -2588,7 +2672,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-breakfast-club-scaling-ai-safely-in-healthcare@newscience
  .ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T150000Z
 DTEND:20270112T161500Z
 SUMMARY:Breakfast Club: Scaling AI Safely in Healthcare (StackOne)
@@ -2602,7 +2686,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-founders-fuel-coffee-meetup@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T150000Z
 DTEND:20270112T180000Z
 SUMMARY:Founders & Fuel: Coffee Meetup (Wolf & Company\, Healthie\, M&T Ban
@@ -2617,7 +2701,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-hopkins-networking-breakfast@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T150000Z
 DTEND:20270112T170000Z
 SUMMARY:Hopkins Networking Breakfast (Johns Hopkins Alumni Association and 
@@ -2632,7 +2716,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-whats-brewing-in-tissue-ai@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T150000Z
 DTEND:20270112T170000Z
 SUMMARY:What's Brewing in Tissue AI? Breakfast at Boom House (Saterra AI\, 
@@ -2647,7 +2731,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-road-ahead-for-life-sciences-in-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T151500Z
 DTEND:20270112T173000Z
 SUMMARY:The road ahead for life sciences in 2027 (RSM and Holland & Knight)
@@ -2661,7 +2745,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-global-life-sciences-breakfast@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T153000Z
 DTEND:20270112T180000Z
 SUMMARY:Global Life Sciences Breakfast (Nixon Peabody)
@@ -2676,7 +2760,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-how-investors-use-philanthropy-to-power-health-innovation
  @newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T153000Z
 DTEND:20270112T173000Z
 SUMMARY:How Investors Use Philanthropy to Power Health Innovation (CapCure)
@@ -2691,7 +2775,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-kinetic-systems-breakfast-training-ai-for-healthcare@news
  cience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T153000Z
 DTEND:20270112T170000Z
 SUMMARY:Kinetic Systems breakfast: training AI for healthcare (Kinetic Syst
@@ -2705,8 +2789,23 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#kinetic-sys
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-berkeley-skydeck-jpm-morning-networking@newscience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270112T160000Z
+DTEND:20270112T180000Z
+SUMMARY:Berkeley SkyDeck Founders & Investors: JPM Morning Networking (Berk
+ eley SkyDeck)
+DESCRIPTION:Tuesday\, January 12\, 8:00 AM to 10:00 AM PT.\nFull\, or a wai
+ ting list\nFree\nAdding this event does not reserve a place. Details: http
+ s://newscience.ac/jpm-healthcare-conference-2027/events#berkeley-skydeck-j
+ pm-morning-networking
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#berkeley-sk
+ ydeck-jpm-morning-networking
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-biotech-investment-innovation-forum-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T160000Z
 DTEND:20270112T190000Z
 SUMMARY:Biotech Investment & Innovation Forum 2027 (J.P. Morgan\, JJLake an
@@ -2721,21 +2820,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cdmo-partnerships-shared-risk-shared-reward@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T160000Z
 DTEND:20270112T173000Z
 SUMMARY:CDMO Partnerships: Shared Risk & Shared Reward (Listed on Luma)
-DESCRIPTION:Tuesday\, January 12\, 8:00 AM to 9:30 AM PT.\nFull\, or a wait
- ing list\n$15\nAdding this event does not reserve a place. Details: https:
- //newscience.ac/jpm-healthcare-conference-2027/events#cdmo-partnerships-sh
- ared-risk-shared-reward
+DESCRIPTION:Tuesday\, January 12\, 8:00 AM to 9:30 AM PT.\nTicket needed\n$
+ 15\nAdding this event does not reserve a place. Details: https://newscienc
+ e.ac/jpm-healthcare-conference-2027/events#cdmo-partnerships-shared-risk-s
+ hared-reward
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#cdmo-partne
  rships-shared-risk-shared-reward
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cso-breakfast-club@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T160000Z
 DTEND:20270112T180000Z
 SUMMARY:CSO Breakfast Club (Teiko)
@@ -2750,7 +2849,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-executive-breakfast-with-al-gore-and-abhinav-shashank@new
  science.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T160000Z
 DTEND:20270112T173000Z
 SUMMARY:Executive Breakfast with Al Gore and Abhinav Shashank (Innovaccer)
@@ -2763,9 +2862,24 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#executive-b
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-jpm-coffee-networking-frontier-tower-jan-12@newscience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270112T160000Z
+DTEND:20270112T190000Z
+SUMMARY:JPM Coffee + Networking (Jan 12) (Frontier Tower SF)
+DESCRIPTION:Tuesday\, January 12\, 8:00 AM to 11:00 AM PT.\nFrontier Tower 
+ @ 8th Floor Coworking Space 995 Market Street\nSign up with the host\nFree
+ \nAdding this event does not reserve a place. Details: https://newscience.
+ ac/jpm-healthcare-conference-2027/events#jpm-coffee-networking-frontier-to
+ wer-jan-12
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-coffee-
+ networking-frontier-tower-jan-12
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-single-cells-double-shots-coffee-hour-on-ai-enabled-medic
  ine@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T160000Z
 DTEND:20270112T180000Z
 SUMMARY:Single Cells & Double Shots: Coffee Hour on AI-Enabled Medicine (Va
@@ -2781,7 +2895,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-breakfast-breakthroughs-new-ways-to-find-drug-targets@new
  science.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T163000Z
 DTEND:20270112T190000Z
 SUMMARY:Breakfast & Breakthroughs: New Ways to Find Drug Targets (Omios Bio
@@ -2796,7 +2910,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-frontier-lab-investment-breakfast@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T163000Z
 DTEND:20270112T193000Z
 SUMMARY:Frontier Lab Investment Breakfast (Amino Capital and Morrison Foers
@@ -2811,7 +2925,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-health-breakfast-with-kindred-ventures@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T163000Z
 DTEND:20270112T180000Z
 SUMMARY:JPM Health Breakfast with Kindred Ventures (Kindred Ventures and He
@@ -2826,7 +2940,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-quantum-impact-on-life-sciences@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T163000Z
 DTEND:20270112T183000Z
 SUMMARY:Quantum impact on life sciences (DLA Piper and Morgan Stanley Wealt
@@ -2841,7 +2955,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-world-models-for-biology-breakfast@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T163000Z
 DTEND:20270112T183000Z
 SUMMARY:World Models for Biology Breakfast (Singular\, Basecamp Research\, 
@@ -2856,7 +2970,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-founder-breakfast-rise-raise@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T170000Z
 DTEND:20270112T190000Z
 SUMMARY:Founder Breakfast: Rise & Raise (Seed2Table)
@@ -2870,7 +2984,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-investor-speed-dating@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T170000Z
 DTEND:20270112T200000Z
 SUMMARY:Investor Speed Dating (Catalyze and ScaleSpark)
@@ -2885,7 +2999,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-robotics-ai-for-science-investment-breakfast@newscience.a
  c
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T170000Z
 DTEND:20270112T193000Z
 SUMMARY:Robotics & AI for Science Investment Breakfast (Amino Capital)
@@ -2898,8 +3012,24 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#robotics-ai
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-policy-talks-biotech-federalism-fda-modernization@newscie
+ nce.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270112T173000Z
+DTEND:20270112T210000Z
+SUMMARY:Policy Talks @ JPM: Biotech Federalism\, FDA Modernization & AI in 
+ Healthcare (Infinita)
+DESCRIPTION:Tuesday\, January 12\, 9:30 AM to 1:00 PM PT.\nFrontier Tower\,
+  995 Market St\nAsk for a place\, the host decides\nFree\nAdding this even
+ t does not reserve a place. Details: https://newscience.ac/jpm-healthcare-
+ conference-2027/events#policy-talks-biotech-federalism-fda-modernization
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#policy-talk
+ s-biotech-federalism-fda-modernization
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-innovatormd-global-summit-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T180000Z
 DTEND:20270113T030000Z
 SUMMARY:InnovatorMD Global Summit 2027 (InnovatorMD)
@@ -2913,7 +3043,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-investor-brunch-a-jpm-week-morning@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T180000Z
 DTEND:20270112T200000Z
 SUMMARY:Investor Brunch: A JPM Week Morning (The Founders Guild and Norton 
@@ -2928,7 +3058,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-yc-for-rare-at-jpm-founder-showcase@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T180000Z
 DTEND:20270112T190000Z
 SUMMARY:YC for Rare at JPM: Founder Showcase (Boom Capital and Global Genes
@@ -2942,25 +3072,12 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#yc-for-rare
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jpm-week-2027-rewiring-global-health@newscience.ac
-DTSTAMP:20261229T000000Z
-DTSTART:20270112T183000Z
-DTEND:20270112T213000Z
-SUMMARY:Rewiring Global Health (Alliance for Innovation in Global Health)
-DESCRIPTION:Tuesday\, January 12\, 10:30 AM to 1:30 PM PT.\nAdding this eve
- nt does not reserve a place. Details: https://newscience.ac/jpm-healthcare
- -conference-2027/events#rewiring-global-health
-URL:https://newscience.ac/jpm-healthcare-conference-2027/events#rewiring-gl
- obal-health
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jpm-week-2027-funding-healthtech-mini-summit@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T190000Z
-DTEND:20270113T020000Z
+DTEND:20270113T030000Z
 SUMMARY:Funding HealthTech mini-summit (HealthTech Week and MedStartr)
-DESCRIPTION:Tuesday\, January 12\, 11:00 AM to 6:00 PM PT.\nTicket needed\n
+DESCRIPTION:Tuesday\, January 12\, 11:00 AM to 7:00 PM PT.\nTicket needed\n
  $199\nAdding this event does not reserve a place. Details: https://newscie
  nce.ac/jpm-healthcare-conference-2027/events#funding-healthtech-mini-summi
  t
@@ -2970,7 +3087,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-rare-boom-clinical-trials-and-china@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T191500Z
 DTEND:20270112T194500Z
 SUMMARY:Rare Boom at JPM: Clinical Trials and China (Boom Capital and Globa
@@ -2985,7 +3102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-a-conversation-with-fdas-chief-counsel@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T193000Z
 DTEND:20270112T220000Z
 SUMMARY:A Conversation With FDA's Chief Counsel (Sidley)
@@ -2998,7 +3115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-reimagining-patient-services-with-data-ai@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T193000Z
 DTEND:20270112T213000Z
 SUMMARY:Reimagining Patient Services with Data & AI (ZS\, Salesforce and To
@@ -3013,7 +3130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-hale-clinical-and-scientific-ai@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T194500Z
 DTEND:20270112T230000Z
 SUMMARY:HALE Clinical and Scientific AI (SignalFire)
@@ -3027,7 +3144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-rare-boom-ultra-rare-and-n-of-1@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T194500Z
 DTEND:20270112T201500Z
 SUMMARY:Rare Boom at JPM: Ultra-Rare and N of 1 as Venture Investable (Boom
@@ -3042,7 +3159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-4th-annual-jpm-sushi-luncheon@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T200000Z
 DTEND:20270112T220000Z
 SUMMARY:4th Annual JPM Sushi Luncheon (NextMed Health\, Continuum Health Ve
@@ -3056,8 +3173,24 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#4th-annual-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-early-stage-investing-longevity-agetech-ai-2027@newscienc
+ e.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270112T200000Z
+DTEND:20270112T220000Z
+SUMMARY:Early-Stage Investing in Longevity\, AgeTech and AI: 2027 Outlook (
+ AgeTech SF)
+DESCRIPTION:Tuesday\, January 12\, 12:00 PM to 2:00 PM PT.\nHanwha AI Cente
+ r\, 300 Grant Ave Suite 500\nTicket needed\nFrom $49\nAdding this event do
+ es not reserve a place. Details: https://newscience.ac/jpm-healthcare-conf
+ erence-2027/events#early-stage-investing-longevity-agetech-ai-2027
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#early-stage
+ -investing-longevity-agetech-ai-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-from-deal-thesis-to-realised-value@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T200000Z
 DTEND:20270112T220000Z
 SUMMARY:From deal thesis to realised value (Capgemini and OpenAI)
@@ -3072,7 +3205,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-from-raise-to-readout-setting-your-next-trial-up-for@news
  cience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T200000Z
 DTEND:20270112T220000Z
 SUMMARY:From Raise to Readout: Setting Your Next Trial Up for Success (Octo
@@ -3088,7 +3221,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-just-people-mingling@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T200000Z
 DTEND:20270113T013000Z
 SUMMARY:just people mingling (KdT Ventures)
@@ -3103,7 +3236,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-navigating-the-next-chapter-of-biopharma-dealmaking@newsc
  ience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T200000Z
 DTEND:20270112T220000Z
 SUMMARY:Navigating the Next Chapter of Biopharma Dealmaking (Alvarez & Mars
@@ -3118,7 +3251,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-stat-jpm-the-readout-loud-live@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T200000Z
 DTEND:20270112T223000Z
 SUMMARY:STAT@JPM: The Readout LOUD\, Live! (STAT)
@@ -3132,7 +3265,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-ceo-of-your-own-health@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T200000Z
 DTEND:20270112T230000Z
 SUMMARY:The CEO of Your Own Health (Women Tech Meetup)
@@ -3147,7 +3280,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-post-election-outlook-for-the-life-sciences-industry@
  newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T200000Z
 DTEND:20270112T213000Z
 SUMMARY:The Post-Election Outlook for the Life Sciences Industry (Arnold & 
@@ -3162,7 +3295,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-rare-boom-rare-disease-roundtables@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T201500Z
 DTEND:20270112T211500Z
 SUMMARY:Rare Boom at JPM: Rare Disease Roundtables (Boom Capital and Global
@@ -3178,7 +3311,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-future-of-healthcare-innovation-prevention-and-strate
  gic@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T203000Z
 DTEND:20270112T223000Z
 SUMMARY:The future of healthcare: Innovation\, prevention\, and strategic g
@@ -3193,7 +3326,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-wuxi-global-forum-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T203000Z
 DTEND:20270113T030000Z
 SUMMARY:WuXi Global Forum 2027 (WuXi AppTec)
@@ -3208,22 +3341,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-10th-future-health-summit-investment-in-the-age-of-ai@new
  science.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T210000Z
 DTEND:20270113T010000Z
 SUMMARY:10th Future & Health Summit: Investment in the Age of AI (Future an
  d Health)
 DESCRIPTION:Tuesday\, January 12\, 1:00 PM to 5:00 PM PT.\n360 Spear St sui
- te 300\nAsk for a place\, the host decides\nFree\nAdding this event does n
- ot reserve a place. Details: https://newscience.ac/jpm-healthcare-conferen
- ce-2027/events#10th-future-health-summit-investment-in-the-age-of-ai
+ te 300\nFull\, or a waiting list\nFree\nAdding this event does not reserve
+  a place. Details: https://newscience.ac/jpm-healthcare-conference-2027/ev
+ ents#10th-future-health-summit-investment-in-the-age-of-ai
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#10th-future
  -health-summit-investment-in-the-age-of-ai
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cpic-bridge-summit-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T210000Z
 DTEND:20270113T050000Z
 SUMMARY:CPIC-Bridge Summit 2027 (Tonacea)
@@ -3236,7 +3369,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-health-tech-speaker-meetup@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T210000Z
 DTEND:20270112T230000Z
 SUMMARY:Health Tech Speaker Meetup (Executive Keynotes)
@@ -3250,11 +3383,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-2027-afternoon-tea@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T210000Z
-DTEND:20270112T233000Z
+DTEND:20270112T230000Z
 SUMMARY:JPM 2027 Afternoon Tea (Listed on Luma)
-DESCRIPTION:Tuesday\, January 12\, 1:00 PM to 3:30 PM PT.\nFull\, or a wait
+DESCRIPTION:Tuesday\, January 12\, 1:00 PM to 3:00 PM PT.\nFull\, or a wait
  ing list\nFree\nAdding this event does not reserve a place. Details: https
  ://newscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-afternoon-
  tea
@@ -3264,7 +3397,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-innovation-networking-lounge@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T210000Z
 DTEND:20270113T000000Z
 SUMMARY:JPM Innovation Networking Lounge (Catalyze and ScaleSpark)
@@ -3278,7 +3411,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-biotech-ai-coffee-with-cycore@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T213000Z
 DTEND:20270112T223000Z
 SUMMARY:Biotech & AI Coffee with Cycore (Cycore)
@@ -3291,8 +3424,24 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#biotech-ai-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-rare-boom-at-jpm-discovery-to-partnerable-assets@newscien
+ ce.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270112T213000Z
+DTEND:20270112T220000Z
+SUMMARY:Rare Boom at JPM: Path from Discovery to Partnerable Assets (Boom C
+ apital and Global Genes)
+DESCRIPTION:Tuesday\, January 12\, 1:30 PM to 2:00 PM PT.\nAsk for a place\
+ , the host decides\nFree\nAdding this event does not reserve a place. Deta
+ ils: https://newscience.ac/jpm-healthcare-conference-2027/events#rare-boom
+ -at-jpm-discovery-to-partnerable-assets
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#rare-boom-a
+ t-jpm-discovery-to-partnerable-assets
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-vc-village-bonneville-labs-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T213000Z
 DTEND:20270113T003000Z
 SUMMARY:VC Village + Bonneville Labs @ JPM (VC Village and Bonneville Labs)
@@ -3306,7 +3455,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-7th-global-ir-pitching-jpm-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T220000Z
 DTEND:20270113T010000Z
 SUMMARY:7th Global IR Pitching @ JPM 2027 (KoreaBIO\, Sidley and BioCentury
@@ -3320,7 +3469,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-future-of-health@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T220000Z
 DTEND:20270113T020000Z
 SUMMARY:Future of Health (LifeX Ventures and Powerful Medical)
@@ -3335,7 +3484,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-gb-partner-global-partnership-discovery-series@newscience
  .ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T220000Z
 DTEND:20270113T040000Z
 SUMMARY:GB-Partner Global Partnership Discovery Series: JPM CPIC Bridge (GB
@@ -3350,7 +3499,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-neurotech-x-cancer-forum@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T220000Z
 DTEND:20270113T013000Z
 SUMMARY:Neurotech X Cancer Forum (Kindred Ventures\, Neurotech Futures and 
@@ -3365,7 +3514,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-rare-boom-wet-lab-and-biobank-moats@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T220000Z
 DTEND:20270112T223000Z
 SUMMARY:Rare Boom at JPM: Wet Lab & Biobank Moats (Boom Capital and Global 
@@ -3380,7 +3529,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-decoding-difference@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T220000Z
 DTEND:20270113T020000Z
 SUMMARY:The Decoding Difference (WHAM)
@@ -3395,7 +3544,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-beyond-the-deal-patents-and-trade-secrets-in-life-science
  -de@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T230000Z
 DTEND:20270113T010000Z
 SUMMARY:Beyond the Deal: patents and trade secrets in life science deals (M
@@ -3410,7 +3559,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-human-advantage@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T233000Z
 DTEND:20270113T020000Z
 SUMMARY:The Human Advantage (Slalom)
@@ -3424,7 +3573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-wet-labs-and-dry-martinis@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270112T233000Z
 DTEND:20270113T020000Z
 SUMMARY:Wet Labs & Dry Martinis (Boom Capital\, Civilization Ventures and o
@@ -3439,7 +3588,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-berkeley-bio-startup-showcase-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T020000Z
 SUMMARY:Berkeley Bio Startup Showcase @ JPM (UC Berkeley Life Sciences Entr
@@ -3454,7 +3603,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-build-for-impact-startup-showcase-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T020000Z
 SUMMARY:Build for Impact Startup Showcase + Reception (Bessel)
@@ -3469,7 +3618,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-center-for-innovation-launch-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T023000Z
 SUMMARY:Center for Innovation Launch @ JPM (ACEP and EMIC)
@@ -3483,7 +3632,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-from-models-to-medicine@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T040000Z
 SUMMARY:From Models to Medicine (MoleculeMind)
@@ -3497,7 +3646,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-happy-hour-reception-at-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T023000Z
 SUMMARY:Happy Hour Reception at JPM (Sidley\, Innovation Endeavors and Prem
@@ -3512,7 +3661,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthcare-investment-banking-corporate-development-mixer
  @newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T020000Z
 SUMMARY:Healthcare Investment Banking & Corporate Development Mixer (Open F
@@ -3527,7 +3676,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthcare-vc-mixer@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T020000Z
 SUMMARY:Healthcare VC Mixer (Open Future Forum and RSM)
@@ -3542,7 +3691,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ibm-life-sciences-openai-and-aws-executive-reception@news
  cience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T030000Z
 SUMMARY:IBM Life Sciences\, OpenAI and AWS Executive Reception (IBM\, OpenA
@@ -3557,7 +3706,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jp-morgan-2027-startup-social@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T020000Z
 SUMMARY:JP Morgan 2027 Startup Social (PharmStars)
@@ -3570,8 +3719,22 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jp-morgan-2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-md-plus-rooftop-social-at-jpm@newscience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270113T000000Z
+DTEND:20270113T013000Z
+SUMMARY:MD+ Rooftop Social @ JPM (MD+)
+DESCRIPTION:Tuesday\, January 12\, 4:00 PM to 5:30 PM PT.\nDoximity\, 500 3
+ rd St #510\nAsk for a place\, the host decides\nFree\nAdding this event do
+ es not reserve a place. Details: https://newscience.ac/jpm-healthcare-conf
+ erence-2027/events#md-plus-rooftop-social-at-jpm
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#md-plus-roo
+ ftop-social-at-jpm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-midwest-biotech-happy-hour@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T020000Z
 SUMMARY:Midwest Biotech Happy Hour (J.P. Morgan Life Sciences Commercial Ba
@@ -3586,7 +3749,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-pink-on-the-square@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T020000Z
 SUMMARY:Pink on the Square (Biotech CEO Sisterhood)
@@ -3600,7 +3763,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-techbrews-x-jpm-mixer@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T030000Z
 SUMMARY:TechBrews x JPM Mixer (Tech Brews)
@@ -3614,7 +3777,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-biomed-summit@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T040000Z
 SUMMARY:The BioMed Summit (Life Science Entrepreneurs and the American Sout
@@ -3629,7 +3792,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-spotlight-a-celebration-of-mbc-biolabs-founders@newsc
  ience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T040000Z
 SUMMARY:The Spotlight: A Celebration of MBC BioLabs Founders (MBC BioLabs a
@@ -3644,7 +3807,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-women-in-healthcare-private-equity-at-gumps@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T000000Z
 DTEND:20270113T020000Z
 SUMMARY:Women in Healthcare Private Equity at Gump's (Bass\, Berry & Sims)
@@ -3658,7 +3821,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-cross-border-growth-playbook@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T003000Z
 DTEND:20270113T040000Z
 SUMMARY:The Cross-Border Growth Playbook (J.P. Morgan\, European Investment
@@ -3673,7 +3836,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-wittkieffer-cco-leadership-forum@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T003000Z
 DTEND:20270113T013000Z
 SUMMARY:WittKieffer CCO Leadership Forum (WittKieffer)
@@ -3687,7 +3850,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-2nd-biodefense-summit-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T060000Z
 SUMMARY:2nd Biodefense Summit + Reception (Ferocity Capital and Capital Fac
@@ -3703,7 +3866,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-apollo-house-ai-prevention-the-next-health-moonshots@news
  cience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T043000Z
 SUMMARY:Apollo House: AI\, Prevention & the Next Health Moonshots (StartUp 
@@ -3718,7 +3881,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-dla-piper-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T040000Z
 SUMMARY:DLA Piper reception (DLA Piper)
@@ -3732,7 +3895,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-drinks-reception-of-four-venture-firms@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T030000Z
 SUMMARY:Drinks reception of four venture firms (Hoxton Ventures\, IKJ\, Ody
@@ -3747,7 +3910,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-fenwicks-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T040000Z
 SUMMARY:Fenwick's Reception (Fenwick)
@@ -3761,7 +3924,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-health-tech-breakthrough-summit@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T050000Z
 SUMMARY:Health Tech Breakthrough Summit (Funding Breakthrough Lab)
@@ -3775,7 +3938,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthtech-week-startup-pitch-competition@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T040000Z
 SUMMARY:HealthTech Week Startup Pitch Competition (HealthTech Week and MedS
@@ -3790,7 +3953,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-how-india-can-fix-womens-health-at-scale@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T033000Z
 SUMMARY:How India Can Fix Women's Health at Scale (TechThrive Ventures and 
@@ -3805,7 +3968,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-innovatormd-cocktail-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T030000Z
 SUMMARY:InnovatorMD Cocktail Reception (InnovatorMD and Society of Physicia
@@ -3821,7 +3984,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-2027-after-hours-conversations-on-ai@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T050000Z
 SUMMARY:JPM 2027 After Hours: Conversations on AI (Innovaccer\, WestBridge 
@@ -3836,7 +3999,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-2027-amplify-funding-summit@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T033000Z
 SUMMARY:JPM 2027 Amplify Funding Summit (QNova\, NorCal SBDC and partners)
@@ -3851,7 +4014,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-proof-over-promise-ai-driven-scientific-discovery@newscie
  nce.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T050000Z
 SUMMARY:Proof over Promise: AI-Driven Scientific Discovery (Mithrl)
@@ -3865,7 +4028,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-robots-on-the-surgical-team@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T030000Z
 SUMMARY:Robots on the surgical team (Mind the Bridge)
@@ -3879,7 +4042,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-future-of-entactogen-healthcare@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T040000Z
 SUMMARY:The Future of Entactogen Healthcare (Listed on Luma)
@@ -3893,7 +4056,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-future-of-pharmacy-panel-and-cocktails@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T030000Z
 SUMMARY:The Future of Pharmacy: panel and cocktails (Queue)
@@ -3908,7 +4071,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-self-driving-lab-when-ai-agents-meet-the-wet-lab@news
  cience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T043000Z
 SUMMARY:The Self-Driving Lab: When AI Agents Meet the Wet Lab (BioPioneers\
@@ -3924,7 +4087,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-x-drug-discovery-happy-hour@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T013000Z
 DTEND:20270113T033000Z
 SUMMARY:AI x Drug Discovery Happy Hour (Longitude Labs)
@@ -3938,7 +4101,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-beyond-the-bottleneck-regulatory-ai@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T013000Z
 DTEND:20270113T043000Z
 SUMMARY:Beyond the Bottleneck: What Separates Real Regulatory AI from the C
@@ -3953,7 +4116,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-happy-hour-with-arete@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T013000Z
 DTEND:20270113T030000Z
 SUMMARY:Happy Hour with Arete (Arete)
@@ -3967,7 +4130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-multiplayer-ai-for-healthcare@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T013000Z
 DTEND:20270113T040000Z
 SUMMARY:Multiplayer AI for Healthcare (PromptQL)
@@ -3981,7 +4144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-oxonians-in-health-life-sciences@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T013000Z
 DTEND:20270113T043000Z
 SUMMARY:Oxonians in Health & Life Sciences (ONE-SF)
@@ -3995,7 +4158,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-sheppard-and-bernstein-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T013000Z
 DTEND:20270113T050000Z
 SUMMARY:Sheppard and Bernstein Reception (Sheppard and Bernstein Private We
@@ -4010,7 +4173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-next-frontier-in-womens-brain-health@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T013000Z
 DTEND:20270113T040000Z
 SUMMARY:The Next Frontier in Women's Brain Health (MelanInScience)
@@ -4024,7 +4187,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-one-person-biotech@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T013000Z
 DTEND:20270113T040000Z
 SUMMARY:The One-Person Biotech: Can One Person Really Run a Drug Program? (
@@ -4039,7 +4202,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-x-bio-engineering-leaders-dinner@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T043000Z
 SUMMARY:AI x Bio Engineering Leaders Dinner (Modal)
@@ -4053,7 +4216,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-biology-the-next-frontier-of-intelligence@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T053000Z
 SUMMARY:Biology: The Next Frontier of Intelligence (Cellular Intelligence)
@@ -4067,7 +4230,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-biotech-networks-speed-networking@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T050000Z
 SUMMARY:Biotech Networks Speed Networking (Biotech Networks)
@@ -4081,7 +4244,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-dartmouth-jp-morgan@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T043000Z
 SUMMARY:Dartmouth @ JP Morgan (Dartmouth Health and Geisel School of Medici
@@ -4096,7 +4259,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-kearney-evening-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T040000Z
 SUMMARY:Kearney Evening Reception (Kearney)
@@ -4111,7 +4274,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-kpmg-healthcare-and-life-sciences-cocktail-reception@news
  cience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T043000Z
 SUMMARY:KPMG Healthcare and Life Sciences Cocktail Reception (KPMG)
@@ -4125,7 +4288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-live-lab-protege-x-evidation@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T050000Z
 SUMMARY:Live Lab: Protege x Evidation (Protege and Evidation)
@@ -4139,7 +4302,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-programmable-brain-jpm-healthcare-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T050000Z
 SUMMARY:The Programmable Brain @ JPM Healthcare 2027 (Exin Therapeutics and
@@ -4154,7 +4317,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-u-s-healthcare-playbook@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T040000Z
 SUMMARY:The U.S. Healthcare Playbook (Deel Startup Club)
@@ -4168,7 +4331,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-tsinghua-alumni-jpm-2027-get-together@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T043000Z
 SUMMARY:Tsinghua Alumni JPM 2027 Get-Together (Silicon Valley Tsinghua Alum
@@ -4183,7 +4346,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ucsf-innovation-showcase-jpm27@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T050000Z
 SUMMARY:UCSF Innovation Showcase @JPM27 (UCSF)
@@ -4197,7 +4360,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-biokatalyst-cmb-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T023000Z
 DTEND:20270113T053000Z
 SUMMARY:Biokatalyst & CMB Reception (BioKatalyst and CMB)
@@ -4211,7 +4374,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-orricks-reception-at-sfmoma@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T023000Z
 DTEND:20270113T060000Z
 SUMMARY:Orrick's Reception at SFMOMA (Orrick)
@@ -4225,7 +4388,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-safe-agents-for-patients@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T023000Z
 DTEND:20270113T053000Z
 SUMMARY:Safe Agents for Patients (Basion)
@@ -4239,7 +4402,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthcare-data-economy-happy-hour@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T030000Z
 DTEND:20270113T050000Z
 SUMMARY:Healthcare Data Economy Happy Hour (Healthcare AI Guy Media and Jef
@@ -4254,7 +4417,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-neurotech-new-years-jpm-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T030000Z
 DTEND:20270113T060000Z
 SUMMARY:Neurotech New Year's @ JPM 2027 (Neurotech Futures)
@@ -4268,7 +4431,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-translucent-jpm-dinner-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T030000Z
 DTEND:20270113T050000Z
 SUMMARY:Translucent JPM Dinner 2027 (Translucent)
@@ -4282,7 +4445,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthcare-founders-dinner@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T033000Z
 DTEND:20270113T063000Z
 SUMMARY:Healthcare Founders Dinner (Sheppard\, J.P. Morgan and Emmeline Ven
@@ -4298,7 +4461,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-annual-cocktail-reception-at-the-minna-gallery@newscience
  .ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T040000Z
 DTEND:20270113T070000Z
 SUMMARY:Annual Cocktail Reception at the Minna Gallery (RSM and Oppenheimer
@@ -4314,7 +4477,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-18th-annual-executive-networking-cocktail-reception@newsc
  ience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:18th Annual Executive Networking Cocktail Reception (Ropes & Gray)
@@ -4329,7 +4492,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-and-biotech-innovation-healthcare-of-the-future@newsci
  ence.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:AI and biotech innovation: healthcare of the future (Economist Ente
@@ -4343,7 +4506,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-beckers-provider-executive-summit@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Becker's Provider Executive Summit at JPM Week (Becker's Healthcare
@@ -4358,7 +4521,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-breakfast-panel-discussion@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Breakfast Panel Discussion (CRA)
@@ -4372,7 +4535,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-breakthrough-bootcamp@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Breakthrough Bootcamp (Cooley)
@@ -4385,7 +4548,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cocktails-and-conversation-above-the-city@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Cocktails and Conversation Above the City (Winston Taylor and FTI C
@@ -4400,7 +4563,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cooley-networking-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Cooley Networking Reception (Cooley)
@@ -4413,7 +4576,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-fierce-jpm-week-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270114
 SUMMARY:Fierce JPM Week 2027 (Fierce Life Sciences)
@@ -4428,7 +4591,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-mcdermotts-annual-reception-at-spin@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:McDermott's annual reception at SPIN (McDermott Will & Schulte)
@@ -4442,7 +4605,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-mintz-cocktail-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Mintz Cocktail Reception (Mintz)
@@ -4455,7 +4618,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-pwc-cocktail-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:PwC Cocktail Reception (PwC)
@@ -4470,7 +4633,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-health-advantage-investing-in-healthier-economies@new
  science.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:The health advantage: investing in healthier economies (Economist E
@@ -4486,7 +4649,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-metabolic-challenge-rethinking-the-future-of-chronic-
  dis@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:The metabolic challenge: rethinking the future of chronic disease (
@@ -4502,7 +4665,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-valuation-paradox-scaling-healthcare-investments@news
  cience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:The valuation paradox: scaling healthcare investments (Economist En
@@ -4517,7 +4680,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-women-in-life-sciences-networking-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Women in Life Sciences Networking Reception (Mintz)
@@ -4531,7 +4694,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-drug-discovery-precision-medicine-french-breakfast-pit
  ch@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T150000Z
 DTEND:20270113T170000Z
 SUMMARY:AI\, Drug Discovery & Precision Medicine: French Breakfast Pitch Se
@@ -4547,7 +4710,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-one-platform-every-population@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T153000Z
 DTEND:20270113T170000Z
 SUMMARY:One Platform\, Every Population: Regulated Digital Care Built for E
@@ -4562,7 +4725,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-outrun-the-jpm-chaos-run-walk@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T153000Z
 DTEND:20270113T173000Z
 SUMMARY:Outrun the JPM Chaos: Run & Walk (Stifel Bank and MBC BioLabs)
@@ -4576,7 +4739,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-womens-health-r-d-breakfast@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T153000Z
 DTEND:20270113T170000Z
 SUMMARY:Women's Health R&D Breakfast (Kearney and Microsoft)
@@ -4590,7 +4753,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-berkeley-health-bio-breakfast@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T160000Z
 DTEND:20270113T180000Z
 SUMMARY:Berkeley Health & Bio Breakfast (Berkeley Haas Healthcare Associati
@@ -4605,21 +4768,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-building-american-biotech-in-the-age-of-ai@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T160000Z
 DTEND:20270113T163000Z
 SUMMARY:Building American Biotech in the Age of AI (Listed on Luma)
-DESCRIPTION:Wednesday\, January 13\, 8:00 AM to 8:30 AM PT.\nAsk for a plac
- e\, the host decides\nFree\nAdding this event does not reserve a place. De
- tails: https://newscience.ac/jpm-healthcare-conference-2027/events#buildin
- g-american-biotech-in-the-age-of-ai
+DESCRIPTION:Wednesday\, January 13\, 8:00 AM to 8:30 AM PT.\nFull\, or a wa
+ iting list\nFree\nAdding this event does not reserve a place. Details: htt
+ ps://newscience.ac/jpm-healthcare-conference-2027/events#building-american
+ -biotech-in-the-age-of-ai
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#building-am
  erican-biotech-in-the-age-of-ai
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cabs-investor-forum-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T160000Z
 DTEND:20270113T230000Z
 SUMMARY:CABS Investor Forum 2027 (Chinese-American Bio/Pharmaceutical Socie
@@ -4634,7 +4797,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-founders-and-physicians-breakfast@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T160000Z
 DTEND:20270113T180000Z
 SUMMARY:Founders & Physicians Breakfast (Asteroid and Trifetch)
@@ -4648,7 +4811,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-from-incubator-to-independent-lab@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T160000Z
 DTEND:20270113T190000Z
 SUMMARY:From Incubator to Independent Lab (Wasteless Bio and Innovation Pro
@@ -4662,9 +4825,40 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#from-incuba
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-jpm-coffee-networking-frontier-tower-jan-13@newscience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270113T160000Z
+DTEND:20270113T190000Z
+SUMMARY:JPM Coffee + Networking (Jan 13) (Frontier Tower SF)
+DESCRIPTION:Wednesday\, January 13\, 8:00 AM to 11:00 AM PT.\nFrontier Towe
+ r @ 8th Floor Coworking Space 995 Market Street\nSign up with the host\nFr
+ ee\nAdding this event does not reserve a place. Details: https://newscienc
+ e.ac/jpm-healthcare-conference-2027/events#jpm-coffee-networking-frontier-
+ tower-jan-13
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-coffee-
+ networking-frontier-tower-jan-13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-part-ii-cdmo-partnerships-shared-risk-shared-reward@newsc
+ ience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270113T160000Z
+DTEND:20270113T173000Z
+SUMMARY:Part II: CDMO Partnerships: Shared Risk & Shared Reward (Listed on 
+ Luma)
+DESCRIPTION:Wednesday\, January 13\, 8:00 AM to 9:30 AM PT.\nTicket needed\
+ n$15\nAdding this event does not reserve a place. Details: https://newscie
+ nce.ac/jpm-healthcare-conference-2027/events#part-ii-cdmo-partnerships-sha
+ red-risk-shared-reward
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#part-ii-cdm
+ o-partnerships-shared-risk-shared-reward
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-stat-a-m-how-technology-is-changing-medicine@newscience.a
  c
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T160000Z
 DTEND:20270113T183000Z
 SUMMARY:STAT A.M.: How Technology Is Changing Medicine (STAT)
@@ -4678,7 +4872,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-8th-annual-life-sciences-symposium@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T163000Z
 DTEND:20270114T020000Z
 SUMMARY:8th Annual Life Sciences Symposium (KPMG and Goodwin)
@@ -4692,7 +4886,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ef-friends-jpm-breakfast-basecamp@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T163000Z
 DTEND:20270113T180000Z
 SUMMARY:EF & Friends: JPM Breakfast + Basecamp (Entrepreneurs First)
@@ -4706,7 +4900,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-research-to-the-people-jpm-breakfast@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T163000Z
 DTEND:20270113T183000Z
 SUMMARY:Research to the People: JPM Breakfast (Research to the People)
@@ -4721,7 +4915,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-silicon-valley-applied-longevity-translation-symposium@ne
  wscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T163000Z
 DTEND:20270114T013000Z
 SUMMARY:Silicon Valley Applied Longevity Translation Symposium (R42 Institu
@@ -4737,7 +4931,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-techbio-breakfast-with-kindred-ventures@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T163000Z
 DTEND:20270113T180000Z
 SUMMARY:TechBio Breakfast with Kindred Ventures (Kindred Ventures)
@@ -4751,7 +4945,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-from-scientist-and-engineer-to-founder@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T170000Z
 DTEND:20270113T193000Z
 SUMMARY:From Scientist and Engineer to Founder (Pamir Ventures and Norton R
@@ -4767,22 +4961,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthtech-summit-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270116
 SUMMARY:HealthTech Summit 2027 (HealthTech Week)
 DESCRIPTION:Wednesday\, January 13 to Friday\, January 15. Check daily hour
  s with the host.\nWar Memorial Veterans Building\, 401 Van Ness Ave\nTicke
- t needed\nFrom $125\nAdding this event does not reserve a place. Details: 
- https://newscience.ac/jpm-healthcare-conference-2027/events#healthtech-sum
- mit-2027
+ t needed\nFrom $99\nAdding this event does not reserve a place. Details: h
+ ttps://newscience.ac/jpm-healthcare-conference-2027/events#healthtech-summ
+ it-2027
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#healthtech-
  summit-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-physical-ai-meets-bio-health@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T170000Z
 DTEND:20270113T193000Z
 SUMMARY:Physical AI Meets Bio & Health (SOSV and First Citizens Bank)
@@ -4796,7 +4990,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-rcm-coffee-meetup@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T170000Z
 DTEND:20270113T193000Z
 SUMMARY:RCM Coffee Meetup (Stripe HealthTech Community and Xmartlabs)
@@ -4811,14 +5005,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-scientist-founders-and-the-investors-that-back-them@newsc
  ience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T170000Z
 DTEND:20270113T190000Z
 SUMMARY:Scientist Founders and the Investors That Back Them (Nest Catalyst)
-DESCRIPTION:Wednesday\, January 13\, 9:00 AM to 11:00 AM PT.\nAsk for a pla
- ce\, the host decides\nFree\nAdding this event does not reserve a place. D
- etails: https://newscience.ac/jpm-healthcare-conference-2027/events#scient
- ist-founders-and-the-investors-that-back-them
+DESCRIPTION:Wednesday\, January 13\, 9:00 AM to 11:00 AM PT.\nFull\, or a w
+ aiting list\nFree\nAdding this event does not reserve a place. Details: ht
+ tps://newscience.ac/jpm-healthcare-conference-2027/events#scientist-founde
+ rs-and-the-investors-that-back-them
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#scientist-f
  ounders-and-the-investors-that-back-them
 TRANSP:TRANSPARENT
@@ -4826,7 +5020,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-womens-breakfast-trailblazers-in-life-sciences@newscience
  .ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T170000Z
 DTEND:20270113T190000Z
 SUMMARY:Women's Breakfast: Trailblazers in Life Sciences (Hogan Lovells Cad
@@ -4841,7 +5035,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ecovg-investment-summit-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T173000Z
 DTEND:20270113T230000Z
 SUMMARY:EcoVG Investment Summit @ JPM (Ecosystem Venture Group)
@@ -4855,7 +5049,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ecovg-investment-summit@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T173000Z
 DTEND:20270113T230000Z
 SUMMARY:EcoVG Investment Summit @JPM (Ecosystem Venture Group)
@@ -4869,7 +5063,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-life-sciences-startup-pitchfest@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T173000Z
 DTEND:20270113T193000Z
 SUMMARY:Life Sciences Startup PitchFest (GenScript and NVIDIA)
@@ -4884,7 +5078,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-founders-guild-x-norton-rose-fulbright-brunch@newscience.
  ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T180000Z
 DTEND:20270113T200000Z
 SUMMARY:Founders Guild x Norton Rose Fulbright Brunch (The Founders Guild a
@@ -4900,7 +5094,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-next-innovation-economy-ai-in-womens-health@newscienc
  e.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T180000Z
 DTEND:20270113T193000Z
 SUMMARY:The Next Innovation Economy: AI in Women's Health (Springboard Ente
@@ -4915,7 +5109,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-present-to-medtech-and-biotech-investors@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T183000Z
 DTEND:20270113T233000Z
 SUMMARY:Present to Medtech and Biotech Investors (Pitch Global)
@@ -4929,21 +5123,50 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cambridge-x-london-life-sciences-showcase@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T191500Z
 DTEND:20270113T233000Z
 SUMMARY:Cambridge x London Life Sciences Showcase (o2h co-Discovery)
 DESCRIPTION:Wednesday\, January 13\, 11:15 AM to 3:30 PM PT.\n111 Minna Str
- eet\nSign up with the host\nFree\nAdding this event does not reserve a pla
- ce. Details: https://newscience.ac/jpm-healthcare-conference-2027/events#c
- ambridge-x-london-life-sciences-showcase
+ eet\nFull\, or a waiting list\nFree\nAdding this event does not reserve a 
+ place. Details: https://newscience.ac/jpm-healthcare-conference-2027/event
+ s#cambridge-x-london-life-sciences-showcase
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#cambridge-x
  -london-life-sciences-showcase
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-silicon-valley-healthtech-forum-angel-launch@newscience.a
+ c
+DTSTAMP:20270102T000000Z
+DTSTART:20270113T193000Z
+DTEND:20270114T020000Z
+SUMMARY:Silicon Valley Healthtech Forum and AI Forum (Angel Launch)
+DESCRIPTION:Wednesday\, January 13\, 11:30 AM to 6:00 PM PT.\nSign up with 
+ the host\nFree\nAdding this event does not reserve a place. Details: https
+ ://newscience.ac/jpm-healthcare-conference-2027/events#silicon-valley-heal
+ thtech-forum-angel-launch
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#silicon-val
+ ley-healthtech-forum-angel-launch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-week-2027-the-founders-table-biotech-investing@newscience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270113T193000Z
+DTEND:20270113T220000Z
+SUMMARY:The Founders Table (Listed on Luma)
+DESCRIPTION:Wednesday\, January 13\, 11:30 AM to 2:00 PM PT.\nAsk for a pla
+ ce\, the host decides\nFree\nAdding this event does not reserve a place. D
+ etails: https://newscience.ac/jpm-healthcare-conference-2027/events#the-fo
+ unders-table-biotech-investing
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-founder
+ s-table-biotech-investing
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-grant-engine-jpm-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T200000Z
 DTEND:20270114T010000Z
 SUMMARY:Grant Engine @ JPM 2027 (Grant Engine)
@@ -4957,7 +5180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-lunch-on-healthy-longevity@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T200000Z
 DTEND:20270113T220000Z
 SUMMARY:Lunch on Healthy Longevity (Kearney and Microsoft)
@@ -4971,7 +5194,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-silicon-valley-healthtech-forum@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T200000Z
 DTEND:20270114T010000Z
 SUMMARY:Silicon Valley Healthtech Forum (Angel Launch)
@@ -4985,7 +5208,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-future-of-ai-enabled-pharma-luncheon@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T200000Z
 DTEND:20270113T220000Z
 SUMMARY:The Future of AI-Enabled Pharma Luncheon (Qualified Health)
@@ -5000,7 +5223,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-from-clinical-research-to-public-policy@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T203000Z
 DTEND:20270113T230000Z
 SUMMARY:From Clinical Research to Public Policy (Listed on Luma)
@@ -5014,7 +5237,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-native-clinical-development-summit@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T220000Z
 DTEND:20270114T040000Z
 SUMMARY:AI Native Clinical Development Summit (HopeAI)
@@ -5028,21 +5251,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cross-border-biomedical-r-d-meeting@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T220000Z
 DTEND:20270114T013000Z
 SUMMARY:Cross-Border Biomedical R&D Meeting (CBIITA)
 DESCRIPTION:Wednesday\, January 13\, 2:00 PM to 5:30 PM PT.\nGreenberg Trau
- rig\, 101 2nd St\, Suite 2200\nSign up with the host\nFree\nAdding this ev
- ent does not reserve a place. Details: https://newscience.ac/jpm-healthcar
- e-conference-2027/events#cross-border-biomedical-r-d-meeting
+ rig\, 101 2nd St\, Suite 2200\nFull\, or a waiting list\nFree\nAdding this
+  event does not reserve a place. Details: https://newscience.ac/jpm-health
+ care-conference-2027/events#cross-border-biomedical-r-d-meeting
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#cross-borde
  r-biomedical-r-d-meeting
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-data-factories-today-and-tomorrow@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T220000Z
 DTEND:20270114T010000Z
 SUMMARY:Data Factories Today and Tomorrow (Compound and Benchling)
@@ -5056,7 +5279,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-liom-day@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T220000Z
 DTEND:20270114T010000Z
 SUMMARY:LIOM Day (LIOM)
@@ -5069,7 +5292,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-managing-the-mayo-ecosystem@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T220000Z
 DTEND:20270113T230000Z
 SUMMARY:Managing the Mayo Ecosystem (AdvaMed)
@@ -5083,7 +5306,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-afternoon-reception-with-freshfields@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T230000Z
 DTEND:20270114T020000Z
 SUMMARY:Afternoon Reception with Freshfields (Freshfields)
@@ -5098,7 +5321,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthcare-happy-hour-with-kicker-ventures-and-partners@n
  ewscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T233000Z
 DTEND:20270114T020000Z
 SUMMARY:Healthcare Happy Hour with Kicker Ventures and partners (Kicker Ven
@@ -5114,7 +5337,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-proof-of-concept-pizza-with-lexi-ventures@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270113T233000Z
 DTEND:20270114T010000Z
 SUMMARY:Proof of Concept: Pizza with Lexi Ventures (Lexi Ventures)
@@ -5128,7 +5351,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-a-taste-of-california@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:A Taste of California (Zylidac Bio and Biotech Targeting)
@@ -5142,7 +5365,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-2027-clinical-ai-data-forum@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T000000Z
 DTEND:20270114T050000Z
 SUMMARY:JPM 2027 Clinical AI & Data Forum (JDIX and Q2BI)
@@ -5155,8 +5378,22 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-2027-cl
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-neurotech-happy-hour-isometry@newscience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270114T000000Z
+DTEND:20270114T020000Z
+SUMMARY:Neurotech Happy Hour (Isometry)
+DESCRIPTION:Wednesday\, January 13\, 4:00 PM to 6:00 PM PT.\nSoMa House\, 1
+ 21 7th St\nAsk for a place\, the host decides\nFree\nAdding this event doe
+ s not reserve a place. Details: https://newscience.ac/jpm-healthcare-confe
+ rence-2027/events#neurotech-happy-hour-isometry
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#neurotech-h
+ appy-hour-isometry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-the-transatlantic-advantage@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T000000Z
 DTEND:20270114T020000Z
 SUMMARY:The Transatlantic Advantage @ JPM Week (HealthSeed\, GACC West\, DW
@@ -5172,22 +5409,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-therapeutics-investing-panel-and-dinner-reception@newscie
  nce.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Therapeutics Investing Panel and Dinner Reception (SOSV and Ice Mil
  ler)
-DESCRIPTION:Wednesday\, January 13\, 4:00 PM to 7:00 PM PT.\nAsk for a plac
- e\, the host decides\nFree\nAdding this event does not reserve a place. De
- tails: https://newscience.ac/jpm-healthcare-conference-2027/events#therape
- utics-investing-panel-and-dinner-reception
+DESCRIPTION:Wednesday\, January 13\, 4:00 PM to 7:00 PM PT.\nFull\, or a wa
+ iting list\nFree\nAdding this event does not reserve a place. Details: htt
+ ps://newscience.ac/jpm-healthcare-conference-2027/events#therapeutics-inve
+ sting-panel-and-dinner-reception
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#therapeutic
  s-investing-panel-and-dinner-reception
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-singapore-networking-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T003000Z
 DTEND:20270114T030000Z
 SUMMARY:Singapore Networking Reception (Enterprise Singapore)
@@ -5201,7 +5438,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-x-bio-reception-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T030000Z
 SUMMARY:AI x Bio Reception @ JPM (Gradient)
@@ -5215,7 +5452,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cdd-vault-happy-hour@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T040000Z
 SUMMARY:CDD Vault Happy Hour (Collaborative Drug Discovery and Lilly TuneLa
@@ -5230,7 +5467,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cms-law-cocktail-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T040000Z
 SUMMARY:CMS Law Cocktail Reception (CMS)
@@ -5244,7 +5481,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-curie-cocktails-the-connection-engine@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T030000Z
 SUMMARY:Curie Cocktails: The Connection Engine (Curie Collective)
@@ -5258,7 +5495,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-drinks-with-wiley-at-the-tonga-room@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T040000Z
 SUMMARY:Drinks with Wiley at the Tonga Room (Wiley)
@@ -5272,7 +5509,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-europes-next-wave-of-healthcare-innovation@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T040000Z
 SUMMARY:Europe's Next Wave of Healthcare Innovation (WakeUp Capital)
@@ -5286,7 +5523,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-founders-funders-mixer@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T040000Z
 SUMMARY:Founders + Funders Mixer (Endless Frontier Labs)
@@ -5300,7 +5537,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-from-ai-discovery-to-drug-candidate@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T030000Z
 SUMMARY:From AI Discovery to Drug Candidate (True Ventures)
@@ -5314,7 +5551,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-italy-on-the-move@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T040000Z
 SUMMARY:Italy On The Move (Italian Trade Agency)
@@ -5328,7 +5565,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-portfolia-womens-health-investor-event@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T033000Z
 SUMMARY:Portfolia Women's Health Investor Event (Portfolia)
@@ -5342,7 +5579,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-seed2table-pitch-dinner@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T060000Z
 SUMMARY:Seed2Table: Pitch & Dinner (Seed2Table)
@@ -5356,7 +5593,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ai-x-health-pitch-night@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T013000Z
 DTEND:20270114T033000Z
 SUMMARY:AI x Health Pitch Night (Treehub\, Reach Capital and Breakthrough V
@@ -5371,7 +5608,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-cocktail-social-at-jpm-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T013000Z
 DTEND:20270114T033000Z
 SUMMARY:Cocktail Social at JPM 2027 (ACC San Francisco Bay Area and Osborne
@@ -5386,7 +5623,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-state-of-clinical-ai-2027-launch@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T013000Z
 DTEND:20270114T043000Z
 SUMMARY:State of Clinical AI 2027 Launch (ARISE Network and Stanford)
@@ -5401,7 +5638,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-therapeutics-designed-in-the-usa-made-in-china@newscience
  .ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T013000Z
 DTEND:20270114T040000Z
 SUMMARY:Therapeutics: Designed in the USA\, Made in China? (Muni)
@@ -5415,7 +5652,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-agent-resolutions-a-healthtech-happy-hour@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T050000Z
 SUMMARY:Agent Resolutions: A HealthTech Happy Hour (SuperDial)
@@ -5430,7 +5667,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-beyond-borders-an-evening-of-innovation-opportunity@newsc
  ience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T050000Z
 SUMMARY:Beyond Borders: An Evening of Innovation & Opportunity (Bio-Link Ca
@@ -5445,34 +5682,35 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-founder-vc-mixer@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T040000Z
 SUMMARY:Founder & VC Mixer (Entre)
-DESCRIPTION:Wednesday\, January 13\, 6:00 PM to 8:00 PM PT.\nFull\, or a wa
- iting list\nFree\nAdding this event does not reserve a place. Details: htt
- ps://newscience.ac/jpm-healthcare-conference-2027/events#founder-vc-mixer
+DESCRIPTION:Wednesday\, January 13\, 6:00 PM to 8:00 PM PT.\nAsk for a plac
+ e\, the host decides\nFree\nAdding this event does not reserve a place. De
+ tails: https://newscience.ac/jpm-healthcare-conference-2027/events#founder
+ -vc-mixer
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#founder-vc-
  mixer
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-health-tech-x-open-source-ai@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T050000Z
 SUMMARY:Health Tech x Open Source AI (Visible Builders)
-DESCRIPTION:Wednesday\, January 13\, 6:00 PM to 9:00 PM PT.\nAsk for a plac
- e\, the host decides\nFree\nAdding this event does not reserve a place. De
- tails: https://newscience.ac/jpm-healthcare-conference-2027/events#health-
- tech-x-open-source-ai
+DESCRIPTION:Wednesday\, January 13\, 6:00 PM to 9:00 PM PT.\nFull\, or a wa
+ iting list\nFree\nAdding this event does not reserve a place. Details: htt
+ ps://newscience.ac/jpm-healthcare-conference-2027/events#health-tech-x-ope
+ n-source-ai
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#health-tech
  -x-open-source-ai
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-korea-night-jpm-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T060000Z
 SUMMARY:Korea Night @ JPM 2027 (KoreaBIO and partners)
@@ -5485,7 +5723,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-mofo-in-the-mix@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T050000Z
 SUMMARY:MoFo in the Mix (Morrison Foerster)
@@ -5498,7 +5736,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-reception-at-jp-morgan-conference@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T040000Z
 SUMMARY:Reception at JP Morgan Conference (California Life Sciences)
@@ -5512,7 +5750,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-shipping-ai-in-healthcare-a-dinner@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T050000Z
 SUMMARY:Shipping AI in Healthcare: a dinner (Ed's Community)
@@ -5526,7 +5764,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-southeast-asia-health-innovation-night@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T043000Z
 SUMMARY:Southeast Asia Health Innovation Night (RISE)
@@ -5541,7 +5779,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-ai-native-pharma@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T060000Z
 SUMMARY:The AI-Native Pharma (NVIDIA\, Visium and Genioo)
@@ -5555,7 +5793,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-new-longevity-economy@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T020000Z
 DTEND:20270114T043000Z
 SUMMARY:The New Longevity Economy (TechThrive Ventures)
@@ -5569,7 +5807,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-life-science-games-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T023000Z
 DTEND:20270114T060000Z
 SUMMARY:Life Science Games 2027 (Katalyze)
@@ -5583,7 +5821,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-nucleate-jpm27-reception@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T023000Z
 DTEND:20270114T070000Z
 SUMMARY:Nucleate JPM'27 Reception (Nucleate and Modal)
@@ -5597,7 +5835,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-recursion-x-google-cloud-jpm-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T023000Z
 DTEND:20270114T060000Z
 SUMMARY:Recursion x Google Cloud @ JPM 2027 (Recursion and Google Cloud)
@@ -5611,7 +5849,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-0-physician@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T023000Z
 DTEND:20270114T053000Z
 SUMMARY:The $0 Physician (Attending)
@@ -5625,7 +5863,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ml-suds-science-whos-running-the-lab@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T030000Z
 DTEND:20270114T053000Z
 SUMMARY:ML Suds & Science: Who's Running the Lab? (Pebblebed)
@@ -5639,7 +5877,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-signal-night-healthcare-ai@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T033000Z
 DTEND:20270114T063000Z
 SUMMARY:Signal Night: Healthcare AI (Hill Research\, Alumni Ventures and pa
@@ -5654,7 +5892,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-future-of-healthcare-ai-private-dinner@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T033000Z
 DTEND:20270114T053000Z
 SUMMARY:The Future of Healthcare AI: JPM Week Private Dinner (micro1)
@@ -5668,7 +5906,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-gala-by-grand-rounds-health-command@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T040000Z
 DTEND:20270114T080000Z
 SUMMARY:The Gala by Grand Rounds & Health Command (Grand Rounds and Health 
@@ -5683,7 +5921,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-after-party-jpm@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T043000Z
 DTEND:20270114T073000Z
 SUMMARY:The After Party @ JPM (Music Beats Cancer and Neutrino AI)
@@ -5697,7 +5935,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-vc-mixer-jpm-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T043000Z
 DTEND:20270114T060000Z
 SUMMARY:VC Mixer @ JPM 2027 (SeaX Ventures)
@@ -5711,7 +5949,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-new-rhein-jpm-closing-party@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T053000Z
 DTEND:20270114T100000Z
 SUMMARY:New Rhein JPM Closing Party (New Rhein Healthcare Investors)
@@ -5725,7 +5963,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-22nd-annual-non-dilutive-funding-summit@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:22nd Annual Non-Dilutive Funding Summit (FreeMind Group)
@@ -5739,7 +5977,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-genscript-biotech-global-forum-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:GenScript Biotech Global Forum 2027 (GenScript)
@@ -5753,7 +5991,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-sunrise-run@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T150000Z
 DTEND:20270114T160000Z
 SUMMARY:JPM Sunrise Run (Lume Health)
@@ -5767,7 +6005,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-advancing-innovation-in-military-medicine@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T160000Z
 DTEND:20270114T210000Z
 SUMMARY:Advancing Innovation in Military Medicine (QNova LifeSciences)
@@ -5781,7 +6019,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-ageless-summit-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T160000Z
 DTEND:20270115T070000Z
 SUMMARY:Ageless Summit 2027 (Silicon Zombies)
@@ -5794,8 +6032,23 @@ URL:https://newscience.ac/jpm-healthcare-conference-2027/events#ageless-sum
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-jpm-coffee-networking-frontier-tower-jan-14@newscience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270114T160000Z
+DTEND:20270114T190000Z
+SUMMARY:JPM Coffee + Networking (Jan 14) (Frontier Tower SF)
+DESCRIPTION:Thursday\, January 14\, 8:00 AM to 11:00 AM PT.\nFrontier Tower
+  @ 8th Floor Coworking Space 995 Market Street\nSign up with the host\nFre
+ e\nAdding this event does not reserve a place. Details: https://newscience
+ .ac/jpm-healthcare-conference-2027/events#jpm-coffee-networking-frontier-t
+ ower-jan-14
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#jpm-coffee-
+ networking-frontier-tower-jan-14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-primer-ventures-2027-annual-meeting@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T170000Z
 DTEND:20270114T230000Z
 SUMMARY:Primer Ventures 2027 Annual Meeting (Primer Ventures and Morrison F
@@ -5810,21 +6063,36 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-journey-of-health-data@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T170000Z
 DTEND:20270114T190000Z
 SUMMARY:The Journey of Health Data (Listed on Luma)
 DESCRIPTION:Thursday\, January 14\, 9:00 AM to 11:00 AM PT.\n100 Edgewood A
- ve\nAsk for a place\, the host decides\nFree\nAdding this event does not r
- eserve a place. Details: https://newscience.ac/jpm-healthcare-conference-2
- 027/events#the-journey-of-health-data
+ ve\nFull\, or a waiting list\nFree\nAdding this event does not reserve a p
+ lace. Details: https://newscience.ac/jpm-healthcare-conference-2027/events
+ #the-journey-of-health-data
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-journey
  -of-health-data
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-boom-forum-sunil-verma-astrazeneca@newscience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270114T190000Z
+DTEND:20270114T200000Z
+SUMMARY:Boom Forum: Sunil Verma\, Global Head of Oncology at AstraZeneca (B
+ oom Capital)
+DESCRIPTION:Thursday\, January 14\, 11:00 AM to 12:00 PM PT.\nAsk for a pla
+ ce\, the host decides\nFree\nAdding this event does not reserve a place. D
+ etails: https://newscience.ac/jpm-healthcare-conference-2027/events#boom-f
+ orum-sunil-verma-astrazeneca
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#boom-forum-
+ sunil-verma-astrazeneca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-disease-roundtable-collectives-over-lunch@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T201500Z
 DTEND:20270114T213000Z
 SUMMARY:Disease Roundtable Collectives over Lunch (Boom Capital)
@@ -5838,7 +6106,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-womens-health-inflection-point@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T203000Z
 DTEND:20270114T223000Z
 SUMMARY:The Women's Health Inflection Point (Carnegie Mellon University Tec
@@ -5853,7 +6121,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-bdc-global-pharma-collaboration-forum-2027@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T210000Z
 DTEND:20270115T013000Z
 SUMMARY:BDC Global Pharma Collaboration Forum 2027 (BDC)
@@ -5867,21 +6135,35 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-heartbeat-of-healthcare-in-the-ai-age@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T210000Z
 DTEND:20270115T010000Z
 SUMMARY:The Heartbeat of Healthcare in the AI Age (Fig Studio)
-DESCRIPTION:Thursday\, January 14\, 1:00 PM to 5:00 PM PT.\nAsk for a place
- \, the host decides\nFree\nAdding this event does not reserve a place. Det
- ails: https://newscience.ac/jpm-healthcare-conference-2027/events#the-hear
- tbeat-of-healthcare-in-the-ai-age
+DESCRIPTION:Thursday\, January 14\, 1:00 PM to 5:00 PM PT.\n333 Market St\n
+ Ask for a place\, the host decides\nFree\nAdding this event does not reser
+ ve a place. Details: https://newscience.ac/jpm-healthcare-conference-2027/
+ events#the-heartbeat-of-healthcare-in-the-ai-age
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-heartbe
  at-of-healthcare-in-the-ai-age
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jpm-week-2027-ai-for-science-mixer-vinda-lab@newscience.ac
+DTSTAMP:20270102T000000Z
+DTSTART:20270114T220000Z
+DTEND:20270115T010000Z
+SUMMARY:AI for Science Mixer (Vinda Lab)
+DESCRIPTION:Thursday\, January 14\, 2:00 PM to 5:00 PM PT.\nAsk for a place
+ \, the host decides\nFree\nAdding this event does not reserve a place. Det
+ ails: https://newscience.ac/jpm-healthcare-conference-2027/events#ai-for-s
+ cience-mixer-vinda-lab
+URL:https://newscience.ac/jpm-healthcare-conference-2027/events#ai-for-scie
+ nce-mixer-vinda-lab
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jpm-week-2027-founder-showcase-at-boom-house@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T220000Z
 DTEND:20270114T230000Z
 SUMMARY:Founder Showcase at Boom House (Boom Capital)
@@ -5895,7 +6177,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-jpm-wrap-up-healthtech-climb-co-work@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270114T230000Z
 DTEND:20270115T030000Z
 SUMMARY:JPM Wrap-Up: Healthtech Climb & Co-Work (Stripe HealthTech Communit
@@ -5910,7 +6192,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-kyoto-life-science-innovation-day@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270115T000000Z
 DTEND:20270115T020000Z
 SUMMARY:Kyoto Life Science Innovation Day (City of Kyoto and Plug and Play 
@@ -5925,7 +6207,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-health-omics-innovation-lab-mixer@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270115T003000Z
 DTEND:20270115T040000Z
 SUMMARY:Health Omics Innovation Lab & Mixer (MelanInScience and AWS)
@@ -5940,7 +6222,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-seed-to-series-a-growth-playbook@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270115T003000Z
 DTEND:20270115T033000Z
 SUMMARY:The Seed to Series A Growth Playbook (Press Club)
@@ -5954,7 +6236,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-builders-backers-biotech@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270115T010000Z
 DTEND:20270115T030000Z
 SUMMARY:Builders\, Backers & Biotech (BioPioneers)
@@ -5968,7 +6250,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-fund-or-fold-how-vcs-decide@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270115T010000Z
 DTEND:20270115T040000Z
 SUMMARY:Fund or Fold: How VCs Decide (G2C Ventures\, Jones Day and Third Co
@@ -5983,7 +6265,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthtech-week-pitch-competition-finals@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270115T010000Z
 DTEND:20270115T030000Z
 SUMMARY:HealthTech Week Pitch Competition finals (HealthTech Week and MedSt
@@ -5999,7 +6281,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-you-can-see-everything-at-the-bench-but-can-you@newscienc
  e.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270115T010000Z
 DTEND:20270115T043000Z
 SUMMARY:You Can See Everything (at the Bench)… But Can You? (Augmentiv La
@@ -6014,7 +6296,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-clinical-leaders-networking-happy-hour@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270115T013000Z
 DTEND:20270115T040000Z
 SUMMARY:Clinical Leaders Networking Happy Hour (Octozi)
@@ -6030,13 +6312,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-signal-or-noise-which-life-science-data-is-worth-paying-f
  or@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270115T013000Z
 DTEND:20270115T040000Z
 SUMMARY:Signal or Noise? Which life science data is worth paying for? (Avin
  asi Labs and SoMa ProtoLab)
 DESCRIPTION:Thursday\, January 14\, 5:30 PM to 8:00 PM PT.\n1070 Bryant St\
- nTicket needed\nFrom $15\nAdding this event does not reserve a place. Deta
+ nTicket needed\nFrom $20\nAdding this event does not reserve a place. Deta
  ils: https://newscience.ac/jpm-healthcare-conference-2027/events#signal-or
  -noise-which-life-science-data-is-worth-paying-for
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#signal-or-n
@@ -6045,26 +6327,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-the-work-behind-better-care@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270115T020000Z
 DTEND:20270115T053000Z
 SUMMARY:The Work Behind Better Care (Culinary Artistas)
 DESCRIPTION:Thursday\, January 14\, 6:00 PM to 9:30 PM PT.\nCulinary Artist
- as\, 851 Beach St\nAsk for a place\, the host decides\nFree\nAdding this e
- vent does not reserve a place. Details: https://newscience.ac/jpm-healthca
- re-conference-2027/events#the-work-behind-better-care
+ as\, 851 Beach St\nFull\, or a waiting list\nFree\nAdding this event does 
+ not reserve a place. Details: https://newscience.ac/jpm-healthcare-confere
+ nce-2027/events#the-work-behind-better-care
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#the-work-be
  hind-better-care
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-theophany-jpm-afterlight@newscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270115T040000Z
 DTEND:20270115T100000Z
 SUMMARY:Theophany: JPM Afterlight (Haus)
 DESCRIPTION:Thursday\, January 14\, 8:00 PM to 2:00 AM PT.\nTicket needed\n
- From $35\nAdding this event does not reserve a place. Details: https://new
+ From $45\nAdding this event does not reserve a place. Details: https://new
  science.ac/jpm-healthcare-conference-2027/events#theophany-jpm-afterlight
 URL:https://newscience.ac/jpm-healthcare-conference-2027/events#theophany-j
  pm-afterlight
@@ -6073,7 +6355,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jpm-week-2027-healthtech-week-grand-finale-and-wearables-fashion-show@n
  ewscience.ac
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270116T010000Z
 DTEND:20270116T070000Z
 SUMMARY:HealthTech Week Grand Finale and Wearables Fashion Show (HealthTech
