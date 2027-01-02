@@ -1,5 +1,17 @@
 # J.P. Morgan Healthcare Conference 2027: who presents when
 
+## Jan 2, 2027 Update: Catalyst Risk Tiers & Live Presenter Flags
+
+Nine days before J.P. Morgan Healthcare Conference 2027 opens (Jan 11 to 14, San Francisco), we added the **Catalyst risk tiers** brief (`JPM_2027_CATALYST_RISK_BRIEF.md`) flagging confirmed JPM 2027 presenters with public FDA / ClinicalTrials.gov clinical-execution signals (including **Roche** `satralizumab` Jan 10 FDA PDUFA, **Gilead** `lenacapavir` Feb 2, **Verastem** `avutometinib + defactinib` Feb 7, **Sarepta** `casimersen` Feb 28, and **United Therapeutics** `treprostinil` Apr / `ralinepag` Jun 24).
+
+- **Read the presenter risk brief:** [JPM_2027_CATALYST_RISK_BRIEF.md](./JPM_2027_CATALYST_RISK_BRIEF.md)
+- **Free Vertex Sample PDF:** https://newscience.ac/api/v1/conferences/jpm-healthcare-2027/book?company=vertex-pharmaceuticals
+- **Free Excel Overlap Planner Sample:** https://newscience.ac/api/v1/conferences/jpm-healthcare-2027/book?format=xlsx&sample=1
+- **JPM 2027 Team Briefing Book ($149 one-time, whole company):** https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=readme&utm_campaign=jpm2027
+- **1-Minute Blind Clinical Evidence Audit (no signup):** https://newscience.ac/validation?utm_source=github&utm_medium=readme&utm_campaign=jpm2027
+
+---
+
 > **Python SDK, 100/100 (A+) MCP Server & 50-Product Primary-Source Diligence (Updated 2 Jan 2027):** Query FDA PDUFA dates, 2027 trial readouts, 82-fund 13F holdings, JPM 2027 talks, and **50 primary-source audited JPM 2027 presenter products across 41 presenters** (SEC EDGAR 10-Q/10-K/20-F filings, EU-CTIS statutory protocols, ClinicalTrials.gov v2 history, FDA CRLs, EMA EPARs, and E1 literature lineage) via `https://newscience.ac/api/mcp` (`19` compact core tools, `100/100 A+`, CORS-ready) or `pip install git+https://github.com/founden-bot/biotech-event-data.git`.
 >
 > **Head-to-head benchmark proof (`SEC-CAT-27` & `CAT-27`, 140 strictly unseen 2027 catalysts):** Diffing SEC EDGAR filings against EU-CTIS statutory protocols, CT.gov v2, FDA, and EMA cut clean-control false alarms to **0 of 26 (0.0%)** while catching **86.4%** (non-circular raw-record ablation, `p = 2.33e-10`) and **100.0%** (`71/71` exact facts, `p = 3.64e-12`) vs **11.4%** (`3/71` exact facts, `50.0%` unsupported claims) for the same frontier AI reading the SEC filing alone. [Full proof & limits](https://newscience.ac/validation#results) · [50-product JPM diligence index](https://newscience.ac/jpm-healthcare-conference-2027/claim-diligence) · [$149 Team Briefing Book (PDF + Excel, no account)](https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=readme&utm_campaign=jpm27_seccat27#team)
