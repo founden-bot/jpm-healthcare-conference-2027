@@ -1,5 +1,14 @@
 # J.P. Morgan Healthcare Conference 2027: who presents when
 
+## Update (2 Jan 2027): 8-Year FDA PDUFA Calibration (`POP-PDUFA-669`) & Sealed `PROSP-PDUFA-V4-27` Cohort
+
+- **Permanent Zenodo DOI:** https://doi.org/10.5281/zenodo.25903456 (https://zenodo.org/records/25903456)
+- **T0 Cryptographic Seal (locked 2027-01-02 across all 84 live pending 2027 FDA PDUFAs):** `97d3465b8ffd454592d28848da4120dde305d533161fb2d0239513087729b718` (`PROSP-PDUFA-V4-27-T0-SEAL.json`, Release `prosp-pdufa-v4-27-t0-seal`)
+- **8-Year Calibration (`POP-PDUFA-669`, 2019 to 2026, N=669, 142 refusals = 21.2%):** Frozen 4-feature V3 model beat raw ClinicalTrials.gov flags in **8/8 consecutive years**, lifting blind 2025 to 2026 AUROC (`N = 158`) from `0.463` to **`0.764`** (`p < 0.0003`) and separating Low (`5.4%`), Moderate (`18.3%`), and High (`51.6%`) refusal tiers (`9.6x` lift, Fisher `p = 1.25e-6`).
+- **JPM 2027 Overlap:** **51 of 84** sealed 2027 FDA PDUFAs belong to JPM conference companies (**20** confirmed JPM 2027 talks + **31** returning JPM presenters), including **7** confirmed JPM 2027 presenters that carry BOTH a scored 2027 PDUFA and live Jan 2 ClinicalTrials.gov v2 discrepancies (**5** cross-verified against signed SEC Form 10-Q/8-K filings).
+- **Live Verification & Access:** [5 Public High-Tier Previews](https://newscience.ac/pdufa-calendar/history#prospective-v4) | [JPM SEC + CT.gov v2 Audit](https://newscience.ac/jpm-healthcare-conference-2027/registry-audit) | [Full $149 Team Excel](https://newscience.ac/jpm-healthcare-conference-2027/briefing-book#team) | [21-Day Free Pro API Trial](https://newscience.ac/pricing) | [1-Minute Blind Audit](https://newscience.ac/validation?case=CASE-02)
+
+
 ## Live Jan 2, 2027 SEC EDGAR + ClinicalTrials.gov v2 Presenter Audit
 
 We swept all **76 confirmed medicines JPM 2027 presenters** (601 matched industry Phase 2/3 ClinicalTrials.gov v2 NCTs plus all 20 pending JPM FDA PDUFA drug sweeps) and cross-verified flagship US-listed presenters directly against signed **SEC Form 10-Q and Form 8-K filings**:
