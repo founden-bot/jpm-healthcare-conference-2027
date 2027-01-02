@@ -1,5 +1,17 @@
 # J.P. Morgan Healthcare Conference 2027: who presents when
 
+## Live Jan 2, 2027 SEC EDGAR + ClinicalTrials.gov v2 Presenter Audit
+
+We swept all **76 confirmed medicines JPM 2027 presenters** (601 matched industry Phase 2/3 ClinicalTrials.gov v2 NCTs plus all 20 pending JPM FDA PDUFA drug sweeps) and cross-verified flagship US-listed presenters directly against signed **SEC Form 10-Q and Form 8-K filings**:
+- **37 verified registry findings across 26 presenting companies** (19 delay-certified FDAAA 801 records explicitly excluded so false FDAAA alarms = 0).
+- **20 primary SEC EDGAR 10-Q/8-K materiality cross-checks across 16 US-listed presenters** with exact SEC accession citations (including Verastem `10-Q 0001104659-26-123305` vs `NCT06072781`, SAB BIO `8-K 0001193125-26-500300` 177 randomized vs `NCT07187531` N=159, REGENXBIO `10-Q 0001193125-26-448581` RGX-111 clinical hold / RGX-121 CRL, EyePoint `8-K 0001193125-26-498454` restructuring pivot to DME vs `NCT06099184`, Tango `10-Q 0001193125-26-452634` vs `NCT05275478`, and ImmunityBio `10-Q 0001326110-26-000099` vs `NCT03022825`).
+- **Live Audit & 26-Presenter Index:** https://newscience.ac/jpm-healthcare-conference-2027/registry-audit
+- **Open Thin Proof Kit (DOI):** https://doi.org/10.5281/zenodo.25900294 ([GitHub Release](https://github.com/founden-bot/jpm-healthcare-conference-2027/releases/tag/jpm-2027-sec-ctgov-audit-jan2))
+- **Full 37-Finding Multi-Tab Excel & 37 Tailored 1-on-1 JPM Questions ($149 one-time, firm-wide):** https://newscience.ac/jpm-healthcare-conference-2027/briefing-book#team
+- **JSON/CSV API & 21-Day Free Researcher Pro Trial (no card required):** https://newscience.ac/api/v1/jpm-registry-audit and https://newscience.ac/pricing
+- **1-Minute Blinded Clinical-Evidence Audit (no login):** https://newscience.ac/validation?case=CASE-02
+
+
 ## Jan 2, 2027 Update: Catalyst Risk Tiers & Live Presenter Flags
 
 Nine days before J.P. Morgan Healthcare Conference 2027 opens (Jan 11 to 14, San Francisco), we added the **Catalyst risk tiers** brief (`JPM_2027_CATALYST_RISK_BRIEF.md`) flagging confirmed JPM 2027 presenters with public FDA / ClinicalTrials.gov clinical-execution signals (including **Roche** `satralizumab` Jan 10 FDA PDUFA, **Gilead** `lenacapavir` Feb 2, **Verastem** `avutometinib + defactinib` Feb 7, **Sarepta** `casimersen` Feb 28, and **United Therapeutics** `treprostinil` Apr / `ralinepag` Jun 24).
