@@ -1,0 +1,179 @@
+{
+  "artifact_type": "cryptographic_t0_prospective_seal",
+  "model_id": "POP-PDUFA-669-V3",
+  "prospective_seal_id": "PROSP-PDUFA-V4-27",
+  "sealed_at_t0": "2027-01-02",
+  "prospective_predictions_sha256": "97d3465b8ffd454592d28848da4120dde305d533161fb2d0239513087729b718",
+  "total_scored_pending_pdufas": 84,
+  "tier_counts": {
+    "high": 17,
+    "moderate": 39,
+    "low": 28
+  },
+  "jpm_2027_aggregate_overlap": {
+    "total_jpm_universe_pdufas": 48,
+    "confirmed_jpm_2027_presenter_pdufas": 20,
+    "confirmed_jpm_2027_high_tier_pdufas": 1,
+    "confirmed_jpm_2027_moderate_tier_pdufas": 9,
+    "confirmed_jpm_2027_low_tier_pdufas": 10,
+    "returning_jpm_2026_presenter_pdufas": 28,
+    "returning_jpm_2026_high_tier_pdufas": 5,
+    "confirmed_jpm_presenters_with_both_pdufa_and_jan2_registry_discrepancy": 7,
+    "confirmed_jpm_presenters_with_both_pdufa_and_signed_sec_contradiction": 5,
+    "gated_rows_count": 79
+  },
+  "calibration_summary_2019_2026": {
+    "population_years": "2019-2026",
+    "population_n": 669,
+    "population_refused": 142,
+    "population_base_rate_pct": 21.2,
+    "train_years": "2019-2024",
+    "train_n": 511,
+    "blind_test_years": "2025-2026",
+    "blind_test_n": 158,
+    "blind_test_refused": 32,
+    "v1_raw_ctgov_blind_auroc": 0.463,
+    "app_type_only_blind_auroc": 0.723,
+    "v3_calibrated_blind_auroc": 0.764,
+    "v3_vs_v1_bootstrap_p": "<0.0003",
+    "years_beating_v1": "8/8 (2019-2026)",
+    "tier_rates_blind_2025_2026": {
+      "low": "3/56 (5.4%, 95% CI 1.8%-14.6%)",
+      "moderate": "13/71 (18.3%, 95% CI 11.0%-28.8%)",
+      "high": "16/31 (51.6%, 95% CI 34.8%-68.0%)"
+    },
+    "tier_rates_2023_2026": {
+      "low": "9/125 (7.2%, 95% CI 3.8%-13.1%)",
+      "moderate": "27/146 (18.5%, 95% CI 13.0%-25.6%)",
+      "high": "29/74 (39.2%, 95% CI 28.9%-50.6%)"
+    }
+  },
+  "year_by_year_auroc_v3_vs_v1": {
+    "2019": {
+      "v3": 0.654,
+      "beats_v1": true
+    },
+    "2020": {
+      "v3": 0.58,
+      "beats_v1": true
+    },
+    "2021": {
+      "v3": 0.69,
+      "beats_v1": true
+    },
+    "2022": {
+      "v3": 0.587,
+      "beats_v1": true
+    },
+    "2023": {
+      "v3": 0.661,
+      "beats_v1": true
+    },
+    "2024": {
+      "v3": 0.646,
+      "beats_v1": true
+    },
+    "2025": {
+      "v3": 0.749,
+      "beats_v1": true
+    },
+    "2026": {
+      "v3": 0.781,
+      "beats_v1": true
+    }
+  },
+  "public_high_tier_previews_5_of_84": [
+    {
+      "slug": "tabelecleucel-ebvallo",
+      "company": "Atara Biotherapeutics",
+      "ticker": "ATRA",
+      "drug": "tabelecleucel",
+      "brand": "Ebvallo",
+      "application": "BLA",
+      "due_date": "2027-03-31",
+      "tier": "high",
+      "tier_label": "High (original NDA/BLA, multi-factor elevated)",
+      "historical_refusal_band": "39% to 52% historical refusal rate (2023-2026: 29/74 = 39.2%; blind 2025-2026: 16/31 = 51.6%)",
+      "drivers": [
+        "Original BLA",
+        "First-time FDA applicant (no prior commercial approval)",
+        "Sponsor-matched prior terminated Ph2/3: NCT03283826 (2023-11-09: Study was terminated as primary endpoint was not achieved)",
+        "Sponsor-matched uncertified >12m FDAAA gap: NCT03283826 (PCD 2023-11-09, uncertified >12m unposted)"
+      ]
+    },
+    {
+      "slug": "sonelokimab",
+      "company": "MoonLake Immunotherapeutics",
+      "ticker": "MLTX",
+      "drug": "sonelokimab",
+      "brand": null,
+      "application": "BLA",
+      "due_date": "2027-09-30",
+      "tier": "high",
+      "tier_label": "High (original NDA/BLA, multi-factor elevated)",
+      "historical_refusal_band": "39% to 52% historical refusal rate (2023-2026: 29/74 = 39.2%; blind 2025-2026: 16/31 = 51.6%)",
+      "drivers": [
+        "Original BLA",
+        "First-time FDA applicant (no prior commercial approval)",
+        "Sponsor-matched uncertified >12m FDAAA gap: NCT06411379 (PCD 2025-08-14, uncertified >12m unposted)"
+      ]
+    },
+    {
+      "slug": "zeleciment-rostudirsen",
+      "company": "Dyne Therapeutics",
+      "ticker": "DYN",
+      "drug": "zeleciment rostudirsen",
+      "brand": null,
+      "application": "BLA",
+      "due_date": "2027-01-21",
+      "tier": "high",
+      "tier_label": "High (original NDA/BLA, multi-factor elevated)",
+      "historical_refusal_band": "39% to 52% historical refusal rate (2023-2026: 29/74 = 39.2%; blind 2025-2026: 16/31 = 51.6%)",
+      "drivers": [
+        "Original BLA",
+        "First-time FDA applicant (no prior commercial approval)"
+      ]
+    },
+    {
+      "slug": "lonvo-z-ntla-2002",
+      "company": "Intellia Therapeutics",
+      "ticker": "NTLA",
+      "drug": "lonvoguran ziclumeran",
+      "brand": null,
+      "application": "BLA",
+      "due_date": "2027-03-10",
+      "tier": "high",
+      "tier_label": "High (original NDA/BLA, multi-factor elevated)",
+      "historical_refusal_band": "39% to 52% historical refusal rate (2023-2026: 29/74 = 39.2%; blind 2025-2026: 16/31 = 51.6%)",
+      "drivers": [
+        "Original BLA",
+        "First-time FDA applicant (no prior commercial approval)"
+      ]
+    },
+    {
+      "slug": "oxylanthanum-carbonate",
+      "company": "Unicycive Therapeutics",
+      "ticker": "UNCY",
+      "drug": "oxylanthanum carbonate",
+      "brand": null,
+      "application": "NDA",
+      "due_date": "2027-03-25",
+      "tier": "high",
+      "tier_label": "High (original NDA/BLA, multi-factor elevated)",
+      "historical_refusal_band": "39% to 52% historical refusal rate (2023-2026: 29/74 = 39.2%; blind 2025-2026: 16/31 = 51.6%)",
+      "drivers": [
+        "Original NDA",
+        "First-time FDA applicant (no prior commercial approval)",
+        "Sponsor-matched uncertified >12m FDAAA gap: NCT06218290 (PCD 2024-05-29, uncertified >12m unposted)"
+      ]
+    }
+  ],
+  "ip_protection_notice": "Model weights, internal integer scores, and the remaining 79 pending 2027 PDUFA tier assignments are held strictly server-only by NewScience and unlocked for paying Researcher Pro / Institutional API keys (https://newscience.ac/pricing) and the $149 JPM 2027 Team Briefing Book Excel (https://newscience.ac/jpm-healthcare-conference-2027/briefing-book#team). After 2027 FDA decisions resolve, the canonical SHA-256 pre-image can be independently audited against 97d3465b8ffd454592d28848da4120dde305d533161fb2d0239513087729b718.",
+  "verification_urls": {
+    "pdufa_history_and_preview": "https://newscience.ac/pdufa-calendar/history#prospective-v4",
+    "fda_decisions_api": "https://newscience.ac/api/v1/fda-decisions",
+    "jpm_registry_audit": "https://newscience.ac/jpm-healthcare-conference-2027/registry-audit",
+    "jpm_team_book": "https://newscience.ac/jpm-healthcare-conference-2027/briefing-book#team",
+    "pricing_and_pro_api": "https://newscience.ac/pricing"
+  }
+}
